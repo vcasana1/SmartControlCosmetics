@@ -6,7 +6,7 @@
 | --- | --- | --- |
 |  | [Introduction](INTRODUCTION.md) | The PIF and the markets covered |
 | I | [Scope, definitions](CHAPTER-I.md) | Articles 1–2 |
-| II | Safety, responsibility, free movement | Articles 3–9 |
+| II | [Safety, responsibility, free movement](CHAPTER-II.md) | Articles 3–9 |
 | III | Safety assessment, product information file, notification | Articles 10–13 |
 | IV | Restrictions for certain substances | Articles 14–17 |
 | V | Animal testing | Article 18 |

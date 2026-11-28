@@ -30,6 +30,9 @@ CITATION_KEYS = [
     'EuropeanCommission2020', 'EuropeanCommission2022BlueGuide',
     'EuropeanParliamentCouncil2019', 'EuropeanCommission2022Nanomaterial',
     'Spain2015', 'AEMPS2026', 'NVWA2026', 'MHRA2026', 'JointCommittee2023',
+    'Council1987', 'EuropeanParliamentCouncil2023GPSR', 'GetFresh2022',
+    'EuropeanCommission2025GPSR', 'SCCS2023', 'EuropeanCommission2011GMP',
+    'ISO2007', 'AEMPS2026ActivityDeclaration', 'UnitedKingdom1989',
 ]
 ESCAPES = str.maketrans({
     '\\': r'\textbackslash{}', '&': r'\&', '%': r'\%', '$': r'\$',
@@ -203,7 +206,7 @@ def build_tex(paths, references):
     appendix = (r'\clearpage\phantomsection\addcontentsline{toc}{chapter}{Bibliography}'
                 + '\n' + r'\begingroup\interlinepenalty=10000')
     return configured.strip() + '\n\n' + written + '\n\n' + appendix + '\n' + (
-        r'\begin{thebibliography}{99}' + '\n' + definition + '\n\n' +
+        r'\begin{thebibliography}{99}' + '\n' + r'\small\setlength{\itemsep}{4pt plus 1pt}' + '\n' + definition + '\n\n' +
         r'\end{thebibliography}' + '\n' + r'\endgroup' + '\n' + r'\end{document}' + '\n'
     )
 
