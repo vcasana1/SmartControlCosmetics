@@ -8,8 +8,8 @@
 | I | [Scope, definitions](CHAPTER-I.md) | Articles 1–2 |
 | II | [Safety, responsibility, free movement](CHAPTER-II.md) | Articles 3–9 |
 | III | [Safety assessment, product information file, notification](CHAPTER-III.md) | Articles 10–13 and Annex I |
-| IV | Restrictions for certain substances | Articles 14–17 |
-| V | Animal testing | Article 18 |
+| IV | [Restrictions for certain substances](CHAPTER-IV.md) | Articles 14–17 |
+| V | [Animal testing](CHAPTER-V.md) | Article 18 |
 | VI | Consumer information | Articles 19–21 |
 | VII | Market surveillance | Articles 22–24 |
 | VIII | Non-compliance, safeguard clause | Articles 25–28 |

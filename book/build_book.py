@@ -38,6 +38,15 @@ CITATION_KEYS = [
     'SCCS2023Nanomaterials', 'WorkingGroupCosmeticClaims2017',
     'EuropeanFederationCosmeticIngredients2016', 'EuropeanCommission2026CPNPArticle13',
     'EuropeanCommission2024CPNPArticle16', 'OPSS2020SCPN',
+    'EuropeanCommission2026Annexes909', 'EuropeanParliamentCouncil2002FoodLaw',
+    'EuropeanCommission2025CMR', 'EuropeanCommission2026CMR',
+    'EuropeanCommission2024Nanomaterials', 'EuropeanCommission2023Microparticles',
+    'UnitedKingdom2026SI23', 'UnitedKingdom2026SI109', 'UnitedKingdomMicrobeads',
+    'CouncilParliament2026OmnibusVI', 'EuropeanCommission2008TestMethods',
+    'Symrise2023EthylhexylSalicylate', 'Symrise2023Homosalate',
+    'CrueltyFreeEurope2024Orders', 'EuropeanCommission2013TestingBan',
+    'EuropeanCommission2023CrueltyFree', 'EuropeanCommission2026Roadmap',
+    'HomeOffice2026ScientificProcedures',
 ]
 ESCAPES = str.maketrans({
     '\\': r'\textbackslash{}', '&': r'\&', '%': r'\%', '$': r'\$',
