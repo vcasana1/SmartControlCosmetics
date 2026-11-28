@@ -33,6 +33,11 @@ CITATION_KEYS = [
     'Council1987', 'EuropeanParliamentCouncil2023GPSR', 'GetFresh2022',
     'EuropeanCommission2025GPSR', 'SCCS2023', 'EuropeanCommission2011GMP',
     'ISO2007', 'AEMPS2026ActivityDeclaration', 'UnitedKingdom1989',
+    'FEBEA2018', 'EuropeanParliamentCouncil2004GLP', 'ISO2018Stability',
+    'ISO2026MicrobiologicalLimits', 'ISO2019AntimicrobialProtection',
+    'SCCS2023Nanomaterials', 'WorkingGroupCosmeticClaims2017',
+    'EuropeanFederationCosmeticIngredients2016', 'EuropeanCommission2026CPNPArticle13',
+    'EuropeanCommission2024CPNPArticle16', 'OPSS2020SCPN',
 ]
 ESCAPES = str.maketrans({
     '\\': r'\textbackslash{}', '&': r'\&', '%': r'\%', '$': r'\$',
@@ -65,7 +70,7 @@ PREAMBLE = r'''
 \renewcommand{\thechapter}{\Roman{chapter}}
 \renewcommand{\bibname}{Bibliography}
 \titleformat{\chapter}[display]{\normalfont\color{ink}}%
-  {\large\scshape\chaptertitlename\ \thechapter}{9pt}{\LARGE\bfseries}
+  {\large\scshape\chaptertitlename\ \thechapter}{9pt}{\LARGE\bfseries\raggedright\hyphenpenalty=10000\relax}
 \titlespacing*{\chapter}{0pt}{18pt}{24pt}
 \renewcommand*{\backref}[1]{}
 \renewcommand*{\backrefsep}{, }
@@ -153,6 +158,8 @@ def legal_block(block, source):
         text = line.removeprefix('>').strip()
         if text.startswith('**Article '):
             chunks.append(r'\needspace{4\baselineskip}')
+        elif re.match(r'\*\*(?:\d+\.|PART [AB]\b)', text):
+            chunks.append(r'\needspace{3\baselineskip}')
         chunks.append(inline(text, source))
     return '\n'.join(chunks)
 
@@ -174,6 +181,8 @@ def chapter(source):
             numbered = re.fullmatch(r'[IVXLCDM]+\.\d+\. (.+)', title)
             level = 'section' if len(marker) == 2 else 'subsection'
             star = '' if numbered else '*'
+            if level == 'section' and title.startswith('Annex '):
+                chunks.append(r'\needspace{8\baselineskip}')
             title = named_title(numbered[1] if numbered else title, source)
             chunks.append('\\' + level + star + '{' + title + '}')
         elif block.startswith('>'):

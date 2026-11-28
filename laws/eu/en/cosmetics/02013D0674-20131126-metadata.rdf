@@ -1,0 +1,118 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://publications.europa.eu/ontology/cdm#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:j.1="http://www.w3.org/2004/02/skos/core#"
+    xmlns:j.2="http://publications.europa.eu/ontology/annotation#"
+    xmlns:j.3="http://publications.europa.eu/ontology/cdm/cmr#" > 
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/document-collection/CELEX">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#collection_document"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#collection"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/document-collection"/>
+    <j.0:contains rdf:resource="http://publications.europa.eu/resource/consolidation/2013D0674%2F20131126"/>
+    <j.0:collection_document_contains_work rdf:resource="http://publications.europa.eu/resource/consolidation/2013D0674%2F20131126"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/resource-type/CONS_TEXT">
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/resource-type"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource-type"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept_decoding"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/32013D0674R%2801%29">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/document-collection/CONSLEG">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#collection_document"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#collection"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/document-collection"/>
+    <j.0:contains rdf:resource="http://publications.europa.eu/resource/consolidation/2013D0674%2F20131126"/>
+    <j.0:collection_document_contains_work rdf:resource="http://publications.europa.eu/resource/consolidation/2013D0674%2F20131126"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/32013D0674">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/02013D0674-20131126">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <j.0:resource_legal_year rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2013</j.0:resource_legal_year>
+    <j.0:resource_legal_number_natural rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">674</j.0:resource_legal_number_natural>
+    <j.0:resource_legal_eli rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://data.europa.eu/eli/dec_impl/2013/674/2013-11-26</j.0:resource_legal_eli>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+    <j.0:eli rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://data.europa.eu/eli/dec_impl/2013/674/2013-11-26</j.0:eli>
+    <j.0:number_natural rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">674</j.0:number_natural>
+    <j.0:year rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2013</j.0:year>
+    <j.0:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://data.europa.eu/eli/dec_impl/2013/674/2013-11-26</j.0:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/corporate-body/OP_DATPRO">
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/corporate-body"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#institution"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#agent-conceptual"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#agent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/c4084f81-fd50-11e8-a96d-01aa75ed71a1">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/eli/dec_impl/2013/674/2013-11-26"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/consolidation/2013D0674%2F20131126"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/02013D0674-20131126"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2018-12-11T15:26:12.010+01:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-02-19T10:47:16.790+01:00</j.3:lastModificationDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/consolidation/2013D0674%2F20131126">
+    <j.0:resource_legal_id_celex rdf:datatype="http://www.w3.org/2001/XMLSchema#string">02013D0674-20131126</j.0:resource_legal_id_celex>
+    <j.0:id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">consolidation:2013D0674/20131126</j.0:id_document>
+    <j.0:act_consolidated_based_on_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/32013D0674"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <j.0:act_consolidated_layer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">000</j.0:act_consolidated_layer>
+    <j.0:work_created_by_agent rdf:resource="http://publications.europa.eu/resource/authority/corporate-body/OP_DATPRO"/>
+    <j.0:work_date_document rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2013-11-26</j.0:work_date_document>
+    <j.0:work_id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">celex:02013D0674-20131126</j.0:work_id_document>
+    <j.0:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2018-12-11</j.0:date>
+    <j.0:act_consolidated_number rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2013D0674/20131126</j.0:act_consolidated_number>
+    <j.0:part_of rdf:resource="http://publications.europa.eu/resource/authority/document-collection/CONSLEG"/>
+    <j.0:id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">celex:02013D0674-20131126</j.0:id_document>
+    <j.0:id_sector rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:id_sector>
+    <j.0:date_creation_legacy rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2018-12-11</j.0:date_creation_legacy>
+    <j.0:resource_legal_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">D</j.0:resource_legal_type>
+    <j.2:build_info rdf:datatype="http://www.w3.org/2001/XMLSchema#string">reception-ID: PO-20181212-2100; environment: PROD; newCERES: 3.23.2; IMMC2CDM: 2.8.0; builddate: 2018-12-12T13:30:08.192;</j.2:build_info>
+    <j.0:work_version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">final</j.0:work_version>
+    <j.0:date_entry-into-force rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2013-11-26</j.0:date_entry-into-force>
+    <j.0:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">final</j.0:version>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/authority/resource-type/CONS_TEXT"/>
+    <j.0:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">celex:02013D0674-20131126</j.0:identifier>
+    <j.0:based_on rdf:resource="http://publications.europa.eu/resource/celex/32013D0674"/>
+    <j.0:work_part_of_collection_document rdf:resource="http://publications.europa.eu/resource/authority/document-collection/CELEX"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">D</j.0:type>
+    <j.0:number_natural_celex rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">0674</j.0:number_natural_celex>
+    <j.0:date_document rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2013-11-26</j.0:date_document>
+    <j.0:id_celex rdf:datatype="http://www.w3.org/2001/XMLSchema#string">02013D0674-20131126</j.0:id_celex>
+    <j.0:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">consolidation:2013D0674/20131126</j.0:identifier>
+    <j.0:information_miscellaneous rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LASTMODIN {32013D0674R(01)|http://publications.europa.eu/resource/celex/32013D0674R(01)}</j.0:information_miscellaneous>
+    <j.0:work_id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">consolidation:2013D0674/20131126</j.0:work_id_document>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#act_consolidated"/>
+    <j.0:layer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">000</j.0:layer>
+    <j.0:resource_legal_date_entry-into-force rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2013-11-26</j.0:resource_legal_date_entry-into-force>
+    <j.0:work_has_expression rdf:resource="http://publications.europa.eu/resource/consolidation/2013D0674%2F20131126.SWE"/>
+    <j.0:work_part_of_collection_document rdf:resource="http://publications.europa.eu/resource/authority/document-collection/CONSLEG"/>
+    <j.0:resource_legal_id_sector rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:resource_legal_id_sector>
+    <j.0:created_by rdf:resource="http://publications.europa.eu/resource/authority/corporate-body/OP_DATPRO"/>
+    <j.0:act_consolidated_consolidates_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/32013D0674R%2801%29"/>
+    <j.0:consolidates rdf:resource="http://publications.europa.eu/resource/celex/32013D0674R%2801%29"/>
+    <j.0:act_consolidated_date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2013-11-26</j.0:act_consolidated_date>
+    <j.0:number rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2013D0674/20131126</j.0:number>
+    <j.0:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2013-11-26</j.0:date>
+    <j.0:resource_legal_information_miscellaneous rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LASTMODIN {32013D0674R(01)|http://publications.europa.eu/resource/celex/32013D0674R(01)}</j.0:resource_legal_information_miscellaneous>
+    <j.0:work_has_resource-type rdf:resource="http://publications.europa.eu/resource/authority/resource-type/CONS_TEXT"/>
+    <j.0:part_of rdf:resource="http://publications.europa.eu/resource/authority/document-collection/CELEX"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+    <j.0:resource_legal_number_natural_celex rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">0674</j.0:resource_legal_number_natural_celex>
+    <j.0:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">02013D0674-20131126</j.0:identifier>
+    <j.0:work_date_creation_legacy rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2018-12-11</j.0:work_date_creation_legacy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/resource-type">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+  </rdf:Description>
+</rdf:RDF>
