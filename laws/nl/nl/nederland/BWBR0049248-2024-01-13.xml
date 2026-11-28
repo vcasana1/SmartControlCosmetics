@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?><toestand xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" bwb-ng-vast-deel="http://wetten.overheid.nl/id/BWBR0049248/2024-01-13/0" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-toestand/2016-1/xsd/toestand_2016-1.xsd" bwb-id="BWBR0049248" inwerkingtreding="2024-01-13"><bwb-inputbestand/><bwb-wijzigingen/><redactionele-correcties/><wetgeving dtdversie="2.0" soort="beleidsregel" stam-id="17003423" versie-id="29906762" id="C42871141" label-id="16913874" inwerkingtredingsdatum="2024-01-13">
+  <intitule bwb-ng-variabel-deel="/Intitule" stam-id="17003453" versie-id="29906532" id="C42870911" label-id="16913644" inwerking="2024-01-13" bron="Stcrt.2024-215" effect="nieuwe-regeling" ondertekening_bron="2023-12-19" publicatie_bron="2024-01-12" publicatie_iwt="2024-01-12" status="goed">Besluit van de inspecteur-generaal van de Nederlandse Voedsel- en Warenautoriteit namens de Minister van Volksgezondheid, Welzijn en Sport van 19 december 2023 tot vaststelling van het Specifiek interventiebeleid NVWA cosmetische producten (IB03-SPEC 52, versie 02)<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></intitule>
+  <citeertitel bwb-ng-variabel-deel="/Citeertitel" status="officieel" stam-id="17003463" versie-id="29906542" id="C42870921" label-id="16913654" inwerking="2024-01-13" bron="Stcrt.2024-215" effect="nieuwe-regeling" ondertekening_bron="2023-12-19" publicatie_bron="2024-01-12" publicatie_iwt="2024-01-12">Specifiek interventiebeleid NVWA cosmetische producten (IB03-SPEC 52, versie 02)<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></citeertitel>
+  <circulaire>
+    <circulaire-tekst>
+      <tekst bwb-ng-variabel-deel="/Tekst" stam-id="17003473" versie-id="29906552" id="C42870931" label-id="16913664" inwerking="2024-01-13" status="goed">
+  <al>De Minister van Volksgezondheid, Welzijn en Sport,</al>
+  <al>Gelet op <extref doc="jci1.3:c:BWBR0005537&amp;artikel=4:81" label-id="2819934" verwijzing-id="3282603" bwb-id="BWBR0005537">artikel 4:81 van de Algemene wet bestuursrecht</extref>, <extref doc="jci1.3:c:BWBR0001969&amp;artikel=25" label-id="1749854" verwijzing-id="3282604" bwb-id="BWBR0001969">artikel 25 van de Warenwet</extref>, de <extref doc="jci1.3:c:BWBR0007923&amp;artikel=10" label-id="4917484" verwijzing-id="3282605" bwb-id="BWBR0007923">artikelen 10, eerste lid, onderdeel d</extref>, en <extref doc="jci1.3:c:BWBR0007923&amp;artikel=13a" label-id="16299124" verwijzing-id="3282606" bwb-id="BWBR0007923">artikel 13a van de Mandaatregeling VWS</extref> en het <extref doc="jci1.3:c:BWBR0049215" label-id="16905934" verwijzing-id="3282607" bwb-id="BWBR0049215">Algemeen interventiebeleid NVWA 2024</extref>;</al>
+  <al>Besluit vast te stellen de volgende beleidsregel:</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></tekst>
+      <circulaire.divisie bwb-ng-variabel-deel="/Circulaire.divisie1" opmaak="default" stam-id="17003493" versie-id="29906572" id="C42870951" label-id="16913684" inwerking="2024-01-13" label="1" bron="Stcrt.2024-215" effect="nieuwe-regeling" ondertekening_bron="2023-12-19" publicatie_bron="2024-01-12" publicatie_iwt="2024-01-12" status="goed">
+  <kop>
+    <nr status="officieel">1</nr>
+    <titel status="officieel">Onderwerp</titel>
+  </kop><tekst bwb-ng-variabel-deel="/Circulaire.divisie1/Tekst" stam-id="17003483" versie-id="29906562" id="C42870941" label-id="16913674" inwerking="2024-01-13" status="goed">
+  <al>Het Specifiek interventiebeleid NVWA cosmetica beschrijft de klasseindeling en interventies voor specifieke overtredingen in het toezichtdomein cosmetische producten en geeft daarmee invulling aan het <extref doc="jci1.3:c:BWBR0049215" label-id="16905934" verwijzing-id="3282608" bwb-id="BWBR0049215">Algemeen interventiebeleid NVWA 2024</extref> (NVWA-IB03).</al>
+  <al>Overtredingen die door de inspecteur/toezichthouder worden waargenomen en die niet in deze beleidsregel zijn opgenomen, worden voorgelegd aan de afdeling Expertise van de directie Handhaven van de Nederlandse Voedsel- en Warenautoriteit.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></tekst><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></circulaire.divisie>
+      <circulaire.divisie bwb-ng-variabel-deel="/Circulaire.divisie2" opmaak="default" stam-id="17003563" versie-id="29906642" id="C42871021" label-id="16913754" inwerking="2024-01-13" label="2" bron="Stcrt.2024-215" effect="nieuwe-regeling" ondertekening_bron="2023-12-19" publicatie_bron="2024-01-12" publicatie_iwt="2024-01-12" status="goed">
+  <kop>
+    <nr status="officieel">2</nr>
+    <titel status="officieel">Begrippen</titel>
+  </kop><circulaire.divisie bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1" opmaak="default" stam-id="17003513" versie-id="29906592" id="C42870971" label-id="16913704" inwerking="2024-01-13" label="2.1" bron="Stcrt.2024-215" effect="nieuwe-regeling" ondertekening_bron="2023-12-19" publicatie_bron="2024-01-12" publicatie_iwt="2024-01-12" status="goed">
+  <kop>
+    <nr status="officieel">2.1</nr>
+    <titel status="officieel">Definities</titel>
+  </kop><tekst bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst" stam-id="17003503" versie-id="29906582" id="C42870961" label-id="16913694" inwerking="2024-01-13" status="goed">
+  <al>Hieronder is een aantal specifieke definities opgenomen in aanvulling op de definities en begrippen uit het <extref doc="jci1.3:c:BWBR0049215" label-id="16905934" verwijzing-id="3282609" bwb-id="BWBR0049215">Algemeen interventiebeleid NVWA 2024</extref> (NVWA-IB03).</al>
+  <lijst level="single" nr-sluiting="." start="1" type="ongemarkeerd">
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst/Onderdeel_1">
+      <al>
+        <nadruk type="cur">Ernstig letsel / ernstige gezondheidsschade<noot id="n1e16913694_16913694" type="voet"><noot.nr>1</noot.nr><noot.al>Bij de inschatting welk letsel of welke gezondheidsschade kan worden veroorzaakt, wordt uitgegaan van de ongunstigste situatie die redelijkerwijs in een realistisch scenario kan ontstaan. Ook wordt hieronder begrepen indirect letsel of indirect ernstig letsel dat kan worden veroorzaakt door schade aan producten.</noot.al></noot></nadruk> Alle vormen van verwonding of ziekte die ingrijpende en nadelige, mogelijk blijvende gevolgen hebben voor personen en waarvoor professionele medische behandeling nodig is. Hieronder wordt mede verstaan zwaar lichamelijk letsel / gezondheidsschade en lichamelijk letsel / gezondheidsschade zoals bedoeld in <extref doc="jci1.3:c:BWBR0001854&amp;artikel=82" label-id="2964694" verwijzing-id="3282610" bwb-id="BWBR0001854">artikel 82</extref> resp. <extref doc="jci1.3:c:BWBR0001854&amp;artikel=308" label-id="2967944" verwijzing-id="3282611" bwb-id="BWBR0001854">artikel 308 van het Wetboek van Strafrecht</extref> (WvSr).</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst/Onderdeel_2">
+      <al>
+        <nadruk type="cur">Letsel / gezondheidsschade</nadruk> Alle vormen van verwonding of ziekte die geringe nadelige gevolgen hebben voor personen en waarvoor geen professionele medische behandeling nodig is.</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst/Onderdeel_3">
+      <al>
+        <nadruk type="cur">Formele wettelijke eis</nadruk> Een in een wettelijk voorschrift vastgelegde eis gericht op de procedures die in acht moeten zijn genomen om te waarborgen, aantoonbaar en controleerbaar te maken dat een veilig en traceerbaar product in de handel is gebracht of wordt gebruikt.</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst/Onderdeel_4">
+      <al>
+        <nadruk type="cur">Kwantitatieve eis</nadruk> Een kwantitatieve eis is een eis die betrekking heeft op eigenschappen, stoffen, onderdelen of voorzieningen die in een bepaalde mate of hoedanigheid aanwezig moeten zijn of juist een bepaalde waarde niet mogen overschrijden.</al>
+      <al>Voorbeeld: Een bepaalde chemische stof mag niet aanwezig zijn of slechts in een bepaalde hoeveelheid aanwezig zijn in een cosmetisch product.</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst/Onderdeel_5">
+      <al>
+        <nadruk type="cur">Geharmoniseerde norm</nadruk> Een door een normcommissie – al dan niet met mandaat van de Europese Commissie – opgesteld stelsel van technische voorschriften, waarin o.a. veiligheids-gerelateerde eisen zijn opgenomen.</al>
+      <al>Voor dit specifiek interventiebeleid betreft het voor de in artikel 8 van <extref doc="32009R1223" label="verordening" reeks="Celex">verordening (EG) nr. 1223/2009</extref> genoemde goede productiepraktijken geharmoniseerde norm: Nederlandse norm NEN-EN-ISO 22716 (en) Cosmetics – Good Manufacturing Practices (GMP) – Guidelines on Good Manufacturing Practices (ISO 22716:2007).</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst/Onderdeel_6">
+      <al>
+        <nadruk type="cur">Marktdeelnemer</nadruk> Onder het begrip marktdeelnemer vallen de fabrikant, de gemachtigde van de fabrikant, de EU-importeur, de producent en de distributeur. Ook de term verhandelaar valt samen met het begrip marktdeelnemer.</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst/Onderdeel_7">
+      <al>
+        <nadruk type="cur">Verantwoordelijk persoon</nadruk> Een verantwoordelijk persoon is een rechtspersoon of een natuurlijke persoon, die binnen de EU als zodanig is aangewezen. Op grond van artikel 4, van de <extref doc="32009R1223" label="verordening" reeks="Celex">Verordening (EG) nr. 1223/2009</extref>, is de verantwoordelijk persoon een van de volgende marktdeelnemers:</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst/Onderdeel_8">
+      <al>
+        <nadruk type="cur">Fabrikant</nadruk> De fabrikant is de verantwoordelijke persoon voor cosmetische producten die in de EU zijn geproduceerd, die niet daarna zijn uitgevoerd en opnieuw in de EU zijn ingevoerd. De fabrikant kan een in de EU gevestigde persoon bij schriftelijke machtiging als verantwoordelijke persoon aanwijzen, die dat schriftelijk aanvaardt. Wanneer de fabrikant van cosmetische producten buiten de EU is gevestigd, wijst hij bij schriftelijke machtiging een in de EU gevestigde persoon als verantwoordelijke persoon aan, die dat schriftelijk aanvaardt.</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst/Onderdeel_9">
+      <al>
+        <nadruk type="cur">Importeur</nadruk> De importeur is de verantwoordelijke persoon voor ingevoerde cosmetische producten, specifiek voor het cosmetische product dat hij op de markt brengt. De importeur kan een in de EU gevestigd persoon bij schriftelijke machtiging als verantwoordelijke persoon aanwijzen, die dat schriftelijk aanvaardt.</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst/Onderdeel_10">
+      <al>
+        <nadruk type="cur">Distributeur</nadruk> De distributeur is de verantwoordelijke persoon wanneer hij onder zijn naam of handelsmerk een cosmetisch product op de markt brengt of een reeds op de markt aanwezig product zo wijzigt dat de overeenstemming met de toepasselijke voorschriften in het gedrang kan komen. De vertaling van informatie over een reeds op de markt geïntroduceerd cosmetisch product wordt niet beschouwd als een dusdanige wijziging van dat product dat de overeenstemming met de toepasselijke voorschriften van deze verordening in het gedrang kan komen.</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst/Onderdeel_11">
+      <al>
+        <nadruk type="cur">Producten</nadruk> Producten zijn waren (roerende zaken c.q. technische voortbrengselen) in de zin van de <extref doc="jci1.3:c:BWBR0001969" label-id="1749994" verwijzing-id="3282612" bwb-id="BWBR0001969">Warenwet</extref>.</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst/Onderdeel_12">
+      <al>
+        <nadruk type="cur">Risico</nadruk> Risico is het product van kans (op letsel of gezondheidsschade) en ernst van het effect (ernst van het letsel of de gezondheidsschade).</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst/Onderdeel_13">
+      <al>
+        <nadruk type="cur">Publiekswaarschuwing</nadruk> Een publiekswaarschuwing is de openbare publicatie door een marktdeelnemer met als doel de houder/eigenaar van onveilige c.q. ondeugdelijke waar of product te informeren over de onveiligheid c.q. ondeugdelijkheid van de waar of het product (ex <extref doc="jci1.3:c:BWBR0001969&amp;artikel=21" label-id="1749814" verwijzing-id="3282613" bwb-id="BWBR0001969">art. 21, eerste lid van de Warenwet</extref>).</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.1/Tekst/Onderdeel_14">
+      <al>
+        <nadruk type="cur">Terugroepactie</nadruk> De terugroepactie is het geheel aan acties door een marktdeelnemer met als doel onveilige c.q. ondeugdelijke waar of product terug te nemen van de houder/eigenaar (ex <extref doc="jci1.3:c:BWBR0001969&amp;artikel=21" label-id="1749814" verwijzing-id="3282614" bwb-id="BWBR0001969">art. 21, tweede lid van de Warenwet</extref>).</al>
+    </li>
+  </lijst>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></tekst><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></circulaire.divisie><circulaire.divisie bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.2" opmaak="default" stam-id="17003533" versie-id="29906612" id="C42870991" label-id="16913724" inwerking="2024-01-13" label="2.2" bron="Stcrt.2024-215" effect="nieuwe-regeling" ondertekening_bron="2023-12-19" publicatie_bron="2024-01-12" publicatie_iwt="2024-01-12" status="goed">
+  <kop>
+    <nr status="officieel">2.2</nr>
+    <titel status="officieel">Gebruikte afkortingen</titel>
+  </kop><tekst bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.2/Tekst" stam-id="17003523" versie-id="29906602" id="C42870981" label-id="16913714" inwerking="2024-01-13" status="goed">
+  <table colsep="0" frame="none" pgwide="1" rowsep="0" tabstyle="xml1">
+    <tgroup align="left" char="" charoff="50" cols="2" tgroupstyle="xml1">
+      <colspec colname="col1" colnum="1" colwidth="1.00*"/>
+      <colspec colname="col2" colnum="2" colwidth="5.03*"/>
+      <tbody valign="top">
+        <row rowsep="0">
+          <entry align="left" colname="col1" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>AIB</al>
+          </entry>
+          <entry align="left" colname="col2" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>
+              <extref doc="jci1.3:c:BWBR0049215" label-id="16905934" verwijzing-id="3282615" bwb-id="BWBR0049215">Algemeen interventiebeleid NVWA 2024</extref> (NVWA-IB03)</al>
+          </entry>
+        </row>
+        <row rowsep="0">
+          <entry align="left" colname="col1" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>GMP</al>
+          </entry>
+          <entry align="left" colname="col2" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>Good Manufacturing Practices</al>
+          </entry>
+        </row>
+        <row rowsep="0">
+          <entry align="left" colname="col1" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>NL</al>
+          </entry>
+          <entry align="left" colname="col2" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>Nederland</al>
+          </entry>
+        </row>
+        <row rowsep="0">
+          <entry align="left" colname="col1" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>RvB</al>
+          </entry>
+          <entry align="left" colname="col2" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>Rapport van Bevindingen</al>
+          </entry>
+        </row>
+        <row rowsep="0">
+          <entry align="left" colname="col1" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>OW</al>
+          </entry>
+          <entry align="left" colname="col2" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>Officiële waarschuwing</al>
+          </entry>
+        </row>
+        <row rowsep="0">
+          <entry align="left" colname="col1" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>SPEC</al>
+          </entry>
+          <entry align="left" colname="col2" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>Specifiek interventiebeleid</al>
+          </entry>
+        </row>
+        <row rowsep="0">
+          <entry align="left" colname="col1" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>VWS</al>
+          </entry>
+          <entry align="left" colname="col2" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>Ministerie van Volksgezondheid, Welzijn en Sport</al>
+          </entry>
+        </row>
+        <row rowsep="0">
+          <entry align="left" colname="col1" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>WvSr</al>
+          </entry>
+          <entry align="left" colname="col2" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>
+              <extref doc="jci1.3:c:BWBR0001854" label-id="2970494" verwijzing-id="3282616" bwb-id="BWBR0001854">Wetboek van Strafrecht</extref>
+            </al>
+          </entry>
+        </row>
+        <row rowsep="0">
+          <entry align="left" colname="col1" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>WW</al>
+          </entry>
+          <entry align="left" colname="col2" colsep="0" morerows="0" rotate="0" valign="top">
+            <al>
+              <extref doc="jci1.3:c:BWBR0001969" label-id="1749994" verwijzing-id="3282617" bwb-id="BWBR0001969">Warenwet</extref>
+            </al>
+          </entry>
+        </row>
+      </tbody>
+    </tgroup>
+  </table>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></tekst><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></circulaire.divisie><circulaire.divisie bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.3" opmaak="default" stam-id="17003553" versie-id="29906632" id="C42871011" label-id="16913744" inwerking="2024-01-13" label="2.3" bron="Stcrt.2024-215" effect="nieuwe-regeling" ondertekening_bron="2023-12-19" publicatie_bron="2024-01-12" publicatie_iwt="2024-01-12" status="goed">
+  <kop>
+    <nr status="officieel">2.3</nr>
+    <titel status="officieel">Wettelijke basis</titel>
+  </kop><tekst bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.3/Tekst" stam-id="17003543" versie-id="29906622" id="C42871001" label-id="16913734" inwerking="2024-01-13" status="goed">
+  <al>Op het werkterrein cosmetische producten gelden zowel Europese als nationale regels. De wettelijke basis voor het specifiek interventiebeleid is:</al>
+  <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.3/Tekst/Onderdeel._1">
+      <li.nr>–</li.nr>
+      <al>
+        <extref doc="32009R1223" label="verordening" reeks="Celex">Verordening (EG) 1223/2009</extref> van het Europees parlement en de Raad van 30 november 2009 betreffende cosmetische producten;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.3/Tekst/Onderdeel._2">
+      <li.nr>–</li.nr>
+      <al>
+        <extref doc="32013R0655" label="verordening" reeks="Celex">Verordening (EG) 655/2013</extref> van de Commissie van 10 juli 2013 tot vaststelling van gemeenschappelijke criteria voor de rechtvaardiging van beweringen over cosmetische producten;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.3/Tekst/Onderdeel._3">
+      <li.nr>–</li.nr>
+      <al>
+        <extref doc="31987L0357" label="richtlijn" reeks="Celex">Richtlijn 87/357/EEG</extref> van de Raad van 25 juni 1987 betreffende artikelen die door een misleidend uiterlijk een gevaar vormen voor de gezondheid of de veiligheid van de consument;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie2/Circulaire.divisie2.3/Tekst/Onderdeel._4">
+      <li.nr>–</li.nr>
+      <al>
+        <extref doc="jci1.3:c:BWBR0029746" label-id="11249644" verwijzing-id="3282618" bwb-id="BWBR0029746">Warenwetbesluit cosmetische producten 2011</extref>.</al>
+    </li>
+  </lijst>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></tekst><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></circulaire.divisie><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></circulaire.divisie>
+      <circulaire.divisie bwb-ng-variabel-deel="/Circulaire.divisie3" opmaak="default" stam-id="17003633" versie-id="29906712" id="C42871091" label-id="16913824" inwerking="2024-01-13" label="3" bron="Stcrt.2024-215" effect="nieuwe-regeling" ondertekening_bron="2023-12-19" publicatie_bron="2024-01-12" publicatie_iwt="2024-01-12" status="goed">
+  <kop>
+    <nr status="officieel">3</nr>
+    <titel status="officieel">Werkwijze</titel>
+  </kop><circulaire.divisie bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.1" opmaak="default" stam-id="17003583" versie-id="29906662" id="C42871041" label-id="16913774" inwerking="2024-01-13" label="3.1" bron="Stcrt.2024-215" effect="nieuwe-regeling" ondertekening_bron="2023-12-19" publicatie_bron="2024-01-12" publicatie_iwt="2024-01-12" status="goed">
+  <kop>
+    <nr status="officieel">3.1</nr>
+    <titel status="officieel">Het bepalen van de ernst van de overtreding</titel>
+  </kop><tekst bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.1/Tekst" stam-id="17003573" versie-id="29906652" id="C42871031" label-id="16913764" inwerking="2024-01-13" status="goed">
+  <al>Overtredingen worden ingedeeld naar de klassen zoals gedefinieerd in het <extref doc="jci1.3:c:BWBR0049215" label-id="16905934" verwijzing-id="3282619" bwb-id="BWBR0049215">AIB</extref>.</al>
+  <al>Als gevolg van onveilige producten kan direct letsel en/of gezondheidsschade ontstaan, maar het letsel of de gezondheidsschade kan ook pas na verloop van tijd optreden. In bijzonder geldt dat voor gezondheidsschade ten gevolge van chemische of microbiologische gevaren. Uitgangspunt van het Specifiek interventiebeleid NVWA cosmetische producten is dat de ernst van de mogelijke gevolgen van een tekortkoming aan een product bepalend is voor de indeling van de overtreding in klassen, ongeacht of die gevolgen direct of pas na verloop van tijd optreden.</al>
+  <al>Tenzij in deze beleidsregel anders is bepaald, geldt het volgende:</al>
+  <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+    <li bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.1/Tekst/Onderdeel._1">
+      <li.nr>–</li.nr>
+      <al>Er is sprake van een zware overtreding wanneer een tekortkoming ten opzichte van een wettelijke eis aan een product dat wordt verhandeld of gebruikt in een realistisch scenario tot een ernstig letsel of ernstige gezondheidsschade kan leiden. Er is tevens sprake van een zware overtreding wanneer niet is voldaan aan meerdere formele wettelijke eisen en de tekortkomingen kunnen leiden tot onvoldoende waarborg op veilige en traceerbare consumentenproducten;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.1/Tekst/Onderdeel._2">
+      <li.nr>–</li.nr>
+      <al>Er is sprake van een middelzware overtreding wanneer een tekortkoming ten opzichte van een wettelijke eis aan een product dat wordt verhandeld of gebruikt in een realistisch scenario tot een letsel of gezondheidsschade kan leiden. Ook wordt een middelzware overtreding gebruikt wanneer niet is voldaan aan een formele wettelijke eis en de tekortkoming kan leiden tot onvoldoende waarborg op veilige en traceerbare consumentenproducten;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.1/Tekst/Onderdeel._3">
+      <li.nr>–</li.nr>
+      <al>Er is sprake van een lichte overtreding wanneer een tekortkoming ten opzichte van een wettelijke eis aan een product dat wordt verhandeld of gebruikt in een realistisch scenario geen letsel of gezondheidsschade kan veroorzaken. Daarnaast is tevens sprake van een lichte overtreding wanneer niet is voldaan aan een formele wettelijke eis, maar de tekortkoming geen of zeer geringe gevolgen kan hebben voor de veiligheid en traceerbaarheid van consumentenproducten.</al>
+    </li>
+  </lijst>
+  <al>Een aantal normen is in 2 of meer overtredingsklassen ingedeeld, zwaar, middelzwaar en/of licht, omdat de mogelijkheid tot beoordeling van de ernst van de overtreding afhankelijk is van de feiten en omstandigheden van het geval. De inspecteur zal op basis van de feiten en omstandigheden de overtredingsklasse hanteren die behoort bij de ernst van de mogelijke gezondheidsschade.</al>
+  <al>In de <intref doc="" label-id="16913864" verwijzing-id="3282626" bwb-id="BWBR0049248" bwb-ng-variabel-deel="/Bijlage">bijlage</intref> zijn de bepalingen van de geldende wetgeving ingedeeld in een overtredingsklasse met bijbehorende interventie(s).</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></tekst><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></circulaire.divisie><circulaire.divisie bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.2" opmaak="default" stam-id="17003603" versie-id="29906682" id="C42871061" label-id="16913794" inwerking="2024-01-13" label="3.2" bron="Stcrt.2024-215" effect="nieuwe-regeling" ondertekening_bron="2023-12-19" publicatie_bron="2024-01-12" publicatie_iwt="2024-01-12" status="goed">
+  <kop>
+    <nr status="officieel">3.2</nr>
+    <titel status="officieel">Het bepalen van interventies bij een overtreding</titel>
+  </kop><tekst bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.2/Tekst" stam-id="17003593" versie-id="29906672" id="C42871051" label-id="16913784" inwerking="2024-01-13" status="goed">
+  <tussenkop kopopmaak="vetcur">Bestraffende sanctie</tussenkop>
+  <al>Overtredingen van de <extref doc="jci1.3:c:BWBR0001969" label-id="1749994" verwijzing-id="3282620" bwb-id="BWBR0001969">Warenwet</extref> worden doorgaans bestuurlijk beboet. In voorkomende gevallen kan echter ook proces-verbaal worden opgemaakt. Aan het Openbaar Ministerie worden slechts overtredingen voorgelegd indien de ernst van de overtreding of de omstandigheden waaronder zij is begaan daartoe aanleiding geven. De NVWA treedt met name in overleg met het Openbaar Ministerie over mogelijke gevallen van:</al>
+  <lijst bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.2/Tekst/Opsomming_1" level="single" nr-sluiting="." start="1" type="expliciet">
+    <li bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.2/Tekst/Opsomming_1/Onderdeela">
+      <li.nr>a.</li.nr>
+      <al>Moedwillig begane overtredingen (opzettelijk, calculerend gedrag);</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0049248&amp;o=a&amp;z=2024-01-13&amp;g=2024-01-13" onderdeel="o=a"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.2/Tekst/Opsomming_1/Onderdeelb">
+      <li.nr>b.</li.nr>
+      <al>Bij incidenten waarbij personen letsel hebben opgelopen;</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0049248&amp;o=b&amp;z=2024-01-13&amp;g=2024-01-13" onderdeel="o=b"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.2/Tekst/Opsomming_1/Onderdeelc">
+      <li.nr>c.</li.nr>
+      <al>Frauduleus handelen;</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0049248&amp;o=c&amp;z=2024-01-13&amp;g=2024-01-13" onderdeel="o=c"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.2/Tekst/Opsomming_1/Onderdeeld">
+      <li.nr>d.</li.nr>
+      <al>Stelselmatige overtredingen</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0049248&amp;o=d&amp;z=2024-01-13&amp;g=2024-01-13" onderdeel="o=d"/></jcis></meta-data></li>
+  </lijst>
+  <al>Ook worden aan het Openbaar Ministerie overtredingen voorgelegd indien daarvoor op basis van de <extref doc="jci1.3:c:BWBR0002063" label-id="2626304" verwijzing-id="3282621" bwb-id="BWBR0002063">Wet op de economische delicten</extref> een hogere geldboete kan worden opgelegd dan de voorziene bestuurlijke boete, en:</al>
+  <lijst bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.2/Tekst/Opsomming_2" level="single" nr-sluiting="." start="1" type="expliciet">
+    <li bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.2/Tekst/Opsomming_2/Onderdeel._1">
+      <li.nr>–</li.nr>
+      <al>Indien de opzettelijke of roekeloze overtreding een direct gevaar voor de gezondheid of veiligheid van de mens tot gevolg heeft óf</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.2/Tekst/Opsomming_2/Onderdeel._2">
+      <li.nr>–</li.nr>
+      <al>De in de <intref doc="" label-id="16913864" verwijzing-id="3282627" bwb-id="BWBR0049248" bwb-ng-variabel-deel="/Bijlage">bijlage</intref> ter zake van de overtreding voorziene bestuurlijke boete aanmerkelijk wordt overschreden door het met de overtreding behaalde economisch voordeel (<extref doc="jci1.3:c:BWBR0001969&amp;artikel=32a" label-id="1750094" verwijzing-id="3282622" bwb-id="BWBR0001969">artikel 32a, derde lid, Warenwet</extref>).</al>
+    </li>
+  </lijst>
+  <al>Strafrechtelijke afdoening is niet voorbehouden aan een vooraf aan te geven overtreding van een bepaald voorschrift, maar kan in beginsel bij alle overtredingen van de bij of krachtens de <extref doc="jci1.3:c:BWBR0001969" label-id="1749994" verwijzing-id="3282623" bwb-id="BWBR0001969">Warenwet</extref> gestelde voorschriften noodzakelijk zijn.</al>
+  <al>De kolommen ‘interventie bij eerste overtreding’ en ‘interventie bij herhaalde overtreding’ in de <intref doc="" label-id="16913864" verwijzing-id="3282628" bwb-id="BWBR0049248" bwb-ng-variabel-deel="/Bijlage">bijlage</intref> van dit document vermelden voornamelijk de bestuurlijke boete als bestraffende sanctie die doorgaans wordt toegepast. Dit laat onverlet dat, als een overtreding zowel bestuursrechtelijk als strafrechtelijk kan worden afgedaan, op grond van de specifieke feiten en omstandigheden kan worden besloten om in plaats van een bestuurlijke boete een proces-verbaal op te maken ten behoeve van strafrechtelijke afdoening. Behoudens een aantal specifieke gevallen is op voorhand niet in de interventiematrix aan te geven wanneer wordt overgegaan tot een strafrechtelijke bestraffende sanctie. Daarom vormt deze paragraaf een aanvulling op de inhoud van de bijlage.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></tekst><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></circulaire.divisie><circulaire.divisie bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.3" opmaak="default" stam-id="17003623" versie-id="29906702" id="C42871081" label-id="16913814" inwerking="2024-01-13" label="3.3" bron="Stcrt.2024-215" effect="nieuwe-regeling" ondertekening_bron="2023-12-19" publicatie_bron="2024-01-12" publicatie_iwt="2024-01-12" status="goed">
+  <kop>
+    <nr status="officieel">3.3</nr>
+    <titel status="officieel">Herhaalde overtreding en herinspectie</titel>
+  </kop><tekst bwb-ng-variabel-deel="/Circulaire.divisie3/Circulaire.divisie3.3/Tekst" stam-id="17003613" versie-id="29906692" id="C42871071" label-id="16913804" inwerking="2024-01-13" status="goed">
+  <tussenkop kopopmaak="ondlijn">Herhaalde overtreding</tussenkop>
+  <al>Er is sprake van een herhaalde overtreding binnen de context van het toezichtdomein cosmetische producten wanneer tijdens een (her)inspectie opnieuw een overtreding van dezelfde wetgeving wordt vastgesteld, waarbij eenzelfde of een ander product betrokken is dat dezelfde of een soortgelijke tekortkoming vertoont die bij de overtreder binnen de daaraan voorafgaande periode van twee jaar eerder is geconstateerd.</al>
+  <tussenkop kopopmaak="ondlijn">Herinspectie</tussenkop>
+  <al>Na het constateren van een zware of middelzware overtreding kan een herinspectie worden uitgevoerd. Een herinspectie volgt op een eerder ingestelde inspectie, waarbij een overtreding is geconstateerd en naar aanleiding waarvan het noodzakelijk wordt geacht om binnen de tijdens de eerdere inspectie aangegeven termijn na te gaan of afdoende corrigerende maatregelen zijn genomen om de overtreding op te heffen en nieuwe overtredingen te voorkomen.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></tekst><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></circulaire.divisie><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></circulaire.divisie>
+      <circulaire.divisie bwb-ng-variabel-deel="/Circulaire.divisie4" opmaak="default" stam-id="17003653" versie-id="29906732" id="C42871111" label-id="16913844" inwerking="2024-01-13" label="4" bron="Stcrt.2024-215" effect="nieuwe-regeling" ondertekening_bron="2023-12-19" publicatie_bron="2024-01-12" publicatie_iwt="2024-01-12" status="goed">
+  <kop>
+    <nr status="officieel">4</nr>
+    <titel status="officieel">Divers</titel>
+  </kop><tekst bwb-ng-variabel-deel="/Circulaire.divisie4/Tekst" stam-id="17003643" versie-id="29906722" id="C42871101" label-id="16913834" inwerking="2024-01-13" status="goed">
+  <tussenkop kopopmaak="cur">Vervanging</tussenkop>
+  <al>Deze beleidsregel vervangt het op 23 juni 2023 vastgestelde <extref doc="jci1.3:c:BWBR0048425" label-id="16723224" verwijzing-id="3282624" bwb-id="BWBR0048425">Specifiek interventiebeleid NVWA cosmetische producten (IB02-SPEC 52, versie 01)</extref>. Hiermee wordt de inhoud van de beleidsregel in overeenstemming gebracht met het <extref doc="jci1.3:c:BWBR0049215" label-id="16905934" verwijzing-id="3282625" bwb-id="BWBR0049215">Algemeen interventiebeleid NVWA 2024</extref>.</al>
+  <tussenkop kopopmaak="cur">Citeertitel</tussenkop>
+  <al>Deze beleidsregel wordt aangehaald als ‘Specifiek interventiebeleid NVWA cosmetische producten (IB03-SPEC 52, versie 02)’.</al>
+  <tussenkop kopopmaak="cur">Inwerkingtreding</tussenkop>
+  <al>Deze beleidsregel treedt in werking met ingang van de dag na de datum van uitgifte van de Staatscourant waarin hij wordt geplaatst.</al>
+  <tussenkop kopopmaak="cur">Bijlage</tussenkop>
+  <al>De <intref doc="" label-id="16913864" verwijzing-id="3282629" bwb-id="BWBR0049248" bwb-ng-variabel-deel="/Bijlage">bijlage</intref> van dit specifiek interventiebeleid is te vinden op de website van de Nederlandse Voedsel- en Warenautoriteit (<extref doc="onbekend">www.nvwa.nl/interventiebeleid)</extref>.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></tekst><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></circulaire.divisie>
+    </circulaire-tekst>
+    <circulaire-sluiting bwb-ng-variabel-deel="/SlotformulierEnOndertekening" stam-id="17003663" versie-id="29906742" id="C42871121" label-id="16913854" inwerking="2024-01-13" bron="Stcrt.2024-215" effect="nieuwe-regeling" ondertekening_bron="2023-12-19" publicatie_bron="2024-01-12" publicatie_iwt="2024-01-12" status="goed">
+  <slotformulering>
+    <al>Deze beleidsregel wordt in de Staatscourant geplaatst.</al>
+  </slotformulering>
+  <ondertekening>
+    <functie>De Minister van Volksgezondheid, Welzijn en Sport,</functie>
+    <deze>namens deze:</deze>
+    <naam>
+      <voornaam>G.J.C.M.</voornaam>
+      <achternaam>Bakker</achternaam>
+    </naam>
+    <functie>inspecteur-generaal van de Nederlandse Voedsel- en Warenautoriteit</functie>
+  </ondertekening>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></circulaire-sluiting>
+    <bijlage bwb-ng-variabel-deel="/Bijlage" stam-id="17003673" versie-id="29906752" id="C42871131" label-id="16913864" inwerking="2024-01-13" label="Bijlage" bron="Stcrt.2024-215" effect="nieuwe-regeling" ondertekening_bron="2023-12-19" publicatie_bron="2024-01-12" publicatie_iwt="2024-01-12" status="goed">
+  <kop>
+    <label>Bijlage</label>
+  </kop>
+  <al>
+    <redactie type="vervanging">Gepubliceerd op www.nvwa.nl/interventiebeleid.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></bijlage>
+  </circulaire>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stcrt" urlidentifier="stcrt-2024-215"><publicatiejaar>2024</publicatiejaar><publicatienr>215</publicatienr><uitgiftedatum isodatum="2024-01-12">12-01-2024</uitgiftedatum><ondertekeningsdatum isodatum="2023-12-19">19-12-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-13">13-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0049248&amp;g=2024-01-13" onderdeel="wetgeving" korte-verwijzing="1.0:c:BWBR0049248"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0049248&amp;z=2024-01-13&amp;g=2024-01-13" onderdeel="wetgeving" korte-verwijzing="jci1.3:c:BWBR0049248"/></jcis></meta-data></wetgeving></toestand>

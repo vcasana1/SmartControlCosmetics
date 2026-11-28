@@ -1,4 +1,4 @@
-# Coverage as of 28 November 2026
+# Coverage as of 29 November 2026
 
 This opening collection contains publisher copies of the core cosmetic instruments and a first set of related legislation. The [index](INDEX.tsv) lists the files actually archived. The [regulator and standards references](REFERENCES.md) identify live registers and additional guidance.
 
@@ -23,6 +23,8 @@ Official Journal texts and as-made UK instruments record publication. Consolidat
 For Commission Implementing Decision 2013/674/EU, the sole language expression in the Publications Office record for consolidation CELEX 02013D0674-20131126 is Swedish. The English, Spanish and Dutch collections carry their respective Official Journal editions. [Publications Office consolidation metadata](https://publications.europa.eu/resource/cellar/c4084f81-fd50-11e8-a96d-01aa75ed71a1/rdf/object/full)
 
 The Omnibus VI dossier includes the adopted text before Official Journal publication, the Council vote and the European Parliament procedure record. The Symrise and Cruelty Free Europe docket files contain full English judgments and orders and the corresponding Official Journal notices in Spanish and Dutch.
+
+The Chapters VI–VIII update adds the cosmetic labelling judgment in Case C-667/19, the Commission report on cosmetics claims, cosmetovigilance documents, the Safety Gate delegated regulation and its Dutch corrigendum, the EU recall notice template, and national material on claims and market surveillance.
 
 The indexed files retain their publisher bytes except for UK XML copies marked as adapted. Those copies use repository-local identifiers for markup and commentary cross-references. Their text nodes are identical to those in the downloaded XML. Both the archived-file and publisher SHA-256 values are in the index. Publications Office XHTML may reference separate publisher stylesheets or images. Use the linked official publication to see the publisher's rendered document. SHA-256 values in the [index](INDEX.tsv) identify the downloaded files and their byte-for-byte copies. Files missing from an older original edition are tracked in [download notes](DOWNLOAD-NOTES.md).
 

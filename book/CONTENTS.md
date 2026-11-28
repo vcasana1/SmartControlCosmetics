@@ -10,9 +10,9 @@
 | III | [Safety assessment, product information file, notification](CHAPTER-III.md) | Articles 10–13 and Annex I |
 | IV | [Restrictions for certain substances](CHAPTER-IV.md) | Articles 14–17 |
 | V | [Animal testing](CHAPTER-V.md) | Article 18 |
-| VI | Consumer information | Articles 19–21 |
-| VII | Market surveillance | Articles 22–24 |
-| VIII | Non-compliance, safeguard clause | Articles 25–28 |
+| VI | [Consumer information](CHAPTER-VI.md) | Articles 19–21 |
+| VII | [Market surveillance](CHAPTER-VII.md) | Articles 22–24 |
+| VIII | [Non-compliance, safeguard clause](CHAPTER-VIII.md) | Articles 25–28 |
 | IX | Administrative cooperation | Articles 29–30 |
 | X | Implementing measures, final provisions | Articles 31–40 |
 |  | [Bibliography](BIBLIOGRAPHY.md) | References and cited-page links |

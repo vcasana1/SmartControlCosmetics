@@ -13,5 +13,6 @@ The [index](INDEX.tsv) records successful full-text downloads. Older originals i
 
 The REACH collection includes the full Official Journal republication correcting the original and a consolidated text. The [IFRA record](eu/en/industry-guidance/IFRA.md) links to publisher copies. The [ECHA references](REFERENCES.md#european-union) link to the agency's live guidance and registers.
 
+The [Commission cosmetovigilance collection](https://single-market-economy.ec.europa.eu/sectors/cosmetics/market-surveillance_en) is archived, together with the Commission reporting guidelines, Forms A and C, and the instructions for Forms A and C from official national authorities. The downloadable national SUE contact list, Form B and the Form B instructions remained unavailable on 29.11.2026. The collection links to those documents.
 
 GitHub's secret scanner rejected two UK legislative XML files containing publisher-generated reference identifiers. The archive contains the official printer PDFs for S.I. 2019/758 and S.I. 2009/2824, with the revised text available from the publisher links in the index. Other affected UK XML snapshots have repository-local technical identifiers. The legislative and editorial text nodes were checked against the original XML and are unchanged. The index retains the original download link and checksum for each adapted file.
