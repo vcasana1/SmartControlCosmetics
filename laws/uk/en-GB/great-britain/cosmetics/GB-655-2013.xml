@@ -1,0 +1,1165 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/eur/2013/655" IdURI="http://www.legislation.gov.uk/id/eur/2013/655" NumberOfProvisions="3" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd" SchemaVersion="2.0" RestrictExtent="E+W+S+N.I." RestrictStartDate="2020-12-31"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/eur/2013/655</dc:identifier><dc:title>Commission Regulation (EU) No 655/2013 of 10 July 2013 laying down common criteria for the justification of claims used in relation to cosmetic products (Text with EEA relevance)</dc:title><dct:alternative>Commission Regulation (EU) No 655/2013</dct:alternative><dc:description>Commission Regulation (EU) No 655/2013 of 10 July 2013 laying down common criteria for the justification of claims used in relation to cosmetic products (Text with EEA relevance)</dc:description><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:source>https://webarchive.nationalarchives.gov.uk/eu-exit/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R0655</dc:source><dc:type>text</dc:type><dc:format>text/xml</dc:format><dc:language>en</dc:language><dc:modified>2024-07-04</dc:modified><dc:contributor>Expert Participation</dc:contributor><dct:valid>2020-12-31</dct:valid>
+					
+					<atom:link rel="self" href="http://www.legislation.gov.uk/eur/2013/655/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/eur/2013/655/resources" title="More Resources"/>
+					
+					
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/act" href="http://www.legislation.gov.uk/eur/2013/655" title="whole act"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/introduction" href="http://www.legislation.gov.uk/eur/2013/655/introduction" title="introduction"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/signature" href="http://www.legislation.gov.uk/eur/2013/655/signature" title="signature"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/body" href="http://www.legislation.gov.uk/eur/2013/655/body" title="body"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/annexes" href="http://www.legislation.gov.uk/eur/2013/655/annexes" title="annexes"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/date/euexitday" href="http://www.legislation.gov.uk/eur/2013/655/2020-01-31" title="2020-01-31"/><atom:link rel="http://www.legislation.gov.uk/def/date/euexitTransitionEnd" href="http://www.legislation.gov.uk/eur/2013/655/2020-12-31" title="2020-12-31"/>					
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/legislation/EffectsApplied" href="https://www.legislation.gov.uk/changes/applied/affected/eur/2013/655" title="Amended by UK"/>
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/eur/2013/655/data.rdf" title="RDF/XML"/><atom:link rel="alternate" type="application/akn+xml" href="http://www.legislation.gov.uk/eur/2013/655/data.akn" title="AKN"/><atom:link rel="alternate" type="application/xhtml+xml" href="http://www.legislation.gov.uk/eur/2013/655/data.xht" title="HTML snippet"/><atom:link rel="alternate" type="text/html" href="http://www.legislation.gov.uk/eur/2013/655/data.htm" title="Website (XHTML) Default View"/><atom:link rel="alternate" type="text/csv" href="http://www.legislation.gov.uk/eur/2013/655/data.csv" title="CSV"/><atom:link rel="alternate" type="application/pdf" href="http://www.legislation.gov.uk/eur/2013/655/data.pdf" title="PDF"/>
+					<atom:link rel="alternate" type="application/akn+xhtml" href="http://www.legislation.gov.uk/eur/2013/655/data.html" title="HTML5 snippet"/>
+
+					<atom:link rel="alternate" href="http://www.legislation.gov.uk/eur/2013/655/pdfs/eur_20130655_adopted_en.pdf" type="application/pdf" title="Original PDF"/>
+					<atom:link rel="http://purl.org/dc/terms/tableOfContents" hreflang="en" href="http://www.legislation.gov.uk/eur/2013/655/contents" title="Table of Contents"/>
+					
+					<atom:link rel="http://purl.org/dc/terms/replaces" href="http://www.legislation.gov.uk/eur/2013/655/2013-07-10" title="2013-07-10"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eur/2013/655/adopted" title="adopted"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eur/2013/655/2013-07-10" title="2013-07-10"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eur/2013/655/2020-12-31" title="2020-12-31"/>
+					
+					
+					<ukm:EUMetadata><ukm:DocumentClassification>
+            <ukm:DocumentCategory Value="euretained"/>
+            <ukm:DocumentMainType Value="EuropeanUnionRegulation"/>
+            <ukm:DocumentStatus Value="revised"/>
+         </ukm:DocumentClassification><ukm:Year Value="2013"/><ukm:Number Value="655"/><ukm:EURLexIdentifiers>
+            <ukm:Cellar Value="4821a83b-e9f9-11e2-99b0-01aa75ed71a1"/>
+            <ukm:OfficialJournal Value="JOL_2013_190_R_0031_01"/>
+            <ukm:ELI Value="reg:2013:655:oj"/>
+            <ukm:CELEX Value="32013R0655"/>
+         </ukm:EURLexIdentifiers><ukm:EnactmentDate Date="2013-07-10"/><ukm:EURLexModified Date="2016-03-21T10:41:54Z"/><ukm:EURLexExtracted Date="2018-04-27T16:12:35Z"/><ukm:XMLGenerated Date="2020-12-12T17:17:28Z"/><ukm:XMLImported Date="2020-12-13T00:18:04Z"/><ukm:Treaty Title="Treaty on the Functioning of the European Union (consolidated version 2008)" Code="TFEU_2008"/><ukm:CreatedBy Label="European Commission" URI="http://publications.europa.eu/resource/authority/corporate-body/COM"/><ukm:Subject Scheme="SubjectMatter" Label="Consumer protection" URI="http://publications.europa.eu/resource/authority/fd_070/PROT"/><ukm:Subject Scheme="EuroVoc" Label="labelling" URI="http://eurovoc.europa.eu/893"/><ukm:Subject Scheme="DirectoryCode" Label="Consumer information, education and representation" URI="http://publications.europa.eu/resource/authority/fd_555/152020"/><ukm:Subject Scheme="DirectoryCode" Label="Environment, consumers and health protection" URI="http://publications.europa.eu/resource/authority/fd_555/15"/><ukm:Subject Scheme="DirectoryCode" Label="Consumers" URI="http://publications.europa.eu/resource/authority/fd_555/1520"/><ukm:Subject Scheme="EuroVoc" Label="marketing standard" URI="http://eurovoc.europa.eu/2081"/><ukm:Subject Scheme="EuroVoc" Label="cosmetic product" URI="http://eurovoc.europa.eu/2744"/><ukm:Subject Scheme="EuroVoc" Label="consumer information" URI="http://eurovoc.europa.eu/1425"/><ukm:EURLexMetadata>
+            <WORK xmlns="">
+               <URI>
+                  <VALUE>http://publications.europa.eu/resource/cellar/4821a83b-e9f9-11e2-99b0-01aa75ed71a1</VALUE>
+                  <IDENTIFIER>4821a83b-e9f9-11e2-99b0-01aa75ed71a1</IDENTIFIER>
+                  <TYPE>cellar</TYPE>
+               </URI>
+               <SAMEAS>
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/oj/JOL_2013_190_R_0031_01</VALUE>
+                     <IDENTIFIER>JOL_2013_190_R_0031_01</IDENTIFIER>
+                     <TYPE>oj</TYPE>
+                  </URI>
+               </SAMEAS>
+               <SAMEAS>
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/eli/reg/2013/655/oj</VALUE>
+                     <IDENTIFIER>reg:2013:655:oj</IDENTIFIER>
+                     <TYPE>eli</TYPE>
+                  </URI>
+               </SAMEAS>
+               <SAMEAS>
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/celex/32013R0655</VALUE>
+                     <IDENTIFIER>32013R0655</IDENTIFIER>
+                     <TYPE>celex</TYPE>
+                  </URI>
+               </SAMEAS>
+               <IS_ABOUT type="concept">
+                  <URI>
+                     <VALUE>http://eurovoc.europa.eu/2744</VALUE>
+                     <IDENTIFIER>2744</IDENTIFIER>
+                     <TYPE>EUROVOC</TYPE>
+                  </URI>
+                  <IDENTIFIER>2744</IDENTIFIER>
+                  <PREFLABEL>cosmetic product</PREFLABEL>
+                  <ALTLABEL>beauty product</ALTLABEL>
+                  <ALTLABEL>toilet preparation</ALTLABEL>
+                  <ALTLABEL>cosmetic</ALTLABEL>
+                  <ALTLABEL>perfume</ALTLABEL>
+                  <ALTLABEL>soap</ALTLABEL>
+               </IS_ABOUT>
+               <CREATED_BY type="concept">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/authority/corporate-body/COM</VALUE>
+                     <IDENTIFIER>COM</IDENTIFIER>
+                     <TYPE>corporate-body</TYPE>
+                  </URI>
+                  <OP-CODE>COM</OP-CODE>
+                  <IDENTIFIER>COM</IDENTIFIER>
+                  <PREFLABEL>European Commission</PREFLABEL>
+                  <ALTLABEL>Commission of the European Communities</ALTLABEL>
+                  <ALTLABEL>European Commission</ALTLABEL>
+                  <ALTLABEL>Commission</ALTLABEL>
+               </CREATED_BY>
+               <WORK_PART_OF_COLLECTION_DOCUMENT type="concept">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/authority/document-collection/JO</VALUE>
+                     <IDENTIFIER>JO</IDENTIFIER>
+                     <TYPE>document-collection</TYPE>
+                  </URI>
+                  <OP-CODE>JO</OP-CODE>
+                  <IDENTIFIER>JO</IDENTIFIER>
+                  <PREFLABEL>JO</PREFLABEL>
+               </WORK_PART_OF_COLLECTION_DOCUMENT>
+               <RESOURCE_LEGAL_COMMENT_INTERNAL type="data">
+                  <VALUE>MAN2</VALUE>
+               </RESOURCE_LEGAL_COMMENT_INTERNAL>
+               <RESOURCE_LEGAL_DATE_END-OF-VALIDITY type="date">
+                  <VALUE>9999-12-31</VALUE>
+                  <YEAR>9999</YEAR>
+                  <MONTH>12</MONTH>
+                  <DAY>31</DAY>
+               </RESOURCE_LEGAL_DATE_END-OF-VALIDITY>
+               <WORK_ID_DOCUMENT type="data">
+                  <VALUE>oj:JOL_2013_190_R_0031_01</VALUE>
+               </WORK_ID_DOCUMENT>
+               <IS_ABOUT type="concept">
+                  <URI>
+                     <VALUE>http://eurovoc.europa.eu/1425</VALUE>
+                     <IDENTIFIER>1425</IDENTIFIER>
+                     <TYPE>EUROVOC</TYPE>
+                  </URI>
+                  <IDENTIFIER>1425</IDENTIFIER>
+                  <PREFLABEL>consumer information</PREFLABEL>
+                  <ALTLABEL>consumer education</ALTLABEL>
+               </IS_ABOUT>
+               <IDENTIFIER type="data">
+                  <VALUE>celex:32013R0655</VALUE>
+               </IDENTIFIER>
+               <RESOURCE_LEGAL_IS_ABOUT_SUBJECT-MATTER type="concept_level">
+                  <RESOURCE_LEGAL_IS_ABOUT_SUBJECT-MATTER_1 type="concept">
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/authority/fd_070/PROT</VALUE>
+                        <IDENTIFIER>PROT</IDENTIFIER>
+                        <TYPE>fd_070</TYPE>
+                     </URI>
+                     <OP-CODE>PROT</OP-CODE>
+                     <IDENTIFIER>PROT</IDENTIFIER>
+                     <PREFLABEL>Consumer protection</PREFLABEL>
+                  </RESOURCE_LEGAL_IS_ABOUT_SUBJECT-MATTER_1>
+               </RESOURCE_LEGAL_IS_ABOUT_SUBJECT-MATTER>
+               <IDENTIFIER type="data">
+                  <VALUE>32013R0655</VALUE>
+               </IDENTIFIER>
+               <WORK_IS_ABOUT_CONCEPT_EUROVOC type="concept_facet">
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_CONCEPT type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/893</VALUE>
+                        <IDENTIFIER>893</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>893</IDENTIFIER>
+                     <PREFLABEL>labelling</PREFLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_CONCEPT>
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_TT type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/87</VALUE>
+                        <IDENTIFIER>87</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>87</IDENTIFIER>
+                     <PREFLABEL>preparation for market</PREFLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_TT>
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_DOM type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/100147</VALUE>
+                        <IDENTIFIER>100147</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>20</IDENTIFIER>
+                     <PREFLABEL>20 TRADE</PREFLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_DOM>
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_MTH type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/100196</VALUE>
+                        <IDENTIFIER>100196</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>2031</IDENTIFIER>
+                     <PREFLABEL>2031 marketing</PREFLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_MTH>
+               </WORK_IS_ABOUT_CONCEPT_EUROVOC>
+               <RESOURCE_LEGAL_INFORMATION_MISCELLANEOUS type="data">
+                  <VALUE>{P/EEE|http://publications.europa.eu/resource/authority/fd_400/P%2FEEE}</VALUE>
+               </RESOURCE_LEGAL_INFORMATION_MISCELLANEOUS>
+               <LASTMODIFICATIONDATE type="date">
+                  <VALUE>2016-03-21T11:41:54.224+01:00</VALUE>
+                  <YEAR>2016</YEAR>
+                  <MONTH>03</MONTH>
+                  <DAY>21</DAY>
+               </LASTMODIFICATIONDATE>
+               <WORK_HAS_RESOURCE-TYPE type="concept">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/authority/resource-type/REG</VALUE>
+                     <IDENTIFIER>REG</IDENTIFIER>
+                     <TYPE>resource-type</TYPE>
+                  </URI>
+                  <OP-CODE>REG</OP-CODE>
+                  <IDENTIFIER>REG</IDENTIFIER>
+                  <PREFLABEL>Regulation</PREFLABEL>
+                  <ALTLABEL>Regulations</ALTLABEL>
+               </WORK_HAS_RESOURCE-TYPE>
+               <ELI type="data">
+                  <VALUE>http://data.europa.eu/eli/reg/2013/655/oj</VALUE>
+               </ELI>
+               <IS_ABOUT type="concept">
+                  <URI>
+                     <VALUE>http://eurovoc.europa.eu/2081</VALUE>
+                     <IDENTIFIER>2081</IDENTIFIER>
+                     <TYPE>EUROVOC</TYPE>
+                  </URI>
+                  <IDENTIFIER>2081</IDENTIFIER>
+                  <PREFLABEL>marketing standard</PREFLABEL>
+                  <ALTLABEL>grading</ALTLABEL>
+               </IS_ABOUT>
+               <RESOURCE_LEGAL_HAS_TYPE_ACT_CONCEPT_TYPE_ACT type="concept">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/authority/fd_030/REGL</VALUE>
+                     <IDENTIFIER>REGL</IDENTIFIER>
+                     <TYPE>fd_030</TYPE>
+                  </URI>
+                  <OP-CODE>REGL</OP-CODE>
+                  <IDENTIFIER>REGL</IDENTIFIER>
+                  <PREFLABEL>Regulation</PREFLABEL>
+               </RESOURCE_LEGAL_HAS_TYPE_ACT_CONCEPT_TYPE_ACT>
+               <RESOURCE_LEGAL_NUMBER_NATURAL type="data">
+                  <VALUE>655</VALUE>
+               </RESOURCE_LEGAL_NUMBER_NATURAL>
+               <WORK_CITES_WORK type="link">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/cellar/5e35d0a4-5bbe-44f2-946e-7fd441d23919</VALUE>
+                     <IDENTIFIER>5e35d0a4-5bbe-44f2-946e-7fd441d23919</IDENTIFIER>
+                     <TYPE>cellar</TYPE>
+                  </URI>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/celex/32004R2006</VALUE>
+                        <IDENTIFIER>32004R2006</IDENTIFIER>
+                        <TYPE>celex</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/eli/reg/2004/2006/oj</VALUE>
+                        <IDENTIFIER>reg:2004:2006:oj</IDENTIFIER>
+                        <TYPE>eli</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/oj/JOL_2004_364_R_0001_01</VALUE>
+                        <IDENTIFIER>JOL_2004_364_R_0001_01</IDENTIFIER>
+                        <TYPE>oj</TYPE>
+                     </URI>
+                  </SAMEAS>
+               </WORK_CITES_WORK>
+               <RESOURCE_LEGAL_BASED_ON_RESOURCE_LEGAL type="link">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97</VALUE>
+                     <IDENTIFIER>4100396c-575c-4150-8d92-e7c23ab1ce97</IDENTIFIER>
+                     <TYPE>cellar</TYPE>
+                  </URI>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/oj/JOL_2009_342_R_0059_01</VALUE>
+                        <IDENTIFIER>JOL_2009_342_R_0059_01</IDENTIFIER>
+                        <TYPE>oj</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/eli/reg/2009/1223/oj</VALUE>
+                        <IDENTIFIER>reg:2009:1223:oj</IDENTIFIER>
+                        <TYPE>eli</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/celex/32009R1223</VALUE>
+                        <IDENTIFIER>32009R1223</IDENTIFIER>
+                        <TYPE>celex</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <ANNOTATION>
+                     <SUBPARAGRAPH>2</SUBPARAGRAPH>
+                     <PARAGRAPH>2</PARAGRAPH>
+                     <ARTICLE>20</ARTICLE>
+                     <COMMENT_ON_LEGAL_BASIS>A20P2L2</COMMENT_ON_LEGAL_BASIS>
+                     <BUILD_INFO>cdm:CDM_2.1.6  tdm:1523  xslt:3945 saxon:9.0.0.1J JVM:1.6.0_29 metaconvJar:1.1.6 builddate:17/07/2013 14:10:22</BUILD_INFO>
+                  </ANNOTATION>
+               </RESOURCE_LEGAL_BASED_ON_RESOURCE_LEGAL>
+               <WORK_CITES_WORK type="link">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/cellar/a9fc8ae5-d34e-4c3d-a649-ab10454540f0</VALUE>
+                     <IDENTIFIER>a9fc8ae5-d34e-4c3d-a649-ab10454540f0</IDENTIFIER>
+                     <TYPE>cellar</TYPE>
+                  </URI>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/oj/JOL_1997_144_R_0019_008</VALUE>
+                        <IDENTIFIER>JOL_1997_144_R_0019_008</IDENTIFIER>
+                        <TYPE>oj</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/eli/dir/1997/7/oj</VALUE>
+                        <IDENTIFIER>dir:1997:7:oj</IDENTIFIER>
+                        <TYPE>eli</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/celex/31997L0007</VALUE>
+                        <IDENTIFIER>31997L0007</IDENTIFIER>
+                        <TYPE>celex</TYPE>
+                     </URI>
+                  </SAMEAS>
+               </WORK_CITES_WORK>
+               <RESOURCE_LEGAL_REPERTOIRE type="data">
+                  <VALUE>REP</VALUE>
+               </RESOURCE_LEGAL_REPERTOIRE>
+               <RESOURCE_LEGAL_NUMBER_NATURAL_CELEX type="data">
+                  <VALUE>0655</VALUE>
+               </RESOURCE_LEGAL_NUMBER_NATURAL_CELEX>
+               <BASED_ON type="concept">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/authority/treaty/TFEU_2008</VALUE>
+                     <IDENTIFIER>TFEU_2008</IDENTIFIER>
+                     <TYPE>treaty</TYPE>
+                  </URI>
+                  <OP-CODE>TFEU_2008</OP-CODE>
+                  <IDENTIFIER>TFEU_2008</IDENTIFIER>
+                  <PREFLABEL>Treaty on the Functioning of the European Union (consolidated version 2008)</PREFLABEL>
+                  <ALTLABEL>TFEU (2008)</ALTLABEL>
+                  <ALTLABEL>Consolidated version of the Treaty on the Functioning of the European Union (2008)</ALTLABEL>
+               </BASED_ON>
+               <DATE type="date">
+                  <VALUE>9999-12-31</VALUE>
+                  <YEAR>9999</YEAR>
+                  <MONTH>12</MONTH>
+                  <DAY>31</DAY>
+               </DATE>
+               <ID_SECTOR type="data">
+                  <VALUE>3</VALUE>
+               </ID_SECTOR>
+               <DATE_CREATION_LEGACY type="date">
+                  <VALUE>2013-07-11</VALUE>
+                  <YEAR>2013</YEAR>
+                  <MONTH>07</MONTH>
+                  <DAY>11</DAY>
+               </DATE_CREATION_LEGACY>
+               <WORK_DATE_DOCUMENT type="date">
+                  <VALUE>2013-07-10</VALUE>
+                  <YEAR>2013</YEAR>
+                  <MONTH>07</MONTH>
+                  <DAY>10</DAY>
+               </WORK_DATE_DOCUMENT>
+               <DATE type="date">
+                  <VALUE>2013-07-10</VALUE>
+                  <YEAR>2013</YEAR>
+                  <MONTH>07</MONTH>
+                  <DAY>10</DAY>
+               </DATE>
+               <DATE type="date">
+                  <VALUE>2013-07-12</VALUE>
+                  <YEAR>2013</YEAR>
+                  <MONTH>07</MONTH>
+                  <DAY>12</DAY>
+               </DATE>
+               <DATE_DOCUMENT type="date">
+                  <VALUE>2013-07-10</VALUE>
+                  <YEAR>2013</YEAR>
+                  <MONTH>07</MONTH>
+                  <DAY>10</DAY>
+               </DATE_DOCUMENT>
+               <WORK_CREATED_BY_AGENT type="concept">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/authority/corporate-body/COM</VALUE>
+                     <IDENTIFIER>COM</IDENTIFIER>
+                     <TYPE>corporate-body</TYPE>
+                  </URI>
+                  <OP-CODE>COM</OP-CODE>
+                  <IDENTIFIER>COM</IDENTIFIER>
+                  <PREFLABEL>European Commission</PREFLABEL>
+                  <ALTLABEL>Commission of the European Communities</ALTLABEL>
+                  <ALTLABEL>European Commission</ALTLABEL>
+                  <ALTLABEL>Commission</ALTLABEL>
+               </WORK_CREATED_BY_AGENT>
+               <RESOURCE_LEGAL_IS_ABOUT_CONCEPT_DIRECTORY-CODE type="concept_level">
+                  <RESOURCE_LEGAL_IS_ABOUT_CONCEPT_DIRECTORY-CODE_3 type="concept">
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/authority/fd_555/152020</VALUE>
+                        <IDENTIFIER>152020</IDENTIFIER>
+                        <TYPE>fd_555</TYPE>
+                     </URI>
+                     <OP-CODE>152020</OP-CODE>
+                     <IDENTIFIER>152020</IDENTIFIER>
+                     <PREFLABEL>Consumer information, education and representation</PREFLABEL>
+                  </RESOURCE_LEGAL_IS_ABOUT_CONCEPT_DIRECTORY-CODE_3>
+                  <RESOURCE_LEGAL_IS_ABOUT_CONCEPT_DIRECTORY-CODE_1 type="concept">
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/authority/fd_555/15</VALUE>
+                        <IDENTIFIER>15</IDENTIFIER>
+                        <TYPE>fd_555</TYPE>
+                     </URI>
+                     <OP-CODE>15</OP-CODE>
+                     <IDENTIFIER>15</IDENTIFIER>
+                     <PREFLABEL>Environment, consumers and health protection</PREFLABEL>
+                  </RESOURCE_LEGAL_IS_ABOUT_CONCEPT_DIRECTORY-CODE_1>
+                  <RESOURCE_LEGAL_IS_ABOUT_CONCEPT_DIRECTORY-CODE_2 type="concept">
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/authority/fd_555/1520</VALUE>
+                        <IDENTIFIER>1520</IDENTIFIER>
+                        <TYPE>fd_555</TYPE>
+                     </URI>
+                     <OP-CODE>1520</OP-CODE>
+                     <IDENTIFIER>1520</IDENTIFIER>
+                     <PREFLABEL>Consumers</PREFLABEL>
+                  </RESOURCE_LEGAL_IS_ABOUT_CONCEPT_DIRECTORY-CODE_2>
+               </RESOURCE_LEGAL_IS_ABOUT_CONCEPT_DIRECTORY-CODE>
+               <RESOURCE_LEGAL_TYPE type="data">
+                  <VALUE>R</VALUE>
+               </RESOURCE_LEGAL_TYPE>
+               <RESOURCE_LEGAL_IN-FORCE type="data">
+                  <VALUE>true</VALUE>
+               </RESOURCE_LEGAL_IN-FORCE>
+               <IS_ABOUT type="concept">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/authority/fd_555/152020</VALUE>
+                     <IDENTIFIER>152020</IDENTIFIER>
+                     <TYPE>fd_555</TYPE>
+                  </URI>
+                  <OP-CODE>152020</OP-CODE>
+                  <IDENTIFIER>152020</IDENTIFIER>
+                  <PREFLABEL>Consumer information, education and representation</PREFLABEL>
+               </IS_ABOUT>
+               <RESOURCE_LEGAL_YEAR type="data">
+                  <VALUE>2013</VALUE>
+               </RESOURCE_LEGAL_YEAR>
+               <WORK_CITES_WORK type="link">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/cellar/4c8ec05e-e077-4151-a617-5b003fb3a8bf</VALUE>
+                     <IDENTIFIER>4c8ec05e-e077-4151-a617-5b003fb3a8bf</IDENTIFIER>
+                     <TYPE>cellar</TYPE>
+                  </URI>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/celex/32006L0114</VALUE>
+                        <IDENTIFIER>32006L0114</IDENTIFIER>
+                        <TYPE>celex</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/eli/dir/2006/114/oj</VALUE>
+                        <IDENTIFIER>dir:2006:114:oj</IDENTIFIER>
+                        <TYPE>eli</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/oj/JOL_2006_376_R_0021_01</VALUE>
+                        <IDENTIFIER>JOL_2006_376_R_0021_01</IDENTIFIER>
+                        <TYPE>oj</TYPE>
+                     </URI>
+                  </SAMEAS>
+               </WORK_CITES_WORK>
+               <ID_CELEX type="data">
+                  <VALUE>32013R0655</VALUE>
+               </ID_CELEX>
+               <IS_ABOUT type="concept">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/authority/fd_070/PROT</VALUE>
+                     <IDENTIFIER>PROT</IDENTIFIER>
+                     <TYPE>fd_070</TYPE>
+                  </URI>
+                  <OP-CODE>PROT</OP-CODE>
+                  <IDENTIFIER>PROT</IDENTIFIER>
+                  <PREFLABEL>Consumer protection</PREFLABEL>
+               </IS_ABOUT>
+               <YEAR type="data">
+                  <VALUE>2013</VALUE>
+               </YEAR>
+               <RESOURCE_LEGAL_ELI type="data">
+                  <VALUE>http://data.europa.eu/eli/reg/2013/655/oj</VALUE>
+               </RESOURCE_LEGAL_ELI>
+               <IDENTIFIER type="data">
+                  <VALUE>1116295</VALUE>
+               </IDENTIFIER>
+               <RESOURCE_LEGAL_DATE_ENTRY-INTO-FORCE type="date">
+                  <VALUE>2013-07-12</VALUE>
+                  <YEAR>2013</YEAR>
+                  <MONTH>07</MONTH>
+                  <DAY>12</DAY>
+                  <ANNOTATION>
+                     <TYPE_OF_DATE>{EV|http://publications.europa.eu/resource/authority/fd_335/EV}</TYPE_OF_DATE>
+                     <COMMENT_ON_DATE>{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} + 1 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 3</COMMENT_ON_DATE>
+                     <BUILD_INFO>cdm:CDM_2.1.6  tdm:1523  xslt:3945 saxon:9.0.0.1J JVM:1.6.0_29 metaconvJar:1.1.6 builddate:17/07/2013 14:10:22</BUILD_INFO>
+                  </ANNOTATION>
+               </RESOURCE_LEGAL_DATE_ENTRY-INTO-FORCE>
+               <RESOURCE_LEGAL_BASED_ON_CONCEPT_TREATY type="concept">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/authority/treaty/TFEU_2008</VALUE>
+                     <IDENTIFIER>TFEU_2008</IDENTIFIER>
+                     <TYPE>treaty</TYPE>
+                  </URI>
+                  <OP-CODE>TFEU_2008</OP-CODE>
+                  <IDENTIFIER>TFEU_2008</IDENTIFIER>
+                  <PREFLABEL>Treaty on the Functioning of the European Union (consolidated version 2008)</PREFLABEL>
+                  <ALTLABEL>TFEU (2008)</ALTLABEL>
+                  <ALTLABEL>Consolidated version of the Treaty on the Functioning of the European Union (2008)</ALTLABEL>
+               </RESOURCE_LEGAL_BASED_ON_CONCEPT_TREATY>
+               <IS_ABOUT type="concept">
+                  <URI>
+                     <VALUE>http://eurovoc.europa.eu/893</VALUE>
+                     <IDENTIFIER>893</IDENTIFIER>
+                     <TYPE>EUROVOC</TYPE>
+                  </URI>
+                  <IDENTIFIER>893</IDENTIFIER>
+                  <PREFLABEL>labelling</PREFLABEL>
+               </IS_ABOUT>
+               <WORK_ID_DOCUMENT type="data">
+                  <VALUE>celex:32013R0655</VALUE>
+               </WORK_ID_DOCUMENT>
+               <WORK_CITES_WORK type="link">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/cellar/e65a37c1-9eff-4170-8f0c-9ef693091b8f</VALUE>
+                     <IDENTIFIER>e65a37c1-9eff-4170-8f0c-9ef693091b8f</IDENTIFIER>
+                     <TYPE>cellar</TYPE>
+                  </URI>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/eli/dir/2002/65/oj</VALUE>
+                        <IDENTIFIER>dir:2002:65:oj</IDENTIFIER>
+                        <TYPE>eli</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/oj/JOL_2002_271_R_0016_01</VALUE>
+                        <IDENTIFIER>JOL_2002_271_R_0016_01</IDENTIFIER>
+                        <TYPE>oj</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/celex/32002L0065</VALUE>
+                        <IDENTIFIER>32002L0065</IDENTIFIER>
+                        <TYPE>celex</TYPE>
+                     </URI>
+                  </SAMEAS>
+               </WORK_CITES_WORK>
+               <BASED_ON type="link">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97</VALUE>
+                     <IDENTIFIER>4100396c-575c-4150-8d92-e7c23ab1ce97</IDENTIFIER>
+                     <TYPE>cellar</TYPE>
+                  </URI>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/oj/JOL_2009_342_R_0059_01</VALUE>
+                        <IDENTIFIER>JOL_2009_342_R_0059_01</IDENTIFIER>
+                        <TYPE>oj</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/eli/reg/2009/1223/oj</VALUE>
+                        <IDENTIFIER>reg:2009:1223:oj</IDENTIFIER>
+                        <TYPE>eli</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/celex/32009R1223</VALUE>
+                        <IDENTIFIER>32009R1223</IDENTIFIER>
+                        <TYPE>celex</TYPE>
+                     </URI>
+                  </SAMEAS>
+               </BASED_ON>
+               <WORK_IS_ABOUT_CONCEPT_EUROVOC type="concept_facet">
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_CONCEPT type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/2081</VALUE>
+                        <IDENTIFIER>2081</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>2081</IDENTIFIER>
+                     <PREFLABEL>marketing standard</PREFLABEL>
+                     <ALTLABEL>grading</ALTLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_CONCEPT>
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_TT type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/13</VALUE>
+                        <IDENTIFIER>13</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>13</IDENTIFIER>
+                     <PREFLABEL>marketing</PREFLABEL>
+                     <ALTLABEL>marketing campaign</ALTLABEL>
+                     <ALTLABEL>marketing policy</ALTLABEL>
+                     <ALTLABEL>marketing structure</ALTLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_TT>
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_DOM type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/100147</VALUE>
+                        <IDENTIFIER>100147</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>20</IDENTIFIER>
+                     <PREFLABEL>20 TRADE</PREFLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_DOM>
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_MTH type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/100196</VALUE>
+                        <IDENTIFIER>100196</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>2031</IDENTIFIER>
+                     <PREFLABEL>2031 marketing</PREFLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_MTH>
+               </WORK_IS_ABOUT_CONCEPT_EUROVOC>
+               <IDENTIFIER type="data">
+                  <VALUE>http://data.europa.eu/eli/reg/2013/655/oj</VALUE>
+               </IDENTIFIER>
+               <RESOURCE_LEGAL_ID_CELEX type="data">
+                  <VALUE>32013R0655</VALUE>
+               </RESOURCE_LEGAL_ID_CELEX>
+               <WORK_PART_OF_COLLECTION_DOCUMENT type="concept">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/authority/document-collection/CELEX</VALUE>
+                     <IDENTIFIER>CELEX</IDENTIFIER>
+                     <TYPE>document-collection</TYPE>
+                  </URI>
+                  <OP-CODE>CELEX</OP-CODE>
+                  <IDENTIFIER>CELEX</IDENTIFIER>
+                  <PREFLABEL>CELEX</PREFLABEL>
+               </WORK_PART_OF_COLLECTION_DOCUMENT>
+               <WORK_TABLE-OF-CONTENTS type="data">
+                  <VALUE>
+         &lt;table-of-contents&gt;
+            &lt;p&gt;0031 - 0032&lt;/p&gt;
+            &lt;p&gt;ANX P 0033 - 0033&lt;/p&gt;
+         &lt;/table-of-contents&gt;
+      </VALUE>
+               </WORK_TABLE-OF-CONTENTS>
+               <WORK_CITES_WORK type="link">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/cellar/7fecf696-5eda-47b3-b838-0202aca4f2dd</VALUE>
+                     <IDENTIFIER>7fecf696-5eda-47b3-b838-0202aca4f2dd</IDENTIFIER>
+                     <TYPE>cellar</TYPE>
+                  </URI>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/celex/32005L0029</VALUE>
+                        <IDENTIFIER>32005L0029</IDENTIFIER>
+                        <TYPE>celex</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/oj/JOL_2005_149_R_0022_01</VALUE>
+                        <IDENTIFIER>JOL_2005_149_R_0022_01</IDENTIFIER>
+                        <TYPE>oj</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/eli/dir/2005/29/oj</VALUE>
+                        <IDENTIFIER>dir:2005:29:oj</IDENTIFIER>
+                        <TYPE>eli</TYPE>
+                     </URI>
+                  </SAMEAS>
+               </WORK_CITES_WORK>
+               <RESOURCE_LEGAL_PUBLISHED_IN_OFFICIAL-JOURNAL type="link">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/cellar/9c423223-e9f1-11e2-99b0-01aa75ed71a1</VALUE>
+                     <IDENTIFIER>9c423223-e9f1-11e2-99b0-01aa75ed71a1</IDENTIFIER>
+                     <TYPE>cellar</TYPE>
+                  </URI>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/oj/JOL_2013_190_R</VALUE>
+                        <IDENTIFIER>JOL_2013_190_R</IDENTIFIER>
+                        <TYPE>oj</TYPE>
+                     </URI>
+                  </SAMEAS>
+               </RESOURCE_LEGAL_PUBLISHED_IN_OFFICIAL-JOURNAL>
+               <WORK_IS_ABOUT_CONCEPT_EUROVOC type="concept_facet">
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_CONCEPT type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/2744</VALUE>
+                        <IDENTIFIER>2744</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>2744</IDENTIFIER>
+                     <PREFLABEL>cosmetic product</PREFLABEL>
+                     <ALTLABEL>beauty product</ALTLABEL>
+                     <ALTLABEL>toilet preparation</ALTLABEL>
+                     <ALTLABEL>cosmetic</ALTLABEL>
+                     <ALTLABEL>perfume</ALTLABEL>
+                     <ALTLABEL>soap</ALTLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_CONCEPT>
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_TT type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/3798</VALUE>
+                        <IDENTIFIER>3798</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>3798</IDENTIFIER>
+                     <PREFLABEL>special chemicals</PREFLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_TT>
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_DOM type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/100160</VALUE>
+                        <IDENTIFIER>100160</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>68</IDENTIFIER>
+                     <PREFLABEL>68 INDUSTRY</PREFLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_DOM>
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_MTH type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/100269</VALUE>
+                        <IDENTIFIER>100269</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>6811</IDENTIFIER>
+                     <PREFLABEL>6811 chemistry</PREFLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_MTH>
+               </WORK_IS_ABOUT_CONCEPT_EUROVOC>
+               <IDENTIFIER type="data">
+                  <VALUE>oj:JOL_2013_190_R_0031_01</VALUE>
+               </IDENTIFIER>
+               <WORK_IS_ABOUT_CONCEPT_EUROVOC type="concept_facet">
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_CONCEPT type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/1425</VALUE>
+                        <IDENTIFIER>1425</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>1425</IDENTIFIER>
+                     <PREFLABEL>consumer information</PREFLABEL>
+                     <ALTLABEL>consumer education</ALTLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_CONCEPT>
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_TT type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/138</VALUE>
+                        <IDENTIFIER>138</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>138</IDENTIFIER>
+                     <PREFLABEL>consumer</PREFLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_TT>
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_DOM type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/100147</VALUE>
+                        <IDENTIFIER>100147</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>20</IDENTIFIER>
+                     <PREFLABEL>20 TRADE</PREFLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_DOM>
+                  <WORK_IS_ABOUT_CONCEPT_EUROVOC_MTH type="concept">
+                     <URI>
+                        <VALUE>http://eurovoc.europa.eu/100195</VALUE>
+                        <IDENTIFIER>100195</IDENTIFIER>
+                        <TYPE>EUROVOC</TYPE>
+                     </URI>
+                     <IDENTIFIER>2026</IDENTIFIER>
+                     <PREFLABEL>2026 consumption</PREFLABEL>
+                  </WORK_IS_ABOUT_CONCEPT_EUROVOC_MTH>
+               </WORK_IS_ABOUT_CONCEPT_EUROVOC>
+               <WORK_CITES_WORK type="link">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/cellar/32ccd7e9-cbf5-4852-88f1-7baba5adc482</VALUE>
+                     <IDENTIFIER>32ccd7e9-cbf5-4852-88f1-7baba5adc482</IDENTIFIER>
+                     <TYPE>cellar</TYPE>
+                  </URI>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/oj/JOL_1998_166_R_0051_016</VALUE>
+                        <IDENTIFIER>JOL_1998_166_R_0051_016</IDENTIFIER>
+                        <TYPE>oj</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/eli/dir/1998/27/oj</VALUE>
+                        <IDENTIFIER>dir:1998:27:oj</IDENTIFIER>
+                        <TYPE>eli</TYPE>
+                     </URI>
+                  </SAMEAS>
+                  <SAMEAS>
+                     <URI>
+                        <VALUE>http://publications.europa.eu/resource/celex/31998L0027</VALUE>
+                        <IDENTIFIER>31998L0027</IDENTIFIER>
+                        <TYPE>celex</TYPE>
+                     </URI>
+                  </SAMEAS>
+               </WORK_CITES_WORK>
+               <DATE type="date">
+                  <VALUE>2013-07-11</VALUE>
+                  <YEAR>2013</YEAR>
+                  <MONTH>07</MONTH>
+                  <DAY>11</DAY>
+               </DATE>
+               <TYPE>cdm:legislation_secondary</TYPE>
+               <TYPE>cdm:resource_legal</TYPE>
+               <TYPE>R</TYPE>
+               <TYPE>cdm:regulation</TYPE>
+               <TYPE>cdm:work</TYPE>
+            </WORK>
+            <EXPRESSION xmlns="">
+               <URI>
+                  <VALUE>http://publications.europa.eu/resource/cellar/4821a83b-e9f9-11e2-99b0-01aa75ed71a1.0006</VALUE>
+                  <IDENTIFIER>4821a83b-e9f9-11e2-99b0-01aa75ed71a1.0006</IDENTIFIER>
+                  <TYPE>cellar</TYPE>
+               </URI>
+               <SAMEAS>
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/uriserv/OJ.L_.2013.190.01.0031.01.ENG</VALUE>
+                     <IDENTIFIER>OJ.L_.2013.190.01.0031.01.ENG</IDENTIFIER>
+                     <TYPE>uriserv</TYPE>
+                  </URI>
+               </SAMEAS>
+               <SAMEAS>
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/celex/32013R0655.ENG</VALUE>
+                     <IDENTIFIER>32013R0655.ENG</IDENTIFIER>
+                     <TYPE>celex</TYPE>
+                  </URI>
+               </SAMEAS>
+               <SAMEAS>
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/oj/JOL_2013_190_R_0031_01.ENG</VALUE>
+                     <IDENTIFIER>JOL_2013_190_R_0031_01.ENG</IDENTIFIER>
+                     <TYPE>oj</TYPE>
+                  </URI>
+               </SAMEAS>
+               <EXPRESSION_USES_LANGUAGE type="concept">
+                  <URI>
+                     <VALUE>http://publications.europa.eu/resource/authority/language/ENG</VALUE>
+                     <IDENTIFIER>ENG</IDENTIFIER>
+                     <TYPE>language</TYPE>
+                  </URI>
+                  <OP-CODE>ENG</OP-CODE>
+                  <IDENTIFIER>ENG</IDENTIFIER>
+                  <PREFLABEL>English</PREFLABEL>
+                  <ALTLABEL>English</ALTLABEL>
+               </EXPRESSION_USES_LANGUAGE>
+               <EXPRESSION_TITLE type="data">
+                  <VALUE>Commission Regulation (EU) No 655/2013 of 10 July 2013 laying down common criteria for the justification of claims used in relation to cosmetic products  Text with EEA relevance</VALUE>
+               </EXPRESSION_TITLE>
+               <LANG type="data">
+                  <VALUE>eng</VALUE>
+               </LANG>
+               <LASTMODIFICATIONDATE type="date">
+                  <VALUE>2014-03-10T09:59:53.314+01:00</VALUE>
+                  <YEAR>2014</YEAR>
+                  <MONTH>03</MONTH>
+                  <DAY>10</DAY>
+               </LASTMODIFICATIONDATE>
+               <TITLE type="data">
+                  <VALUE>CELEX1</VALUE>
+               </TITLE>
+               <TITLE type="data">
+                  <VALUE>Commission Regulation (EU) No 655/2013 of 10 July 2013 laying down common criteria for the justification of claims used in relation to cosmetic products  Text with EEA relevance</VALUE>
+               </TITLE>
+               <LANG type="data">
+                  <VALUE>en</VALUE>
+               </LANG>
+            </EXPRESSION>
+         </ukm:EURLexMetadata><ukm:DocumentCurrentStatus><ukm:UKAmended Value="true"/></ukm:DocumentCurrentStatus></ukm:EUMetadata>
+					
+
+                    
+									 
+					<ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/eur/2013/655/pdfs/eur_20130655_adopted_en.pdf" Date="2013-07-11" Size="732444"/> </ukm:Alternatives>
+					
+					<ukm:Statistics>
+									<ukm:TotalParagraphs Value="24"/>
+									<ukm:BodyParagraphs Value="3"/>
+									<ukm:ScheduleParagraphs Value="21"/>
+									<ukm:AttachmentParagraphs Value="0"/>
+									<ukm:TotalImages Value="0"/>
+								</ukm:Statistics>
+				</ukm:Metadata><EURetained>
+      <EUPrelims DocumentURI="http://www.legislation.gov.uk/eur/2013/655/introduction" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/introduction" RestrictExtent="E+W+S+N.I." RestrictStartDate="2013-07-10">
+         <MultilineTitle>
+            <Text>
+               <Uppercase>Commission Regulation</Uppercase> (EU) No 655/2013</Text>
+            <Text>of 10 July 2013</Text>
+            <Text>laying down common criteria for the justification of claims used in relation to cosmetic products</Text>
+            <Text>(Text with EEA relevance)</Text>
+         </MultilineTitle>
+         <EUPreamble>
+            <P>
+               <Text>THE EUROPEAN COMMISSION,</Text>
+            </P>
+            <P>
+               <Text>Having regard to the Treaty on the Functioning of the European Union,</Text>
+            </P>
+            <P>
+               <Text>Having regard to Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products<FootnoteRef Ref="f00001"/>, and in particular the second subparagraph of Article 20(2) thereof,</Text>
+            </P>
+            <P>
+               <Text>Whereas:</Text>
+            </P>
+            <Division>
+               <Number>(1)</Number>
+               <P>
+                  <Text>End users as defined in Article 2(1)(f) of Regulation (EC) No 1223/2009 are faced with a wide diversity of claims relating to the function, content and effects of a cosmetic product. As cosmetic products play such a big part in end users’ lives, it is important to ensure that the information conveyed to them through such claims is useful, understandable and reliable, and that it enables them to take informed decisions and to choose the products that best suit their needs and expectations.</Text>
+               </P>
+            </Division>
+            <Division>
+               <Number>(2)</Number>
+               <P>
+                  <Text>Product claims of cosmetic products serve mainly to inform end users about the characteristics and qualities of the products. Those claims are essential ways of differentiating between products. They also contribute to stimulating innovation and fostering competition.</Text>
+               </P>
+            </Division>
+            <Division>
+               <Number>(3)</Number>
+               <P>
+                  <Text>Common criteria should be laid down at Union level in order to justify the use of a claim made in relation to cosmetic products. The main objective of laying down common criteria is to guarantee a high level of protection for end users, in particular from misleading claims in relation to cosmetic products. A common approach at Union level should also ensure better convergence of actions taken by the Member States’ competent authorities, and prevent distortions in the internal market. Such an approach should also enhance cooperation between national authorities responsible for the enforcement of consumer protection as laid down in Regulation (EC) No 2006/2004 of the European Parliament and of the Council of 27 October 2004 on cooperation between national authorities responsible for the enforcement of consumer protection laws (the Regulation on consumer protection cooperation)<FootnoteRef Ref="f00002"/>.</Text>
+               </P>
+            </Division>
+            <Division>
+               <Number>(4)</Number>
+               <P>
+                  <Text>Article 20 of Regulation (EC) No 1223/2009 applies to products that fall under the definition of a cosmetic product in Article 2 of this Regulation. The common criteria only apply when it has been assessed that the product in question is indeed a cosmetic product. It is for the national competent authorities and national courts to decide on a case-by-case basis which regulatory framework applies.</Text>
+               </P>
+            </Division>
+            <Division>
+               <Number>(5)</Number>
+               <P>
+                  <Text>The common criteria should apply without prejudice to Directive 2005/29/EC of the European Parliament and of the Council of 11 May 2005 concerning unfair business-to-consumer commercial practices in the internal market and amending Council Directive 84/450/EEC, Directives 97/7/EC, 98/27/EC and 2002/65/EC of the European Parliament and of the Council and Regulation (EC) No 2006/2004 of the European Parliament and of the Council (‘Unfair Commercial Practices Directive’)<FootnoteRef Ref="f00003"/>, to Directive 2006/114/EC of the European Parliament and of the Council of 12 December 2006 concerning misleading and comparative advertising<FootnoteRef Ref="f00004"/>, and to other applicable Union legislation.</Text>
+               </P>
+            </Division>
+            <Division>
+               <Number>(6)</Number>
+               <P>
+                  <Text>A flexible approach should be taken towards communicating the messages to end users so as to take into account the social, linguistic and cultural diversity of the Union and to preserve the innovation and the competitiveness of European industry. Such an approach is consistent with the principles enunciated by the Court of Justice, which has pointed out on several occasions that, in order to determine whether a claim is capable of misleading the consumer, it is necessary to consider the latter’s expectations, taking account of the specific context and circumstances in which the claim is made, including social, cultural and linguistic factors<FootnoteRef Ref="f00005"/>.</Text>
+               </P>
+            </Division>
+            <Division>
+               <Number>(7)</Number>
+               <P>
+                  <Text>Whilst ensuring that the same principles are respected throughout the Union, the common criteria should not aim at defining and specifying the wording that can be used for cosmetic product claims.</Text>
+               </P>
+            </Division>
+            <Division>
+               <Number>(8)</Number>
+               <P>
+                  <Text>In order to ensure that the common criteria for cosmetic claims apply from the same date as Regulation (EC) No 1223/2009, this Regulation should apply from 11 July 2013.</Text>
+               </P>
+            </Division>
+            <Division>
+               <Number>(9)</Number>
+               <P>
+                  <Text>The measures provided for in this Regulation are in accordance with the opinion of the Standing Committee on Cosmetic Products,</Text>
+               </P>
+            </Division>
+            <P>
+               <Text>HAS ADOPTED THIS REGULATION:</Text>
+            </P>
+         </EUPreamble>
+      </EUPrelims>
+      <EUBody DocumentURI="http://www.legislation.gov.uk/eur/2013/655/body" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/body" NumberOfProvisions="3" RestrictExtent="E+W+S+N.I." RestrictStartDate="2020-12-31">
+         <P1 DocumentURI="http://www.legislation.gov.uk/eur/2013/655/article/1" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/article/1" id="article-1" RestrictExtent="E+W+S+N.I." RestrictStartDate="2020-12-31"><Pnumber>Article 1</Pnumber><P1para><Text>This Regulation shall apply to claims in the form of texts, names, trademarks, pictures and figurative or other signs that convey explicitly or implicitly product characteristics or functions in the labelling, the making available on the market and advertising of cosmetic products. It shall apply to any claim, irrespective of the medium or type of marketing tool used, the product functions claimed, and the target audience.</Text></P1para></P1>
+         <P1 DocumentURI="http://www.legislation.gov.uk/eur/2013/655/article/2" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/article/2" id="article-2" RestrictExtent="E+W+S+N.I." RestrictStartDate="2020-12-31"><Pnumber>Article 2</Pnumber><P1para><Text>The responsible person referred to in Article 4 of Regulation (EC) No 1223/2009  <Addition ChangeId="M_F_291e1db5-20d3-4fd8-9647-521a11d9335e-1720087117659" CommentaryRef="M_F_291e1db5-20d3-4fd8-9647-521a11d9335e">of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast)</Addition> shall ensure that the wording of the claim in relation to cosmetic products is in compliance with the common criteria set out in the Annex and is consistent with the documentation proving the effect claimed for the cosmetic product in the product information file referred to in Article 11 of <Substitution ChangeId="M_F_e93f95b8-008d-42fa-c75f-9ae744c8ba9d-1720087176506" CommentaryRef="M_F_e93f95b8-008d-42fa-c75f-9ae744c8ba9d">that Regulation</Substitution>.</Text></P1para></P1>
+         <P1 DocumentURI="http://www.legislation.gov.uk/eur/2013/655/article/3" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/article/3" id="article-3" RestrictExtent="E+W+S+N.I." RestrictStartDate="2013-07-10">
+            <Pnumber>Article 3</Pnumber>
+            <P1para>
+               <Text>This Regulation shall enter into force on the day following that of its publication in the <Emphasis>Official Journal of the European Union</Emphasis>.</Text>
+            </P1para>
+            <P1para>
+               <Text>It shall apply from 11 July 2013.</Text>
+            </P1para>
+         </P1>
+         <SignedSection DocumentURI="http://www.legislation.gov.uk/eur/2013/655/signature" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/signature" RestrictExtent="E+W+S+N.I." RestrictStartDate="2013-07-10">
+            <Para>
+               <Text>This Regulation shall be binding in its entirety and directly applicable in all Member States.</Text>
+            </Para>
+            <Signatory>
+               <Para>
+                  <Text>Done at Brussels, 10 July 2013.</Text>
+               </Para>
+               <Signee>
+                  <Para>
+                     <Text>
+                        <Emphasis>For the Commission</Emphasis>
+                     </Text>
+                  </Para>
+                  <Para>
+                     <Text>
+                        <Emphasis>The President</Emphasis>
+                     </Text>
+                  </Para>
+                  <Para>
+                     <Text>José Manuel <Uppercase>Barroso</Uppercase>
+                     </Text>
+                  </Para>
+               </Signee>
+            </Signatory>
+         </SignedSection>
+      </EUBody>
+      <Schedules RestrictExtent="E+W+S+N.I." RestrictStartDate="2020-12-31">
+         <Schedule DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex" id="annex" RestrictExtent="E+W+S+N.I." RestrictStartDate="2020-12-31">
+            <Number>ANNEX</Number>
+            <TitleBlock>
+               <Title>
+                  <Strong>COMMON CRITERIA</Strong>
+               </Title>
+            </TitleBlock>
+            <ScheduleBody>
+               <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/1" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/1" RestrictStartDate="2020-12-31" id="annex-division-1" RestrictExtent="E+W+S+N.I."><Number>1.</Number><Title><Strong>Legal compliance</Strong></Title><Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/1/division/1" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/1/division/1" id="annex-division-1-division-1" RestrictStartDate="2020-12-31" RestrictExtent="E+W+S+N.I."><Number>(1)</Number><P><Text>Claims that indicate that the product has been authorised or approved by a competent authority  <Substitution ChangeId="legislation-ref-000001-1720081247077" CommentaryRef="legislation-ref-000001">within the meaning of regulation 4 of the Cosmetic Products Enforcement Regulations 2013 or under Regulation </Substitution><Citation URI="http://www.legislation.gov.uk/id/eur/2009/1223" id="c00118" Class="EuropeanUnionRegulation" Year="2009" Number="1223"><Substitution ChangeId="legislation-ref-000001-1720081247077" CommentaryRef="legislation-ref-000001">(EC) No 1223/2009</Substitution></Citation><Substitution ChangeId="legislation-ref-000001-1720081247077" CommentaryRef="legislation-ref-000001"> of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (as it has effect in EU law)</Substitution>  shall not be allowed.</Text></P></Division><Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/1/division/2" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/1/division/2" id="annex-division-1-division-2" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I."><Number>(2)</Number><P><Text>The acceptability of a claim shall be based on the perception of the average end user of a cosmetic product, who is reasonably well-informed and reasonably observant and circumspect, taking into account social, cultural and linguistic factors in the market in question.</Text></P></Division><Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/1/division/3" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/1/division/3" id="annex-division-1-division-3" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I."><Number>(3)</Number><P><Text>Claims which convey the idea that a product has a specific benefit when this benefit is mere compliance with minimum legal requirements shall not be allowed.</Text></P></Division></Division>
+               <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/2" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/2" id="annex-division-2" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                  <Number>2.</Number>
+                  <Title>
+                     <Strong>Truthfulness</Strong>
+                  </Title>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/2/division/1" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/2/division/1" id="annex-division-2-division-1" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(1)</Number>
+                     <P>
+                        <Text>If it is claimed on the product that it contains a specific ingredient, the ingredient shall be deliberately present.</Text>
+                     </P>
+                  </Division>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/2/division/2" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/2/division/2" id="annex-division-2-division-2" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(2)</Number>
+                     <P>
+                        <Text>Ingredient claims referring to the properties of a specific ingredient shall not imply that the finished product has the same properties when it does not.</Text>
+                     </P>
+                  </Division>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/2/division/3" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/2/division/3" id="annex-division-2-division-3" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(3)</Number>
+                     <P>
+                        <Text>Marketing communications shall not imply that expressions of opinions are verified claims unless the opinion reflects verifiable evidence.</Text>
+                     </P>
+                  </Division>
+               </Division>
+               <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/3" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/3" id="annex-division-3" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                  <Number>3.</Number>
+                  <Title>
+                     <Strong>Evidential support</Strong>
+                  </Title>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/3/division/1" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/3/division/1" id="annex-division-3-division-1" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(1)</Number>
+                     <P>
+                        <Text>Claims for cosmetic products, whether explicit or implicit, shall be supported by adequate and verifiable evidence regardless of the types of evidential support used to substantiate them, including where appropriate expert assessments.</Text>
+                     </P>
+                  </Division>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/3/division/2" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/3/division/2" id="annex-division-3-division-2" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(2)</Number>
+                     <P>
+                        <Text>Evidence for claim substantiation shall take into account state of the art practices.</Text>
+                     </P>
+                  </Division>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/3/division/3" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/3/division/3" id="annex-division-3-division-3" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(3)</Number>
+                     <P>
+                        <Text>Where studies are being used as evidence, they shall be relevant to the product and to the benefit claimed, shall follow well-designed, well-conducted methodologies (valid, reliable and reproducible) and shall respect ethical considerations.</Text>
+                     </P>
+                  </Division>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/3/division/4" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/3/division/4" id="annex-division-3-division-4" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(4)</Number>
+                     <P>
+                        <Text>The level of evidence or substantiation shall be consistent with the type of claim being made, in particular for claims where lack of efficacy may cause a safety problem.</Text>
+                     </P>
+                  </Division>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/3/division/5" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/3/division/5" id="annex-division-3-division-5" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(5)</Number>
+                     <P>
+                        <Text>Statements of clear exaggeration which are not to be taken literally by the average end user (hyperbole) or statements of an abstract nature shall not require substantiation.</Text>
+                     </P>
+                  </Division>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/3/division/6" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/3/division/6" id="annex-division-3-division-6" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(6)</Number>
+                     <P>
+                        <Text>A claim extrapolating (explicitly or implicitly) ingredient properties to the finished product shall be supported by adequate and verifiable evidence, such as by demonstrating the presence of the ingredient at an effective concentration.</Text>
+                     </P>
+                  </Division>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/3/division/7" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/3/division/7" id="annex-division-3-division-7" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(7)</Number>
+                     <P>
+                        <Text>Assessment of the acceptability of a claim shall be based on the weight of evidence of all studies, data and information available depending on the nature of the claim and the prevailing general knowledge the end users.</Text>
+                     </P>
+                  </Division>
+               </Division>
+               <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/4" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/4" id="annex-division-4" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                  <Number>4.</Number>
+                  <Title>
+                     <Strong>Honesty</Strong>
+                  </Title>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/4/division/1" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/4/division/1" id="annex-division-4-division-1" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(1)</Number>
+                     <P>
+                        <Text>Presentations of a product’s performance shall not go beyond the available supporting evidence.</Text>
+                     </P>
+                  </Division>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/4/division/2" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/4/division/2" id="annex-division-4-division-2" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(2)</Number>
+                     <P>
+                        <Text>Claims shall not attribute to the product concerned specific (i.e. unique) characteristics if similar products possess the same characteristics.</Text>
+                     </P>
+                  </Division>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/4/division/3" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/4/division/3" id="annex-division-4-division-3" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(3)</Number>
+                     <P>
+                        <Text>If the action of a product is linked to specific conditions, such as use in association with other products, this shall be clearly stated.</Text>
+                     </P>
+                  </Division>
+               </Division>
+               <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/5" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/5" id="annex-division-5" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                  <Number>5.</Number>
+                  <Title>
+                     <Strong>Fairness</Strong>
+                  </Title>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/5/division/1" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/5/division/1" id="annex-division-5-division-1" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(1)</Number>
+                     <P>
+                        <Text>Claims for cosmetic products shall be objective and shall not denigrate the competitors, nor shall they denigrate ingredients legally used.</Text>
+                     </P>
+                  </Division>
+                  <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/5/division/2" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/5/division/2" id="annex-division-5-division-2" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I.">
+                     <Number>(2)</Number>
+                     <P>
+                        <Text>Claims for cosmetic products shall not create confusion with the product of a competitor.</Text>
+                     </P>
+                  </Division>
+               </Division>
+               <Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/6" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/6" RestrictStartDate="2020-12-31" id="annex-division-6" RestrictExtent="E+W+S+N.I."><Number>6.</Number><Title><Strong>Informed decision-making</Strong></Title><Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/6/division/1" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/6/division/1" id="annex-division-6-division-1" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I."><Number>(1)</Number><P><Text>Claims shall be clear and understandable to the average end user.</Text></P></Division><Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/6/division/2" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/6/division/2" id="annex-division-6-division-2" RestrictStartDate="2013-07-10" RestrictExtent="E+W+S+N.I."><Number>(2)</Number><P><Text>Claims are an integral part of products and shall contain information allowing the average end user to make an informed choice.</Text></P></Division><Division DocumentURI="http://www.legislation.gov.uk/eur/2013/655/annex/division/6/division/3" IdURI="http://www.legislation.gov.uk/id/eur/2013/655/annex/division/6/division/3" id="annex-division-6-division-3" RestrictStartDate="2020-12-31" RestrictExtent="E+W+S+N.I."><Number>(3)</Number><P><Text>Marketing communications shall take into account the capacity of the target audience (population of  <Substitution ChangeId="legislation-ref-000002-1720081517678" CommentaryRef="legislation-ref-000002">the United Kingdom or relevant parts of the United Kingdom</Substitution>  or segments of the population, e.g. end users of different age and gender) to comprehend the communication. Marketing communications shall be clear, precise, relevant and understandable by the target audience.</Text></P></Division></Division>
+            </ScheduleBody>
+         </Schedule>
+      </Schedules>
+   </EURetained><Footnotes><Footnote id="f00001">
+         <FootnoteText>
+            <Para>
+               <Text>
+                  <Citation id="c00001" Class="EuropeanUnionOfficialJournal" Year="2009" URI="https://webarchive.nationalarchives.gov.uk/eu-exit/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.L_.2009.342.01.0059.01.ENG" Date="2009-12-22">OJ L 342, 22.12.2009, p. 59</Citation>.</Text>
+            </Para>
+         </FootnoteText>
+      </Footnote><Footnote id="f00002">
+         <FootnoteText>
+            <Para>
+               <Text>
+                  <Citation id="c00002" Class="EuropeanUnionOfficialJournal" Year="2004" URI="https://webarchive.nationalarchives.gov.uk/eu-exit/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.L_.2004.364.01.0001.01.ENG" Date="2004-12-09">OJ L 364, 9.12.2004, p. 1</Citation>.</Text>
+            </Para>
+         </FootnoteText>
+      </Footnote><Footnote id="f00003">
+         <FootnoteText>
+            <Para>
+               <Text>
+                  <Citation id="c00003" Class="EuropeanUnionOfficialJournal" Year="2005" URI="https://webarchive.nationalarchives.gov.uk/eu-exit/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.L_.2005.149.01.0022.01.ENG" Date="2005-06-11">OJ L 149, 11.6.2005, p. 22</Citation>.</Text>
+            </Para>
+         </FootnoteText>
+      </Footnote><Footnote id="f00004">
+         <FootnoteText>
+            <Para>
+               <Text>
+                  <Citation id="c00004" Class="EuropeanUnionOfficialJournal" Year="2006" URI="https://webarchive.nationalarchives.gov.uk/eu-exit/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.L_.2006.376.01.0021.01.ENG" Date="2006-12-27">OJ L 376, 27.12.2006, p. 21</Citation>.</Text>
+            </Para>
+         </FootnoteText>
+      </Footnote><Footnote id="f00005">
+         <FootnoteText>
+            <Para>
+               <Text>See e.g. Case C-220/98, Estée Lauder Cosmetics vs. Lancaster [2000] ECR I-00117, paragraph 29.</Text>
+            </Para>
+         </FootnoteText>
+      </Footnote></Footnotes><Commentaries><Commentary id="legislation-ref-000001" Type="F"><Para><Text>Words in <CitationSubRef id="cftb3phg5-00006" SectionRef="annex-paragraph-1-1" URI="http://www.legislation.gov.uk/id/eur/2013/655/annex/paragraph/1/1">Annex para. 1(1)</CitationSubRef> substituted (31.12.2020) by <Citation URI="http://www.legislation.gov.uk/id/uksi/2019/696" id="cftb3phg5-00007" Class="UnitedKingdomStatutoryInstrument" Year="2019" Number="696" Title="The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019">The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019 (S.I. 2019/696)</Citation>, <CitationSubRef CitationRef="cftb3phg5-00007" id="cftb3phg5-00008" SectionRef="regulation-1" URI="http://www.legislation.gov.uk/id/uksi/2019/696/regulation/1">reg. 1</CitationSubRef>, <CitationSubRef CitationRef="cftb3phg5-00007" id="cftb3phg5-00009" SectionRef="schedule-34-paragraph-43-a" URI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/43/a" Operative="true">Sch. 34 para. 43(a)</CitationSubRef> (as amended by <Citation URI="http://www.legislation.gov.uk/id/uksi/2020/676" id="cftb3phg5-00010" Class="UnitedKingdomStatutoryInstrument" Year="2020" Number="676">S.I. 2020/676</Citation>, <CitationSubRef CitationRef="cftb3phg5-00010" id="cftb3phg5-00011" SectionRef="regulation-1-1" URI="http://www.legislation.gov.uk/id/uksi/2020/676/regulation/1/1">regs. 1(1)</CitationSubRef>, <CitationSubRef CitationRef="cftb3phg5-00010" id="cftb3phg5-00012" SectionRef="regulation-3" URI="http://www.legislation.gov.uk/id/uksi/2020/676/regulation/3">3</CitationSubRef>); <Citation URI="http://www.legislation.gov.uk/id/ukpga/2020/1" id="cftb3phg5-00013" Year="2020" Class="UnitedKingdomPublicGeneralAct" Number="1">2020 c. 1</Citation>, <CitationSubRef CitationRef="cftb3phg5-00013" id="cftb3phg5-00014" SectionRef="schedule-5-paragraph-1-1" URI="http://www.legislation.gov.uk/id/ukpga/2020/1/schedule/5/paragraph/1/1">Sch. 5 para. 1(1)</CitationSubRef></Text></Para></Commentary><Commentary id="legislation-ref-000002" Type="F"><Para><Text>Words in <CitationSubRef id="cftbb0ff5-00006" SectionRef="annex-paragraph-6-3" URI="http://www.legislation.gov.uk/id/eur/2013/655/annex/paragraph/6/3">Annex para. 6(3)</CitationSubRef> substituted (31.12.2020) by <Citation URI="http://www.legislation.gov.uk/id/uksi/2019/696" id="cftbb0ff5-00007" Class="UnitedKingdomStatutoryInstrument" Year="2019" Number="696" Title="The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019">The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019 (S.I. 2019/696)</Citation>, <CitationSubRef CitationRef="cftbb0ff5-00007" id="cftbb0ff5-00008" SectionRef="regulation-1" URI="http://www.legislation.gov.uk/id/uksi/2019/696/regulation/1">reg. 1</CitationSubRef>, <CitationSubRef CitationRef="cftbb0ff5-00007" id="cftbb0ff5-00009" SectionRef="schedule-34-paragraph-43-b" URI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/43/b" Operative="true">Sch. 34 para. 43(b)</CitationSubRef> (as amended by <Citation URI="http://www.legislation.gov.uk/id/uksi/2020/676" id="cftbb0ff5-00010" Class="UnitedKingdomStatutoryInstrument" Year="2020" Number="676">S.I. 2020/676</Citation>, <CitationSubRef CitationRef="cftbb0ff5-00010" id="cftbb0ff5-00011" SectionRef="regulation-1-1" URI="http://www.legislation.gov.uk/id/uksi/2020/676/regulation/1/1">regs. 1(1)</CitationSubRef>, <CitationSubRef CitationRef="cftbb0ff5-00010" id="cftbb0ff5-00012" SectionRef="regulation-3" URI="http://www.legislation.gov.uk/id/uksi/2020/676/regulation/3">3</CitationSubRef>); <Citation URI="http://www.legislation.gov.uk/id/ukpga/2020/1" id="cftbb0ff5-00013" Year="2020" Class="UnitedKingdomPublicGeneralAct" Number="1">2020 c. 1</Citation>, <CitationSubRef CitationRef="cftbb0ff5-00013" id="cftbb0ff5-00014" SectionRef="schedule-5-paragraph-1-1" URI="http://www.legislation.gov.uk/id/ukpga/2020/1/schedule/5/paragraph/1/1">Sch. 5 para. 1(1)</CitationSubRef></Text></Para></Commentary><Commentary id="M_F_291e1db5-20d3-4fd8-9647-521a11d9335e" Type="F"><Para><Text>Words in Art. 2 inserted (31.12.2020) by <Citation URI="http://www.legislation.gov.uk/id/uksi/2019/696" id="d17e5" Class="UnitedKingdomStatutoryInstrument" Year="2019" Number="696" Title="The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019">The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019 (S.I. 2019/696)</Citation>, <CitationSubRef CitationRef="d17e5" id="ccd13e39202407041059541770100" URI="http://www.legislation.gov.uk/id/uksi/2019/696/regulation/1" SectionRef="regulation-1">reg. 1</CitationSubRef>, <CitationSubRef CitationRef="d17e5" id="ccd13e42202407041059541770100" URI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/42/a" Operative="true" SectionRef="schedule-34-paragraph-42-a">Sch. 34 para. 42(a)</CitationSubRef> (as amended by <Citation URI="http://www.legislation.gov.uk/id/uksi/2020/676" id="d17e14" Class="UnitedKingdomStatutoryInstrument" Year="2020" Number="676">S.I. 2020/676</Citation>, <CitationSubRef CitationRef="d17e14" id="ccd13e49202407041059541770100" URI="http://www.legislation.gov.uk/id/uksi/2020/676/regulation/1/1" SectionRef="regulation-1-1">regs. 1(1)</CitationSubRef>, <CitationSubRef CitationRef="d17e14" id="ccd13e52202407041059541770100" URI="http://www.legislation.gov.uk/id/uksi/2020/676/regulation/3" Operative="true" SectionRef="regulation-3">3</CitationSubRef>); <Citation URI="http://www.legislation.gov.uk/id/ukpga/2020/1" id="d17e24" Year="2020" Class="UnitedKingdomPublicGeneralAct" Number="1">2020 c. 1</Citation>, <CitationSubRef CitationRef="d17e24" id="ccd13e58202407041059541770100" URI="http://www.legislation.gov.uk/id/ukpga/2020/1/schedule/5/paragraph/1/1" Operative="true" SectionRef="schedule-5-paragraph-1-1">Sch. 5 para. 1(1)</CitationSubRef></Text></Para></Commentary><Commentary id="M_F_e93f95b8-008d-42fa-c75f-9ae744c8ba9d" Type="F"><Para><Text>Words in Art. 2 substituted (31.12.2020) by <Citation URI="http://www.legislation.gov.uk/id/uksi/2019/696" id="d47e5" Class="UnitedKingdomStatutoryInstrument" Year="2019" Number="696" Title="The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019">The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019 (S.I. 2019/696)</Citation>, <CitationSubRef CitationRef="d47e5" id="ccd13e70202407041059541770100" URI="http://www.legislation.gov.uk/id/uksi/2019/696/regulation/1" SectionRef="regulation-1">reg. 1</CitationSubRef>, <CitationSubRef CitationRef="d47e5" id="ccd13e73202407041059541770100" URI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/42/b" Operative="true" SectionRef="schedule-34-paragraph-42-b">Sch. 34 para. 42(b)</CitationSubRef> (as amended by <Citation URI="http://www.legislation.gov.uk/id/uksi/2020/676" id="d47e14" Class="UnitedKingdomStatutoryInstrument" Year="2020" Number="676">S.I. 2020/676</Citation>, <CitationSubRef CitationRef="d47e14" id="ccd13e80202407041059541770100" URI="http://www.legislation.gov.uk/id/uksi/2020/676/regulation/1/1" SectionRef="regulation-1-1">regs. 1(1)</CitationSubRef>, <CitationSubRef CitationRef="d47e14" id="ccd13e83202407041059541770100" URI="http://www.legislation.gov.uk/id/uksi/2020/676/regulation/3" Operative="true" SectionRef="regulation-3">3</CitationSubRef>); <Citation URI="http://www.legislation.gov.uk/id/ukpga/2020/1" id="d47e24" Year="2020" Class="UnitedKingdomPublicGeneralAct" Number="1">2020 c. 1</Citation>, <CitationSubRef CitationRef="d47e24" id="ccd13e89202407041059541770100" URI="http://www.legislation.gov.uk/id/ukpga/2020/1/schedule/5/paragraph/1/1" Operative="true" SectionRef="schedule-5-paragraph-1-1">Sch. 5 para. 1(1)</CitationSubRef></Text></Para></Commentary></Commentaries></Legislation>

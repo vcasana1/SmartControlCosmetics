@@ -1,0 +1,2411 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696" NumberOfProvisions="3029" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd" SchemaVersion="1.0"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/uksi/2019/696/schedule/34/made</dc:identifier><dc:title>The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019</dc:title><dc:language>en</dc:language><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2024-10-10</dc:modified><dc:subject scheme="SIheading">EXITING THE EUROPEAN UNION</dc:subject><dc:subject scheme="SIheading">CONSUMER PROTECTION</dc:subject><dc:subject scheme="SIheading">ELECTROMAGNETIC COMPATIBILITY</dc:subject><dc:subject scheme="SIheading">ENVIRONMENTAL PROTECTION</dc:subject><dc:subject scheme="SIheading">HALLMARK</dc:subject><dc:subject scheme="SIheading">HEALTH AND SAFETY</dc:subject><dc:subject scheme="SIheading">MARKET STANDARDS;ACCREDITATION OF SERVICES</dc:subject><dc:subject scheme="SIheading">OFFSHORE INSTALLATIONS</dc:subject><dc:subject scheme="SIheading">TELECOMMUNICATIONS</dc:subject><dc:subject scheme="SIheading">WEIGHTS AND MEASURES</dc:subject>
+					<dc:description>These Regulations are made in exercise of the powers conferred by section 8(1) of the European Union (Withdrawal) Act 2018 (c.16) in order to address failures of retained EU law to operate effectively and other deficiencies (in particular paragraph (a), (b), (c), (f) and (g) of section 8(2) and paragraph (a) of section 8(3) of that Act) arising from the withdrawal of the UK from the European Union.</dc:description>
+					<atom:link rel="self" href="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/made/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/uksi/2019/696/resources" title="More Resources"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/impacts" href="http://www.legislation.gov.uk/uksi/2019/696/impacts" title="Impact Assessments"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/memorandum" href="http://www.legislation.gov.uk/uksi/2019/696/memorandum" title="Explanatory Memorandum"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/memorandum/toc" href="http://www.legislation.gov.uk/uksi/2019/696/memorandum/contents" title="Explanatory Memorandum Table of Contents"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/act" href="http://www.legislation.gov.uk/uksi/2019/696/made" title="whole act"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/introduction" href="http://www.legislation.gov.uk/uksi/2019/696/introduction/made" title="introduction"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/signature" href="http://www.legislation.gov.uk/uksi/2019/696/signature/made" title="signature"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/note" href="http://www.legislation.gov.uk/uksi/2019/696/note/made" title="note"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/body" href="http://www.legislation.gov.uk/uksi/2019/696/body/made" title="body"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/schedules" href="http://www.legislation.gov.uk/uksi/2019/696/schedules/made" title="schedules"/>
+					
+										
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/made/data.rdf" title="RDF/XML"/><atom:link rel="alternate" type="application/akn+xml" href="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/made/data.akn" title="AKN"/><atom:link rel="alternate" type="application/xhtml+xml" href="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/made/data.xht" title="HTML snippet"/><atom:link rel="alternate" type="text/html" href="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/made/data.htm" title="Website (XHTML) Default View"/><atom:link rel="alternate" type="text/csv" href="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/made/data.csv" title="CSV"/><atom:link rel="alternate" type="application/pdf" href="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/made/data.pdf" title="PDF"/>
+					<atom:link rel="alternate" type="application/akn+xhtml" href="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/made/data.html" title="HTML5 snippet"/>
+
+					
+					<atom:link rel="http://purl.org/dc/terms/tableOfContents" hreflang="en" href="http://www.legislation.gov.uk/uksi/2019/696/contents/made" title="Table of Contents"/>
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/2020-12-31" title="2020-12-31"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2019/696/schedule/34" title="current"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/supersedes" href="http://www.legislation.gov.uk/id/ukdsi/2019/9780111180402" title="The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019"/>
+					<atom:link rel="up" href="http://www.legislation.gov.uk/uksi/2019/696/made" title="Entire legislation"/><atom:link rel="prev" href="http://www.legislation.gov.uk/uksi/2019/696/schedule/33/made" title="Schedule; Schedule 33"/><atom:link rel="prevInForce" href="http://www.legislation.gov.uk/uksi/2019/696/schedule/33/made" title="Schedule; Schedule 33"/><atom:link rel="next" href="http://www.legislation.gov.uk/uksi/2019/696/schedule/35/made" title="Schedule; Schedule 35"/><atom:link rel="nextInForce" href="http://www.legislation.gov.uk/uksi/2019/696/schedule/35/made" title="Schedule; Schedule 35"/>
+					<ukm:SecondaryMetadata><ukm:DocumentClassification>
+<ukm:DocumentCategory Value="secondary"/>
+<ukm:DocumentMainType Value="UnitedKingdomStatutoryInstrument"/>
+<ukm:DocumentStatus Value="final"/>
+<ukm:DocumentMinorType Value="regulation"/>
+</ukm:DocumentClassification><ukm:Year Value="2019"/><ukm:Number Value="696"/><ukm:Made Date="2019-03-27"/><ukm:ISBN Value="9780111185179"/><ukm:UnappliedEffects><ukm:UnappliedEffect AffectingProvisions="reg. 13" AffectedURI="http://www.legislation.gov.uk/id/uksi/2019/696" RequiresApplied="false" AffectedClass="UnitedKingdomStatutoryInstrument" AffectingNumber="1246" AffectingEffectsExtent="E+W+S+N.I." AffectedProvisions="Sch. 21 para. 29(a)(iii)" AffectingYear="2019" AffectedYear="2019" AppendedCommentary="2020 c. 1, Sch. 5 para. 1(1)" AffectedNumber="696" AffectingURI="http://www.legislation.gov.uk/id/uksi/2019/1246" AffectingClass="UnitedKingdomStatutoryInstrument" URI="http://www.legislation.gov.uk/id/effect/legislation-ref-000001" Comments="IP completion day - 29a substituted fully at the same PiT Sch. 21 para. 29(a) substituted (31.12.2020 immediately before IP completion day) by The Product Safety and Metrology etc. (Amendment etc.) (UK(NI) Indication) (EU Exit) Regulations 2020 (S.I. 2020/1460), reg. 1(4), Sch. 3 para. 13(7)" EffectId="legislation-ref-000001" Type="inserted" Row="521" Modified="2021-07-29T17:21:51Z"><ukm:AffectedTitle>The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019</ukm:AffectedTitle><ukm:AffectedProvisions><ukm:Section Ref="schedule-21" URI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/21">Sch. 21 </ukm:Section><ukm:Section Ref="schedule-21-paragraph-29-a-iii" URI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/21/paragraph/29/a/iii" FoundRef="schedule-21-paragraph-29">para. 29(a)(iii)</ukm:Section></ukm:AffectedProvisions><ukm:AffectingTitle>The Product Safety, Metrology and Mutual Recognition Agreement (Amendment) (EU Exit) Regulations 2019</ukm:AffectingTitle><ukm:AffectingProvisions><ukm:Section Ref="regulation-13" URI="http://www.legislation.gov.uk/id/uksi/2019/1246/regulation/13">reg. 13</ukm:Section></ukm:AffectingProvisions><ukm:CommencementAuthority><ukm:Section Ref="regulation-1-3" URI="http://www.legislation.gov.uk/id/uksi/2019/1246/regulation/1/3">reg. 1(3)</ukm:Section></ukm:CommencementAuthority><ukm:InForceDates><ukm:InForce Date="2020-12-31" Qualification="Other" OtherQualification="immediately before IP completion day"/></ukm:InForceDates></ukm:UnappliedEffect></ukm:UnappliedEffects></ukm:SecondaryMetadata>
+					<ukm:Supersedes URI="http://www.legislation.gov.uk/id/ukdsi/2019/9780111180402"><dc:title>The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019</dc:title><ukm:DocumentMainType Value="UnitedKingdomDraftStatutoryInstrument"/><ukm:Year Value="2019"/><ukm:ISBN Value="9780111180402"/></ukm:Supersedes>
+
+                    
+									<ukm:Notes><ukm:Note IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/notes"/><ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/uksi/2019/696/pdfs/uksiem_20190696_en.pdf" Date="2019-04-01" Title="UK Explanatory Memorandum" Size="127245"/></ukm:Alternatives>       
+								</ukm:Notes> 
+					<ukm:CorrectionSlips><ukm:CorrectionSlip URI="http://www.legislation.gov.uk/uksi/2019/696/pdfs/uksics_20190696_en_002.pdf" Date="2020-08-21" Title="Correction Slip 2" Size="115888"/><ukm:CorrectionSlip URI="http://www.legislation.gov.uk/uksi/2019/696/pdfs/uksics_20190696_en_001.pdf" Date="2019-12-06" Title="Correction Slip 1" Size="106473"/></ukm:CorrectionSlips><ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/uksi/2019/696/pdfs/uksi_20190696_en.pdf" Date="2019-04-01" Size="5978666"/></ukm:Alternatives>
+					<ukm:ImpactAssessments>
+									
+									<ukm:ImpactAssessment URI="http://www.legislation.gov.uk/ukia/2019/108/pdfs/ukia_20190108_en.pdf" Date="2019-04-01" Title="The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019" Stage="Final" Department="Department for Business, Energy &amp; Industrial Strategy" Year="2019" Number="108" Size="229499"/>
+								</ukm:ImpactAssessments>
+					<ukm:Statistics>
+									<ukm:TotalParagraphs Value="3096"/>
+									<ukm:BodyParagraphs Value="40"/>
+									<ukm:ScheduleParagraphs Value="3056"/>
+									<ukm:AttachmentParagraphs Value="0"/>
+									<ukm:TotalImages Value="45"/>
+								</ukm:Statistics>
+				</ukm:Metadata><Secondary><Schedules><Schedule DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34" NumberOfProvisions="108" id="schedule-34">
+<Number>SCHEDULE 34</Number>
+<TitleBlock>
+<Title>Amendment of Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2009/1223" id="c00108" Class="EuropeanUnionRegulation" Year="2009" Number="1223">(EC) No 1223/2009</Citation> and related amendments</Title>
+</TitleBlock>
+<Reference>Regulation 37</Reference>
+<ScheduleBody>
+<P1group>
+<Title>Introduction</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/1" id="schedule-34-paragraph-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<Text>Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2009/1223" id="c00109" Class="EuropeanUnionRegulation" Year="2009" Number="1223">(EC) No 1223/2009</Citation> of the European Parliament and of the Council of 30 November on cosmetic products (recast) is amended in accordance with paragraphs 2 to 28.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 1</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/2" id="schedule-34-paragraph-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<Text>In Article 1 (scope and objective) omit “internal”.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 2</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3" id="schedule-34-paragraph-3">
+<Pnumber>3</Pnumber>
+<P1para>
+<Text>In Article 2 (definitions), in paragraph 1—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/a" id="schedule-34-paragraph-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in point (d) (manufacturer)—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/a/i" id="schedule-34-paragraph-3-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>omit “natural or legal”;</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/a/ii" id="schedule-34-paragraph-3-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>for “his” substitute “their”;</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/b" id="schedule-34-paragraph-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in point (e) (distributor)—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/b/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/b/i" id="schedule-34-paragraph-3-b-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>omit “natural or legal”;</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/b/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/b/ii" id="schedule-34-paragraph-3-b-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>omit “Community”;</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/c" id="schedule-34-paragraph-3-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>in point (g) (making available on the market)—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/c/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/c/i" id="schedule-34-paragraph-3-c-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>for “Community” substitute “United Kingdom”;</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/c/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/c/ii" id="schedule-34-paragraph-3-c-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>at the end insert “and related expressions are to be construed accordingly”;</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/d" id="schedule-34-paragraph-3-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>for point (h) (placing on the market) substitute—</Text>
+<BlockAmendment Context="unknown" TargetClass="unknown" TargetSubClass="unknown" Format="double">
+<P3>
+<Pnumber>h</Pnumber>
+<P3para>
+<Text>placing on the market’ means the first making available of a cosmetic product on the United Kingdom market on or after exit day and related expressions are to be construed accordingly;</Text>
+</P3para>
+</P3>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/e/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/e" id="schedule-34-paragraph-3-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>for point (i) (importer) substitute—</Text>
+<BlockAmendment Context="unknown" TargetClass="unknown" TargetSubClass="unknown" Format="double">
+<P3>
+<Pnumber>i</Pnumber>
+<P3para>
+<Text>‘importer’ means any person established in the United Kingdom who places a cosmetic product from a country outside the United Kingdom on the market;</Text>
+</P3para>
+</P3>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/f/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/f" id="schedule-34-paragraph-3-f">
+<Pnumber>f</Pnumber>
+<P3para>
+<Text>omit point (j) (harmonised standard);</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/g/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/g" id="schedule-34-paragraph-3-g">
+<Pnumber>g</Pnumber>
+<P3para>
+<Text>in point (s) omit the last sentence;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/h/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/h" id="schedule-34-paragraph-3-h">
+<Pnumber>h</Pnumber>
+<P3para>
+<Text>after point (s) insert—</Text>
+<BlockAmendment Context="unknown" TargetClass="unknown" TargetSubClass="unknown" Format="double">
+<P3>
+<Pnumber>t</Pnumber>
+<P3para>
+<Text>‘Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2008/1272" id="c00110" Class="EuropeanUnionRegulation" Year="2008" Number="1272">(EC) No 1272/2008</Citation>’ means Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2008/1272" id="c00111" Class="EuropeanUnionRegulation" Year="2008" Number="1272">(EC) 1272/2008</Citation> of the European Parliament and of the Council of 16<Superior>th</Superior> December 2008 on classifications, labelling and packaging of substances and mixtures, amending and repealing Directives <Citation URI="http://www.legislation.gov.uk/european/directive/1967/0548" id="c00112" Class="EuropeanEconomicCommunityDirective" Year="1967" Number="548">67/548/EEC</Citation> and <Citation URI="http://www.legislation.gov.uk/european/directive/1999/0045" id="c00113" Class="EuropeanUnionDirective" Year="1999" Number="45">1999/45/EC</Citation> and amending Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2006/1907" id="c00114" Class="EuropeanUnionRegulation" Year="2006" Number="1907">(EC) 1907/2006</Citation>;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>u</Pnumber>
+<P3para>
+<Text>‘EU Regulation (pre-exit)’ means Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2009/1223" id="c00115" Class="EuropeanUnionRegulation" Year="2009" Number="1223">(EC) No 1223/2009</Citation> of the European Parliament and of the Council of 30 November on cosmetic products (recast)<FootnoteRef Ref="f00227"/>, as it has effect immediately before exit day;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>v</Pnumber>
+<P3para>
+<Text>‘Enforcement Regulations’ means the Cosmetic Products Enforcement Regulations 2013<FootnoteRef Ref="f00228"/>;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>w</Pnumber>
+<P3para>
+<Text>‘competent authority’ has the meaning given to it in regulation 4 of the Enforcement Regulations;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>x</Pnumber>
+<P3para>
+<Text>‘enforcement authority’ has the meaning given to it in regulation 2(1) of the Enforcement Regulations;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>y</Pnumber>
+<P3para>
+<Text>‘finished cosmetic product’ means the cosmetic product in its final formulation, as placed on the market and made available to the end user, or its prototype;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>z</Pnumber>
+<P3para>
+<Text>‘prototype’ means a first model or design that has not been produced in batches, and from which the finished cosmetic product is copied or finally developed;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>za</Pnumber>
+<P3para>
+<Text>“<Term>the transitory period</Term>” means the period of 90 days beginning on the day after the day on which exit day falls.</Text>
+</P3para>
+</P3>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/3/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/3/i" id="schedule-34-paragraph-3-i">
+<Pnumber>i</Pnumber>
+<P3para>
+<Text>for paragraph (3) substitute—</Text>
+<BlockAmendment TargetSubClass="unknown" Context="unknown" TargetClass="unknown" Format="double">
+<P1>
+<Pnumber PuncAfter=".">3</Pnumber>
+<P1para>
+<P2>
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Subject to subparagraphs (6) and (7), in this Regulation a “<Term>designated standard</Term>” means a technical specification which is—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>adopted by a recognised standardisation body, for repeated or continuous application, with which compliance is not compulsory; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>designated by the Secretary of State by publishing the reference to the standard and maintaining that publication in a manner the Secretary of State considers appropriate.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>For the purposes of subparagraph (1), a “<Term>technical specification</Term>” means a document that prescribes technical requirements to be fulfilled by a product, process, service or system and which lays down one or more of the following—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the characteristics required of a cosmetic product, including—</Text>
+<P4>
+<Pnumber>i</Pnumber>
+<P4para><Text>levels of quality, performance, interoperability, environmental protection, health, safety or dimensions, and</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>ii</Pnumber>
+<P4para><Text>the requirements applicable to the product as regards the name under which the product is sold, terminology, symbols, testing and test methods, packaging, marking or labelling and conformity assessment procedures; and</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>production methods and processes relating to the product, where these have an effect on the characteristics of the product.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>For the purposes of this regulation a “<Term>recognised standardisation body</Term>” means any one of the following organisations—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the European Committee for Standardisation (CEN);</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the European Committee for Electrotechnical Standardisation (Cenelec);</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>the European Telecommunications Standards Institute (ETSI);</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>the British Standards Institution (BSI).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>When considering whether the manner of publication of a reference is appropriate in accordance with subparagraph (1)(b), the Secretary of State must have regard to whether the publication will draw the standard to the attention of any person who may have an interest in the standard.</Text>
+</P2para>
+</P2>
+<P2>
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>Before publishing the reference to a technical specification adopted by the British Standards Institution, the Secretary of State must have regard to whether the technical specification is consistent with technical specifications adopted by the other recognised standardisation bodies.</Text>
+</P2para>
+</P2>
+<P2>
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>The Secretary of State may remove from publication the reference to a standard which has been published in accordance with subparagraph (1)(b).</Text>
+</P2para>
+</P2>
+<P2>
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>Where the Secretary of State removes the reference to a standard from publication, that standard is no longer a designated standard.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 3</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/4" id="schedule-34-paragraph-4">
+<Pnumber>4</Pnumber>
+<P1para>
+<Text>In Article 3 (safety), in point (a) for “<Citation URI="http://www.legislation.gov.uk/european/directive/1987/0357" id="c00116" Class="EuropeanEconomicCommunityDirective" Year="1987" Number="0357">Directive 87/357/EEC</Citation>” substitute “the Food Imitations (Safety) Regulations 1989<FootnoteRef Ref="f00229"/>”.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Substitution of Article 4</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/5/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/5" id="schedule-34-paragraph-5">
+<Pnumber>5</Pnumber>
+<P1para>
+<Text>For Article 4 (responsible person) substitute—</Text>
+<BlockAmendment Context="unknown" TargetSubClass="unknown" Format="double" TargetClass="unknown">
+<Pblock>
+<Number>Article 4</Number>
+<Title>Responsible person</Title>
+<P1>
+<Pnumber PuncAfter=".">1</Pnumber>
+<P1para>
+<Text>A cosmetic product may not be placed on the market unless there is a responsible person established in the United Kingdom in respect of the cosmetic product.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">2</Pnumber>
+<P1para>
+<Text>Subject to paragraphs 6 and 7, a manufacturer of a cosmetic product is the responsible person in respect of that product where—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the manufacturer is established in the United Kingdom; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the cosmetic product—</Text>
+<P4>
+<Pnumber>i</Pnumber>
+<P4para><Text>is manufactured in the United Kingdom; and</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>ii</Pnumber>
+<P4para><Text>after manufacture but prior to placing on the market is not exported and imported back into the United Kingdom.</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">3</Pnumber>
+<P1para>
+<Text>Where paragraph 4 applies the manufacturer must ensure that—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>there is a person established in the United Kingdom designated by written mandate as the responsible person in respect of the cosmetic product; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>that person has agreed in writing to be the responsible person in respect of that cosmetic product.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">4</Pnumber>
+<P1para>
+<Text>This paragraph applies where—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>a manufacturer of a cosmetic product is established in a country outside the United Kingdom; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the cosmetic product—</Text>
+<P4>
+<Pnumber>i</Pnumber>
+<P4para><Text>is manufactured in the United Kingdom; and</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>ii</Pnumber>
+<P4para><Text>after manufacture but prior to placing on the market is not exported and imported back into the United Kingdom.</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">5</Pnumber>
+<P1para>
+<Text>Subject to paragraphs 6 and 7, any importer placing a cosmetic product on the market is the responsible person in respect of that cosmetic product.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">6</Pnumber>
+<P1para>
+<Text>An importer or a manufacturer established in the United Kingdom may by written mandate designate a person established in the United Kingdom as the responsible person.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">7</Pnumber>
+<P1para>
+<Text>Where the person designated by the importer or the manufacturer under paragraph 6 accepts the designation in writing, that person is the responsible person.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">8</Pnumber>
+<P1para>
+<Text>A distributor is the responsible person in respect of a cosmetic product where that distributor—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>places a product on the market under the distributor’s name or trademark; or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>modifies a product already placed on the market in such a way that compliance with the applicable requirements may be affected.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</Pblock>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 5</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/6/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/6" id="schedule-34-paragraph-6">
+<Pnumber>6</Pnumber>
+<P1para>
+<Text>In Article 5 (obligations of responsible persons)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/6/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/6/a" id="schedule-34-paragraph-6-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in paragraphs 2 and 3 omit “national”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/6/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/6/b" id="schedule-34-paragraph-6-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in paragraph 2 omit the words from “<Term id="term-of-the-member-states">of the Member States</Term>” (in the first place in which it occurs) to “accessible”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/6/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/6/c" id="schedule-34-paragraph-6-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>in paragraph 3 omit “, in a language which can be easily understood by that authority”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/6/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/6/d" id="schedule-34-paragraph-6-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>after paragraph 3 insert—</Text>
+<BlockAmendment TargetSubClass="unknown" Context="unknown" TargetClass="unknown" Format="double">
+<P1>
+<Pnumber PuncAfter=".">4</Pnumber>
+<P1para>
+<Text>The information and documentation referred to in paragraph 3 must be in English.</Text>
+</P1para>
+</P1>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 6</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/7/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/7" id="schedule-34-paragraph-7">
+<Pnumber>7</Pnumber>
+<P1para>
+<Text>In Article 6 (obligations of distributors)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/7/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/7/a" id="schedule-34-paragraph-7-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in paragraph 3—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/7/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/7/a/i" id="schedule-34-paragraph-7-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>omit “national”;</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/7/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/7/a/ii" id="schedule-34-paragraph-7-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>omit “of the Member States in which they made the product available”;</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/7/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/7/b" id="schedule-34-paragraph-7-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in paragraph 5—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/7/b/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/7/b/i" id="schedule-34-paragraph-7-b-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>omit “national”;</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/7/b/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/7/b/ii" id="schedule-34-paragraph-7-b-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>omit “, in a language which can be easily understood by that authority”;</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/7/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/7/c" id="schedule-34-paragraph-7-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>after paragraph 5 insert—</Text>
+<BlockAmendment TargetSubClass="unknown" Context="unknown" TargetClass="unknown" Format="double">
+<P1>
+<Pnumber PuncAfter=".">6</Pnumber>
+<P1para>
+<Text>The information and documentation referred to in paragraph 5 must be in English</Text>
+</P1para>
+</P1>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 8</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/8/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/8" id="schedule-34-paragraph-8">
+<Pnumber>8</Pnumber>
+<P1para>
+<Text>In Article 8 (good manufacturing practice), in paragraph 2—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/8/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/8/a" id="schedule-34-paragraph-8-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>for “harmonised” substitute “designated”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/8/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/8/b" id="schedule-34-paragraph-8-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>omit “, the references of which have been published in the Official Journal of the European Union”.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Omission of Article 9</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/9/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/9" id="schedule-34-paragraph-9">
+<Pnumber>9</Pnumber>
+<P1para>
+<Text>Omit Article 9 (free movement).</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 10</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/10/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/10" id="schedule-34-paragraph-10">
+<Pnumber>10</Pnumber>
+<P1para>
+<Text>In Article 10 (safety assessment)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/10/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/10/a" id="schedule-34-paragraph-10-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in paragraph 1 omit the words from “The first subparagraph shall” to “referred to in Article 32(2).”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/10/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/10/b" id="schedule-34-paragraph-10-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in paragraph 2 for “a Member State” substitute “the Secretary of State”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/10/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/10/c" id="schedule-34-paragraph-10-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>in paragraph 3—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/10/c/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/10/c/i" id="schedule-34-paragraph-10-c-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>for the words from “shall comply with” to “study” substitute “must comply with the Good Laboratory Practice Regulations 1999”<FootnoteRef Ref="f00230"/>;</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/10/c/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/10/c/ii" id="schedule-34-paragraph-10-c-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>before “international standards” omit “other”;</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/10/c/iii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/10/c/iii" id="schedule-34-paragraph-10-c-iii">
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>for “Commission or the ECHA” substitute “Secretary of State”.</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 11</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/11/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/11" id="schedule-34-paragraph-11">
+<Pnumber>11</Pnumber>
+<P1para>
+<Text>In Article 11 (product information file)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/11/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/11/a" id="schedule-34-paragraph-11-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in point (e) for “his” substitute “their”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/11/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/11/b" id="schedule-34-paragraph-11-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>for paragraph 3 substitute—</Text>
+<BlockAmendment TargetSubClass="unknown" Context="unknown" TargetClass="unknown" Format="double">
+<P1>
+<Pnumber PuncAfter=".">3</Pnumber>
+<P1para>
+<Text>The responsible person must make the product information file readily accessible to a competent authority in an electronic or other format at the address notified in accordance with Article 13 as the address at which the product information file is kept.</Text>
+</P1para>
+</P1>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/11/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/11/c" id="schedule-34-paragraph-11-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>for paragraph 4 substitute—</Text>
+<BlockAmendment TargetSubClass="unknown" Context="unknown" TargetClass="unknown" Format="double">
+<P1>
+<Pnumber PuncAfter=".">4</Pnumber>
+<P1para>
+<Text>The information contained in the product information file must be in English</Text>
+</P1para>
+</P1>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 12</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/12/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/12" id="schedule-34-paragraph-12">
+<Pnumber>12</Pnumber>
+<P1para>
+<Text>In Article12, in paragraph 2—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/12/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/12/a" id="schedule-34-paragraph-12-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>omit “In the absence of any applicable Community legislation,”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/12/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/12/b" id="schedule-34-paragraph-12-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>for “harmonised” substitute “designated”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/12/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/12/c" id="schedule-34-paragraph-12-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>omit “, the references of which have been published in the Official Journal of the European Union”.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Substitution of Article 13</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/13/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/13" id="schedule-34-paragraph-13">
+<Pnumber>13</Pnumber>
+<P1para>
+<Text>For Article 13 (notification) substitute—</Text>
+<BlockAmendment Context="unknown" TargetSubClass="unknown" Format="double" TargetClass="unknown">
+<Pblock>
+<Number>Article 13</Number>
+<Title>Notification</Title>
+<P1>
+<Pnumber PuncAfter=".">1</Pnumber>
+<P1para>
+<Text>Before placing a cosmetic product on the market, the responsible person must submit by electronic means the following information to the Secretary of State—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the category of cosmetic product and its name or names, enabling its specific identification;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the name of the responsible person;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>the address at which the product information file in respect of the cosmetic product is kept;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>the contact details of a natural person to contact in the case of urgency;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>where applicable, the following information—</Text>
+<P4>
+<Pnumber>i</Pnumber>
+<P4para><Text>presence of substances in the form of nanomaterials;</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>ii</Pnumber>
+<P4para><Text>the identification including the chemical name (IUPAC) and other descriptors as specified in point 2 of the Preamble to Annexes 2 to 6 to this Regulation; and</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>iii</Pnumber>
+<P4para><Text>the reasonably foreseeable exposure conditions;</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3>
+<Pnumber>f</Pnumber>
+<P3para>
+<Text>the name and the Chemicals Abstracts Service (CAS) or EC number of substances classified as carcinogenic, mutagenic or toxic for reproduction (CMR) of category 1A or 1B under Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2008/1272" id="c00117" Class="EuropeanUnionRegulation" Year="2008" Number="1272">(EC) No 1272/2008</Citation>;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>g</Pnumber>
+<P3para>
+<Text>the frame formulation allowing for prompt and appropriate medical treatment in the event of difficulties.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">2</Pnumber>
+<P1para>
+<Text>When a cosmetic product is placed on the market, the responsible person must notify to the Secretary of State the original labelling and, where reasonably legible, a photograph of the corresponding packaging</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">3</Pnumber>
+<P1para>
+<Text>Paragraph 4 applies in relation to a cosmetic product where prior to exit day—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the cosmetic product has been supplied on the market of the United Kingdom or the market of any EEA state for distribution, consumption or use in the course of a commercial activity (whether in return for payment or free of charge); and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>a responsible person designated under Article 4 of the EU Regulation (pre-exit) has complied with Article 13 of that Regulation in relation to that product.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">4</Pnumber>
+<P1para>
+<Text>Where this paragraph applies—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>if the cosmetic product is placed on the market at any time before the expiry of the transitory period, subject to subparagraph (b), paragraphs 1 and 2 are to have effect as if they required the information specified in those paragraphs before the end of the transitory period;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>paragraph 1 is to be treated as being satisfied in respect of the cosmetic product and paragraph 2 does not apply in respect of that product where—</Text>
+<P4>
+<Pnumber>i</Pnumber>
+<P4para><Text>before the expiry of the transitory period, the responsible person for the cosmetic product submits to the Secretary of State by electronic means the information set out in points (a) to (d) and (g) of paragraph 1; and</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>ii</Pnumber>
+<P4para><Text>when submitting that information, the responsible person at the same time gives notice confirming the matters set out in paragraph 3 in relation to the cosmetic product;</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3>
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>if at any time a request is made to the responsible person by the Secretary of State in accordance with paragraphs 5 and 6, the responsible person must comply with the request within the period specified in the request.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">5</Pnumber>
+<P1para>
+<Text>Where the Secretary of State considers it necessary for the purposes of reducing a risk to human health, the Secretary of State may request that a responsible person submits the information referred to in paragraph 1(e) to (f) in relation to a cosmetic product to which paragraph 4 applies.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">6</Pnumber>
+<P1para>
+<Text>When making a request under paragraph 5 the Secretary of State must specify a period—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>within which the responsible person must respond; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>which is reasonable and commensurate with the nature of the risk presented by the product.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">7</Pnumber>
+<P1para>
+<Text>The Secretary of State must make the following information available in relation to a cosmetic product to all other competent authorities—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the information referred to in paragraph 1(a) to (f); and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the information referred to in paragraph 2.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">8</Pnumber>
+<P1para>
+<Text>Competent authorities may only use the information referred to in paragraph 7 for the purposes of market surveillance, market analysis, evaluation and consumer information in the context of Articles 25 to 27.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">9</Pnumber>
+<P1para>
+<Text>The Secretary of State must without delay make the following information available to poison centres or similar bodies established in the United Kingdom—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the information referred to in paragraph 1; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the information referred to in paragraph 2</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">10</Pnumber>
+<P1para>
+<Text>Those poison centres and similar bodies may only use that information for the purposes of medical treatment.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">11</Pnumber>
+<P1para>
+<Text>Where any information provided under this Article in relation to a cosmetic product changes, the responsible person must provide an update by electronic means to the Secretary of State without delay.</Text>
+</P1para>
+</P1>
+</Pblock>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 14</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/14/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/14" id="schedule-34-paragraph-14">
+<Pnumber>14</Pnumber>
+<P1para>
+<Text>In Article 14 (restrictions for substances)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/14/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/14/a" id="schedule-34-paragraph-14-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in paragraph 1(c)(i)—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/14/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/14/a/i" id="schedule-34-paragraph-14-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>at the beginning insert “Subject to point (iii); </Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/14/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/14/a/ii" id="schedule-34-paragraph-14-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>omit “except for hair colouring products referred to in paragraph 2”; </Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/14/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/14/b" id="schedule-34-paragraph-14-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>after point (c)(ii) insert—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/14/b/iii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/14/b/iii" id="schedule-34-paragraph-14-b-iii">
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>“point (c)(i) does not apply to hair colouring products;”;</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/14/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/14/c" id="schedule-34-paragraph-14-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>omit paragraph 2.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Substitution of Article 15</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/15/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/15" id="schedule-34-paragraph-15">
+<Pnumber>15</Pnumber>
+<P1para>
+<Text>For Article 15 (substances classified as CMR substances) substitute—</Text>
+<BlockAmendment Context="unknown" TargetSubClass="unknown" Format="double" TargetClass="unknown">
+<Pblock>
+<Number>Article 15</Number><Title>Substances classified as CMR substances</Title>
+<P1>
+<Pnumber PuncAfter=".">1</Pnumber>
+<P1para>
+<Text>Cosmetic products must not contain substances classified as category 2 CMR substances under Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2008/1272" id="c00118" Class="EuropeanUnionRegulation" Year="2008" Number="1272">(EC) No 1272/2008</Citation>.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">2</Pnumber>
+<P1para>
+<Text>Cosmetic products must not contain substances classified as category 1A or 1B CMR substances under Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2008/1272" id="c00119" Class="EuropeanUnionRegulation" Year="2008" Number="1272">(EC) No 1272/2008</Citation></Text>
+</P1para>
+</P1>
+</Pblock>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Substitution of Article 16</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/16/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/16" id="schedule-34-paragraph-16">
+<Pnumber>16</Pnumber>
+<P1para>
+<Text>For Article 16 (nanomaterials) substitute—</Text>
+<BlockAmendment Context="unknown" TargetSubClass="unknown" Format="double" TargetClass="unknown">
+<Pblock>
+<Number>Article 16</Number>
+<Title>Nanomaterials</Title>
+<P1>
+<Pnumber PuncAfter=".">1</Pnumber>
+<P1para>
+<Text>The provisions of this Article do not apply to nanomaterials used as colourants, UV-filters or preservatives that are regulated under Article 14.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">2</Pnumber>
+<P1para>
+<Text>A cosmetic product containing nanomaterials must be notified in accordance with paragraph 3.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">3</Pnumber>
+<P1para>
+<Text>To meet the requirements of paragraph 2, the information set out in paragraph 4 must be submitted by electronic means—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>to the Secretary of State;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>by the responsible person; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>at least six months prior to the cosmetic product being placed on the market.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">4</Pnumber>
+<P1para>
+<Text>The information referred to in paragraph 3 must contain—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the identification of the nanomaterial including its chemical name (IUPAC) and other descriptors as specified in point 2 of the Preamble to Annexes 2 to 6 to this Regulation;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the specification of the nanomaterial including size of particles and chemical properties;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>an estimate of the quantity of nanomaterials contained in cosmetic products intended to be placed on the market per year;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>except where paragraph 13 applies, the toxicological profile of the nanomaterial;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>the safety data of the nanomaterial relating to the category of cosmetic product, as used in such products;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>f</Pnumber>
+<P3para>
+<Text>the reasonably foreseeable exposure conditions.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">5</Pnumber>
+<P1para>
+<Text>Paragraph 6 applies in relation to a cosmetic product containing nanomaterials where prior to exit day—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the cosmetic product has been supplied on the market of the United Kingdom or the market of any EEA state for distribution, consumption or use in the course of a commercial activity (whether in return for payment or free of charge); and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>a responsible person designated under Article 4 of the EU Regulation (pre-exit) has complied with Article 16 of that Regulation in relation to that product.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">6</Pnumber>
+<P1para>
+<Text>Where this paragraph applies—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>if the cosmetic product containing nanomaterials is placed on the market at any time before the expiry of the transitory period, subject to subparagraph (b) paragraphs 2 and 3 are to have effect as if they required the information specified in paragraph 4 before the end of the transitory period; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>paragraphs 2 and 3 are to be treated as being satisfied in respect of the cosmetic product where—</Text>
+<P4>
+<Pnumber>i</Pnumber>
+<P4para><Text>before the end of the transitory period, the responsible person for the cosmetic product submits to the Secretary of State by electronic means the information set out in paragraph 4; and</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>ii</Pnumber>
+<P4para><Text>when submitting that information, the responsible person at the same time gives notice confirming the matters set out in paragraph 5 in relation to the cosmetic product;</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3>
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>if at any time a request is made to the responsible person by a competent authority in accordance with paragraphs 9 and 10, the responsible person must comply with the request within the period specified in the request.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">7</Pnumber>
+<P1para>
+<Text>Paragraph 8 applies in relation to a cosmetic product containing nanomaterials where—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>prior to exit day a responsible person designated under Article 4 of the EU Regulation (pre-exit) has complied with the requirements of Article 16 of that Regulation in relation to that product; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the period between the day on which exit day falls and the day on which the person designated under Article 4 of the EU Regulation (pre-exit) complied with Article 16 of that Regulation is less than six months.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">8</Pnumber>
+<P1para>
+<Text>Where this paragraph applies—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>paragraphs 2 and 3 are to be treated as being satisfied where—</Text>
+<P4>
+<Pnumber>i</Pnumber>
+<P4para><Text>a period of 7 months has elapsed between the day on which the responsible person designated under Article 4 of the EU Regulation (pre-exit) complied with Article 16 of that Regulation and the day on which the responsible person places the cosmetic product on the market;</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>ii</Pnumber>
+<P4para><Text>before the expiry of the transitory period, the responsible person for that cosmetic product submits to the Secretary of State the information set out in paragraph 4; and</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>iii</Pnumber>
+<P4para><Text>when submitting that information, the responsible person at the same time gives notice confirming the matters set out in paragraph 7; and</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>if at any time a request is made to the responsible person by a competent authority in accordance with paragraphs 9 and 10, the responsible person must comply with the request within the period specified in the request.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">9</Pnumber>
+<P1para>
+<Text>Where a competent authority has concerns regarding the safety of a nanomaterial, the competent authority may request that a responsible person submits the following information to the competent authority—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>which nanomaterials are used in a cosmetic product; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the reasonably foreseeable exposure conditions.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">10</Pnumber>
+<P1para>
+<Text>When a competent authority makes a request under paragraph 9, the competent authority must specify a period—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>within which the responsible person must respond; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>which is reasonable and commensurate with the nature of the concerns held by the competent authority.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">11</Pnumber>
+<P1para>
+<Text>Where paragraph 12 applies, the information set out in paragraph 4 may be provided by the person designated in accordance with that paragraph on behalf of the responsible person.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">12</Pnumber>
+<P1para>
+<Text>This paragraph applies where—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the responsible person designates another person by written mandate to meet the notification requirements under this Article in respect of a cosmetic product on that responsible person’s behalf (“the designated person”);</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the designated person accepts the designation in writing; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>the responsible person informs the Secretary of State of the name and address of that designated person.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">13</Pnumber>
+<P1para>
+<Text>The Secretary of State may provide a reference for the toxicological profile and that reference may be provided in the place of the information referred to in paragraph 4(d)</Text>
+</P1para>
+</P1>
+</Pblock>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Substitution of Article 18</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/17/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/17" id="schedule-34-paragraph-17">
+<Pnumber>17</Pnumber>
+<P1para>
+<Text>For Article 18 (animal testing) substitute—</Text>
+<BlockAmendment Context="unknown" TargetSubClass="unknown" Format="double" TargetClass="unknown">
+<Pblock>
+<Number>Article 18</Number>
+<Title>Animal testing</Title>
+<P1>
+<Pnumber PuncAfter=".">1</Pnumber>
+<P1para>
+<Text>No cosmetic product may be placed on the market—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>where the final formulation of the product has been the subject of animal testing in order to meet the requirements of this Regulation;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>where the ingredients or combinations of ingredients of the product have been the subject of animal testing in order to meet the requirements of this Regulation.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">2</Pnumber>
+<P1para>
+<Text>No animal testing of finished cosmetic products may take place in the United Kingdom in order to meet the requirements of this Regulation.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">3</Pnumber>
+<P1para>
+<Text>No animal testing of ingredients or combinations of ingredients may take place in the United Kingdom in order to meet the requirements of this Regulation.</Text>
+</P1para>
+</P1>
+</Pblock>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 19</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/18/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/18" id="schedule-34-paragraph-18">
+<Pnumber>18</Pnumber>
+<P1para>
+<Text>In Article 19 (labelling)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/18/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/18/a" id="schedule-34-paragraph-18-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in paragraph 1 point (a) for “his” substitute “their”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/18/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/18/b" id="schedule-34-paragraph-18-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>after point (a) of paragraph 1 insert—</Text>
+<BlockAmendment Context="unknown" TargetClass="unknown" TargetSubClass="unknown" Format="double">
+<P3>
+<Pnumber>ab</Pnumber>
+<P3para>
+<Text>for a period of two years beginning on the day after the day on which exit day falls, point (a) is to be treated as satisfied where the requirements of Article 19(1)(a) of the EU Regulation (pre-exit) are complied with;</Text>
+</P3para>
+</P3>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/18/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/18/c" id="schedule-34-paragraph-18-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>in paragraph 4 for the words from “Member” to “rules” substitute “the requirements of regulation 5(1) and (2) of the Enforcement Regulations apply”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/18/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/18/d" id="schedule-34-paragraph-18-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>in paragraph 5 for the words from “shall be” to “user” substitute “must meet the requirements of regulation 5(3) of the Enforcement Regulations”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/18/e/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/18/e" id="schedule-34-paragraph-18-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>in paragraph 6 for “provided for” substitute “referred to”.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 20</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/19/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/19" id="schedule-34-paragraph-19">
+<Pnumber>19</Pnumber>
+<P1para>
+<Text>In Article 20 (product claims)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/19/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/19/a" id="schedule-34-paragraph-19-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>for paragraph 2 substitute—</Text>
+<BlockAmendment TargetSubClass="unknown" Context="unknown" TargetClass="unknown" Format="double">
+<P1>
+<Pnumber PuncAfter=".">2</Pnumber>
+<P1para>
+<Text>A responsible person must ensure that the wording of any claim in relation to a cosmetic product is in compliance with the common criteria set out in the Annex to <Citation URI="http://www.legislation.gov.uk/european/regulation/2013/0655" id="c00120" Class="EuropeanUnionRegulation" Year="2013" Number="0655">Commission Regulation (EU) No 655/2013</Citation> of 10th July 2013 laying down common criteria for the justification of claims used in relation to cosmetic products.</Text>
+</P1para>
+</P1>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/19/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/19/b" id="schedule-34-paragraph-19-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in paragraph 3 for “his” substitute “the manufacturer’s”.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 22</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/20/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/20" id="schedule-34-paragraph-20">
+<Pnumber>20</Pnumber>
+<P1para>
+<Text>In Article 22 (in-market control)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/20/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/20/a" id="schedule-34-paragraph-20-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in the first and second paragraphs for “Member States shall” substitute “enforcement authorities must”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/20/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/20/b" id="schedule-34-paragraph-20-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>for “They shall” substitute “Enforcement authorities must”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/20/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/20/c" id="schedule-34-paragraph-20-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>for the third paragraph substitute—</Text>
+<BlockAmendment Context="unknown" TargetClass="unknown" TargetSubClass="unknown" Format="double">
+<P1para>
+<Text>The Secretary of State must entrust other enforcement authorities with the resources and knowledge necessary for the proper performance of their duties.</Text>
+</P1para>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/20/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/20/d" id="schedule-34-paragraph-20-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>omit the fourth paragraph.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 23</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/21/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/21" id="schedule-34-paragraph-21">
+<Pnumber>21</Pnumber>
+<P1para>
+<Text>In Article 23 (communication of serious undesirable effects)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/21/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/21/a" id="schedule-34-paragraph-21-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in paragraph 1—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/21/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/21/a/i" id="schedule-34-paragraph-21-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>for “competent authority” substitute “Secretary of State”;</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/21/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/21/a/ii" id="schedule-34-paragraph-21-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>omit the words from “of the Member State” to “occurred”;</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/21/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/21/b" id="schedule-34-paragraph-21-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in point (a) for “him”—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/21/b/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/21/b/i" id="schedule-34-paragraph-21-b-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>in the first place in which it occurs substitute “the responsible person or the distributor”;</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/21/b/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/21/b/ii" id="schedule-34-paragraph-21-b-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>in the second place in which it occurs substitute “that responsible person or distributor”’</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/21/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/21/c" id="schedule-34-paragraph-21-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>in point (c) for “him” substitute “that responsible person or distributor”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/21/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/21/d" id="schedule-34-paragraph-21-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>for paragraph 2 substitute—</Text>
+<BlockAmendment TargetSubClass="unknown" Context="unknown" TargetClass="unknown" Format="double">
+<P1>
+<Pnumber PuncAfter=".">2</Pnumber>
+<P1para>
+<Text>The Secretary of State must immediately inform all other competent authorities of any information notified to the Secretary of State under paragraph 1.</Text>
+</P1para>
+</P1>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/21/e/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/21/e" id="schedule-34-paragraph-21-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>for paragraph 3 substitute—</Text>
+<BlockAmendment TargetSubClass="unknown" Context="unknown" TargetClass="unknown" Format="double">
+<P1>
+<Pnumber PuncAfter=".">3</Pnumber>
+<P1para>
+<Text>Where a distributor reports serious undesirable effects of a cosmetic product to the Secretary of State, the Secretary of State must immediately inform the responsible person.</Text>
+</P1para>
+</P1>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/21/f/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/21/f" id="schedule-34-paragraph-21-f">
+<Pnumber>f</Pnumber>
+<P3para>
+<Text>for paragraph 4 substitute—</Text>
+<BlockAmendment TargetSubClass="unknown" Context="unknown" TargetClass="unknown" Format="double">
+<P1>
+<Pnumber PuncAfter=".">4</Pnumber>
+<P1para>
+<Text>Where end users or health professionals report serious undesirable effects of a cosmetic product to any competent authority that is not the Secretary of State, that competent authority must immediately inform the Secretary of State who must then immediately inform the responsible person.</Text>
+</P1para>
+<P1para>
+<Text>Where end users or health professionals report serious undesirable effects of a cosmetic product to the Secretary of State, the Secretary of State must immediately inform all other competent authorities and the responsible person.</Text>
+</P1para>
+</P1>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 24</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/22/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/22" id="schedule-34-paragraph-22">
+<Pnumber>22</Pnumber>
+<P1para>
+<Text>In Article 24 (information on substances)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/22/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/22/a" id="schedule-34-paragraph-22-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>for “the competent” substitute “a competent”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/22/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/22/b" id="schedule-34-paragraph-22-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>omit the words from “of a Member” to “market”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/22/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/22/c" id="schedule-34-paragraph-22-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>for “he” substitute “the responsible person”.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 25</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/23/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/23" id="schedule-34-paragraph-23">
+<Pnumber>23</Pnumber>
+<P1para>
+<Text>In regulation 25 (non-compliance by responsible person)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/23/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/23/a" id="schedule-34-paragraph-23-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in paragraph 1 omit “Without prejudice to paragraph 4,”</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/23/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/23/b" id="schedule-34-paragraph-23-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>omit paragraph 2;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/23/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/23/c" id="schedule-34-paragraph-23-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>in paragraph 3 omit “throughout the Community”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/23/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/23/d" id="schedule-34-paragraph-23-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>omit paragraph 4;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/23/e/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/23/e" id="schedule-34-paragraph-23-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>in paragraph 5 omit the subparagraph after point (b);</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/23/f/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/23/f" id="schedule-34-paragraph-23-f">
+<Pnumber>f</Pnumber>
+<P3para>
+<Text>for paragraph 6 substitute—</Text>
+<BlockAmendment TargetSubClass="unknown" Context="unknown" TargetClass="unknown" Format="double">
+<P1>
+<Pnumber PuncAfter=".">6</Pnumber>
+<P1para>
+<Text>In the event of serious risks to human health, a competent authority which has taken measures under paragraph 5 must inform all other competent authorities of the measures taken.</Text>
+</P1para>
+</P1>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/23/g/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/23/g" id="schedule-34-paragraph-23-g">
+<Pnumber>g</Pnumber>
+<P3para>
+<Text>for paragraph 7 substitute—</Text>
+<BlockAmendment TargetSubClass="unknown" Context="unknown" TargetClass="unknown" Format="double">
+<P1>
+<Pnumber PuncAfter=".">7</Pnumber>
+<P1para>
+<Text>For the purposes of paragraph 6 the database provided for in regulation 33(A1) of the General Product Safety Regulations 2005 (<Citation URI="http://www.legislation.gov.uk/id/uksi/2005/1803" id="c00121" Class="UnitedKingdomStatutoryInstrument" Year="2005" Number="1803">S.I. 2005/1803</Citation>) must be used</Text>
+</P1para>
+</P1>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment to Article 27</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/24/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/24" id="schedule-34-paragraph-24">
+<Pnumber>24</Pnumber>
+<P1para>
+<Text>In Article 27 (safeguard clause)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/24/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/24/a" id="schedule-34-paragraph-24-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in paragraph 1 for “a competent authority” substitute “an enforcement authority”</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/24/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/24/b" id="schedule-34-paragraph-24-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>for paragraph 2 substitute—</Text>
+<BlockAmendment TargetSubClass="unknown" Context="unknown" TargetClass="unknown" Format="double">
+<P1>
+<Pnumber PuncAfter=".">2</Pnumber>
+<P1para>
+<Text>An enforcement authority which is not the Secretary of State must obtain authorisation from the Secretary of State by requesting the authorisation in accordance with regulation 11 of the Enforcement Regulations prior to taking provisional measures under this Article.</Text>
+</P1para>
+</P1>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/24/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/24/c" id="schedule-34-paragraph-24-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>in paragraph 3—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/24/c/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/24/c/i" id="schedule-34-paragraph-24-c-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>for “Commission shall” substitute “Secretary of State must”;</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/24/c/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/24/c/ii" id="schedule-34-paragraph-24-c-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>for “it shall” substitute “the Secretary of State must”;</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/24/c/iii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/24/c/iii" id="schedule-34-paragraph-24-c-iii">
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>for the words from “the interested” to “SCCS” substitute “any person the Secretary of State considers has an interest in the measure”;</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/24/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/24/d" id="schedule-34-paragraph-24-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>for paragraph 4 substitute—</Text>
+<BlockAmendment TargetSubClass="unknown" Context="unknown" TargetClass="unknown" Format="double">
+<P1>
+<Pnumber PuncAfter=".">4</Pnumber>
+<P1para>
+<Text>Where the provisional measures are justified the Secretary of State must give authorisation to the enforcement authority to take those measures.</Text>
+</P1para>
+</P1>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/24/e/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/24/e" id="schedule-34-paragraph-24-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>omit paragraph 5.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment of Article 28</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/25/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/25" id="schedule-34-paragraph-25">
+<Pnumber>25</Pnumber>
+<P1para>
+<Text>In Article 28 (good administrative practice)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/25/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/25/a" id="schedule-34-paragraph-25-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in paragraph 1—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/25/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/25/a/i" id="schedule-34-paragraph-25-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>for “him” substitute “that responsible person”;</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/25/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/25/a/ii" id="schedule-34-paragraph-25-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>omit “of the Member State concerned”;</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/25/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/25/b" id="schedule-34-paragraph-25-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in paragraph 2 for “his” substitute “their”.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Omission of Chapter 9</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/26/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/26" id="schedule-34-paragraph-26">
+<Pnumber>26</Pnumber>
+<P1para>
+<Text>Omit Chapter 9.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Substitution of Chapter 10</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/27/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/27" id="schedule-34-paragraph-27">
+<Pnumber>27</Pnumber>
+<P1para>
+<Text>For Chapter 10, substitute—</Text>
+<BlockAmendment Context="unknown" TargetSubClass="unknown" Format="double" TargetClass="unknown">
+<Part>
+<Number>CHAPTER 10</Number>
+<Title>POWERS AND FURTHER DUTIES OF THE SECRETARY OF STATE</Title>
+<Pblock>
+<Number>Article 30</Number>
+<Title>Power to amend Articles</Title>
+<P1>
+<Pnumber PuncAfter=".">1</Pnumber>
+<P1para>
+<Text>Where the Secretary of State considers it necessary to do so to take technical progress into account, the Secretary of State may by regulations amend—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>point (k) of Article 2(1) (nanomaterials);</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>paragraphs 1, 2 and 6 to 12 of Article 13 (notification) to add requirements; or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>paragraphs 3, 4 and 11 to 13 of Article 16 (nanomaterials) to add requirements.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">2</Pnumber>
+<P1para>
+<Text>The Secretary of State may by regulations amend paragraph 3 of Article 2(2) to reflect any changes in the name or structure of the recognised standardisation bodies.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">3</Pnumber>
+<P1para>
+<Text>The Secretary of State may by regulations amend—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>paragraph 1 of Article 15 (category 2 CMR substances) to allow category 2 CMR substances to be used in cosmetic products where the Secretary of State considers that there is sufficient scientific evidence that the substance is safe for use in cosmetic products; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>where the conditions referred to in paragraph 4 are met, paragraph 2 of Article 15 (category 1A or 1B CMR substances)—</Text>
+<P4>
+<Pnumber>i</Pnumber>
+<P4para><Text>to allow a cosmetic product to contain CMR substances classified as category 1A or 1B CMR substances under Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2008/1272" id="c00122" Class="EuropeanUnionRegulation" Year="2008" Number="1272">(EC) No 1272/2008</Citation>; and</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>ii</Pnumber>
+<P4para><Text>to set out specific labelling requirements to avoid the misuse of the cosmetic product, taking into account possible risks linked to the presence of hazardous substances and the routes of exposure.</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">4</Pnumber>
+<P1para>
+<Text>The conditions referred to in paragraph 3(b) are—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>that the CMR substances comply with the food safety requirements as defined in Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2002/0178" id="c00123" Class="EuropeanUnionRegulation" Year="2002" Number="0178">(EC) No 178/2002</Citation> of the European Parliament and of the Council of 28 January 2002 laying down the general principles and requirements of food law, establishing the European Food Safety Authority and laying down matters of food safety;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>an analysis of alternative substances has been undertaken and concluded that there are no suitable alternative substances available;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>the application is made for a particular use of the product category with a known exposure;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>the Secretary of State considers that there is sufficient scientific evidence that the CMR substances have been evaluated and found safe for use in cosmetic products;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>that the evaluation referred to in point (d) took into account exposure to these cosmetic products and overall exposure to the CMR substances from other sources, particularly for vulnerable population groups.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">5</Pnumber>
+<P1para>
+<Text>Where the conditions in paragraph 6 are met, the Secretary of State may by regulations amend Article 16(1) to extend the provisions of Article 16 to nanomaterials used as colourants, UV-filters or preservatives that are regulated under Article 14.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">6</Pnumber>
+<P1para>
+<Text>The conditions referred to in paragraph 5 are that the Secretary of State considers that it is necessary to do so in view of—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>safety concerns raised by a competent authority; or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>scientific or technical evidence that there are safety concerns relating to colourants, UV filters or preservatives regulated under Article 14.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">7</Pnumber>
+<P1para>
+<Text>The Secretary of State may amend Article 14(1)(c) to extend its scope to hair colouring products.</Text>
+</P1para>
+</P1>
+</Pblock>
+<Pblock>
+<Number>Article 31</Number>
+<Title>Power to amend the annexes</Title>
+<P1>
+<Pnumber PuncAfter=".">1</Pnumber>
+<P1para>
+<Text>The Secretary of State may by regulations amend—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>Annex 1 where the Secretary of State considers there is sufficient scientific evidence that it is necessary to do so to ensure the safety of cosmetic products;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>Annexes 2 to 6 where the Secretary of State considers that there is sufficient scientific evidence that there is a potential risk to human health arising from the use of a substance in a cosmetic product;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>Annexes 2 or 3 where the Secretary of State considers that there is insufficient data to be able to determine whether there is a potential risk to human health;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>Annexes 3 to 6 and 8 where the Secretary of State considers that there is sufficient scientific evidence that it is necessary to do so to take technical progress into account;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>Annex 4 to extend its scope to hair colouring products.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</Pblock>
+<Pblock>
+<Number>Article 32</Number>
+<Title>Procedure for making regulations</Title>
+<P1>
+<Pnumber PuncAfter=".">1</Pnumber>
+<P1para>
+<Text>Regulations made under Articles 30 or 31 may—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>make different provisions for different cases; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>make such supplementary, transitional, transitory, consequential or saving provision as the Secretary of State considers appropriate.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">3</Pnumber>
+<P1para>
+<Text>Regulations made under Articles 30 or 31 are to be made by statutory instrument subject to annulment in pursuance of a resolution of either House of Parliament.</Text>
+</P1para>
+</P1>
+</Pblock>
+<Pblock>
+<Number>Article 33</Number>
+<Title>Further duties of the Secretary of State</Title>
+<P1>
+<Pnumber PuncAfter=".">1</Pnumber>
+<P1para>
+<Text>The Secretary of State must establish and operate a database containing information relating to cosmetic products which have been made available on the market.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">2</Pnumber>
+<P1para>
+<Text>The Secretary of State must publish guidance to enable undertakings to comply with the requirements in Annex 1.</Text>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">3</Pnumber>
+<P1para>
+<Text>Before publishing guidance referred to in paragraph 1, the Secretary of State must—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>consult such persons as the Secretary of State considers have an interest in the guidance;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>consider how the guidance can be made accessible to business with fewer than 250 members of staff.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1>
+<Pnumber PuncAfter=".">4</Pnumber>
+<P1para>
+<Text>The Secretary of State must publish the reference to a glossary of common ingredient names and the glossary must be easily accessible and free to use<FootnoteRef Ref="f00231"/>.</Text>
+</P1para>
+</P1>
+</Pblock>
+</Part>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment to the Preamble to Annexes 2 to 6</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/28/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/28" id="schedule-34-paragraph-28">
+<Pnumber>28</Pnumber>
+<P1para>
+<Text>In paragraph 2, after “1907/2006” insert “of the European Parliament and of the Council on the Registration, Evaluation, Authorisation and Restrictions of Chemicals establishing a European Chemicals Agency, amending <Citation URI="http://www.legislation.gov.uk/european/directive/1999/0045" id="c00124" Class="EuropeanUnionDirective" Year="1999" Number="0045">Directive 1999/45/EC</Citation> and repealing <Citation URI="http://www.legislation.gov.uk/european/regulation/1993/0793" id="c00125" Class="EuropeanEconomicCommunityRegulation" Year="1993" Number="0793">Council Regulation (EEC) No 793/93</Citation> and <Citation URI="http://www.legislation.gov.uk/european/regulation/1994/1488" id="c00126" Class="EuropeanUnionRegulation" Year="1994" Number="1488">Commission Regulation (EC) No 1488/94</Citation> as well as Council <Citation URI="http://www.legislation.gov.uk/european/directive/1976/0769" id="c00127" Class="EuropeanEconomicCommunityDirective" Year="1976" Number="0769">Directive 76/769/EEC</Citation> and Commission Directives <Citation URI="http://www.legislation.gov.uk/european/directive/1991/0155" id="c00128" Class="EuropeanEconomicCommunityDirective" Year="1991" Number="155">91/155/EEC</Citation>, <Citation URI="http://www.legislation.gov.uk/european/directive/1993/0067" id="c00129" Class="EuropeanEconomicCommunityDirective" Year="1993" Number="67">93/67/EEC</Citation>, <Citation URI="http://www.legislation.gov.uk/european/directive/1993/0105" id="c00130" Class="EuropeanUnionDirective" Year="1993" Number="105">93/105/EC</Citation> and <Citation URI="http://www.legislation.gov.uk/european/directive/2000/0021" id="c00131" Class="EuropeanUnionDirective" Year="2000" Number="21">2000/21/EC</Citation>”.</Text>
+</P1para>
+</P1>
+</P1group>
+<Part DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/part/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/part/3" NumberOfProvisions="13" id="schedule-34-part-3">
+<Number>PART 3</Number>
+<Title>Amendment of the Cosmetic Products Enforcement Regulations 2013</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/29/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/29" id="schedule-34-paragraph-29">
+<Pnumber>29</Pnumber>
+<P1para>
+<Text>The Cosmetic Products Enforcement Regulations 2013<FootnoteRef Ref="f00232"/> are amended in accordance with paragraphs 30 to 40.</Text>
+</P1para>
+</P1>
+<P1group>
+<Title>Amendment to regulation 2</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/30/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/30" id="schedule-34-paragraph-30">
+<Pnumber>30</Pnumber>
+<P1para>
+<Text>In regulation 2 (interpretation)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/30/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/30/a" id="schedule-34-paragraph-30-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in the definition of “the EU Cosmetics Regulation” omit “EU”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/30/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/30/b" id="schedule-34-paragraph-30-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in the definition of “officer” omit “EU”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/30/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/30/c" id="schedule-34-paragraph-30-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>omit paragraph (2);</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/30/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/30/d" id="schedule-34-paragraph-30-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>in paragraph (3) omit “EU” in both places in which it occurs.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment to regulation 3</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/31/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/31" id="schedule-34-paragraph-31">
+<Pnumber>31</Pnumber>
+<P1para>
+<Text>In regulation 3 (revocation and savings)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/31/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/31/a" id="schedule-34-paragraph-31-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in paragraph (2)(a) after “apply” insert “subject to the modification in paragraph 3,”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/31/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/31/b" id="schedule-34-paragraph-31-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in paragraph (2)(b) omit “EU”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/31/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/31/c" id="schedule-34-paragraph-31-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>after paragraph (2)(b) insert—</Text>
+<BlockAmendment Context="unknown" TargetClass="unknown" TargetSubClass="unknown" Format="double">
+<P3>
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>enforcement authorities must keep information received under regulations 17 or 19 of the 2008 Regulations until 11th July 2020;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>a responsible person under those Regulations must keep the information collected under regulation 16 of those Regulations until 11th July 2020.</Text>
+</P3para>
+</P3>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/31/d/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/31/d" id="schedule-34-paragraph-31-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>after paragraph (2) insert—</Text>
+<BlockAmendment Context="unknown" TargetClass="unknown" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>The modification referred to in paragraph (2)(a) is that any reference to “EEA” is to be read as including the United Kingdom.</Text>
+</P2para>
+</P2>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Insertion of regulation 3A</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/32/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/32" id="schedule-34-paragraph-32">
+<Pnumber>32</Pnumber>
+<P1para>
+<Text>After regulation 3, insert—</Text>
+<BlockAmendment Context="unknown" TargetClass="secondary" TargetSubClass="unknown" Format="double">
+<P1group>
+<Title>Transitional provisions in relation to EU Exit</Title>
+<P1>
+<Pnumber PuncAfter=".">3A</Pnumber>
+<P1para>
+<P2>
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>In this regulation—</Text>
+<UnorderedList Decoration="none" Class="Definition">
+<ListItem>
+<Para>
+<Text>“<Term>pre-exit period</Term>” means the period beginning with 11 July 2013 and ending immediately before exit day;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“<Term>product</Term>” means a cosmetic product to which these Regulations apply.</Text>
+</Para>
+</ListItem>
+</UnorderedList>
+</P2para>
+</P2>
+<P2>
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>Subject to paragraph (3), where a product was made available on the market during the pre-exit period, despite the amendments made by Schedule 34 to the Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019<FootnoteRef Ref="f00233"/>—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>any obligation to which a person was subject and was enforced under these Regulations as they had effect immediately before exit day, continues to have effect as it did immediately before exit day, in relation to that product; and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>enforcement authorities continue to be under an obligation to enforce the obligations referred to in paragraph (a).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>Paragraph (2) does not apply to—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>any obligation of any competent authority to inform the European Commission or the member States of any matter; or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>any obligation to take action outside of the United Kingdom in respect of that product.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment to regulation 4</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/33/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/33" id="schedule-34-paragraph-33">
+<Pnumber>33</Pnumber>
+<P1para>
+<Text>In regulation 4 (competent authority)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/33/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/33/a" id="schedule-34-paragraph-33-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in paragraph (1)—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/33/a/i/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/33/a/i" id="schedule-34-paragraph-33-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>omit “Subject to paragraph (2)”; and</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/33/a/ii/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/33/a/ii" id="schedule-34-paragraph-33-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>omit “EU”;</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/33/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/33/b" id="schedule-34-paragraph-33-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>omit paragraph (2);</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/33/c/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/33/c" id="schedule-34-paragraph-33-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>in paragraph (3) omit “Notwithstanding paragraph (2),”.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment to regulations 5 to 8 and 10</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/34/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/34" id="schedule-34-paragraph-34">
+<Pnumber>34</Pnumber>
+<P1para>
+<Text>In regulations 5 to 8 and 10 each place in which it occurs and in the heading to regulation 8 omit “EU”.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Omission of regulation 9</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/35/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/35" id="schedule-34-paragraph-35">
+<Pnumber>35</Pnumber>
+<P1para>
+<Text>Omit regulation 9.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment to regulation 10</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/36/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/36" id="schedule-34-paragraph-36">
+<Pnumber>36</Pnumber>
+<P1para>
+<Text>In regulation 10 (notification to the Secretary of State) omit the words from “,which is required” to “member States”.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment to regulation 11</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/37/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/37" id="schedule-34-paragraph-37">
+<Pnumber>37</Pnumber>
+<P1para>
+<Text>In regulation 11 for “regulation 9” substitute “Article 27(2) of the Cosmetics Regulation”.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment to regulations 12 to 15, 17, 19 to 21</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/38/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/38" id="schedule-34-paragraph-38">
+<Pnumber>38</Pnumber>
+<P1para>
+<Text>In regulations 12 to 15, 17 and 19 to 21 in each place in which it occurs omit “EU”.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment to regulation 26</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/39/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/39" id="schedule-34-paragraph-39">
+<Pnumber>39</Pnumber>
+<P1para>
+<Text>In regulation 26 in paragraphs (1) and (3) after “these Regulations” insert “and the Cosmetic Regulation”.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment to Schedule 3</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/40/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/40" id="schedule-34-paragraph-40">
+<Pnumber>40</Pnumber>
+<P1para>
+<Text>In Schedule 3 (sampling and testing) omit “EU” in each place in which it occurs.</Text>
+</P1para>
+</P1>
+</P1group>
+</Part>
+<Part DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/part/4/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/part/4" NumberOfProvisions="3" id="schedule-34-part-4">
+<Number>PART 4</Number>
+<Title>Amendment to EU tertiary legislation</Title>
+<P1group>
+<Title>Amendment to <Citation URI="http://www.legislation.gov.uk/european/regulation/2013/0655" id="c00132" Class="EuropeanUnionRegulation" Year="2013" Number="0655">Commission Regulation (EU) No 655/2013</Citation></Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/41/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/41" id="schedule-34-paragraph-41">
+<Pnumber>41</Pnumber>
+<P1para>
+<Text><Citation URI="http://www.legislation.gov.uk/european/regulation/2013/0655" id="c00133" Class="EuropeanUnionRegulation" Year="2013" Number="0655">Commission Regulation (EU) No 655/2013</Citation> of 10 July 2013 laying down common criteria for the justification of claims used in relation to cosmetic products is amended in accordance with paragraphs 42 and 43.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment to Article 2</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/42/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/42" id="schedule-34-paragraph-42">
+<Pnumber>42</Pnumber>
+<P1para>
+<Text>In Article 2—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/42/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/42/a" id="schedule-34-paragraph-42-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in the first place in which it occurs, after “1223/2009” insert “of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast);</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/42/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/42/b" id="schedule-34-paragraph-42-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in the second place in which it occurs for “Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2009/1223" id="c00134" Class="EuropeanUnionRegulation" Year="2009" Number="1223">(EC) No 1223/2009</Citation>” substitute “that Regulation”.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment to the Annex</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/43/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/43" id="schedule-34-paragraph-43">
+<Pnumber>43</Pnumber>
+<P1para>
+<Text>In the Annex—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/43/a/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/43/a" id="schedule-34-paragraph-43-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in paragraph 1(1) for “within the Union” substitute “within the meaning of regulation 4 of the Cosmetic Products Enforcement Regulations 2013 or under Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2009/1223" id="c00135" Class="EuropeanUnionRegulation" Year="2009" Number="1223">(EC) No 1223/2009</Citation> of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast)<FootnoteRef Ref="f00234"/> (as it has effect in EU law)”;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/uksi/2019/696/schedule/34/paragraph/43/b/made" IdURI="http://www.legislation.gov.uk/id/uksi/2019/696/schedule/34/paragraph/43/b" id="schedule-34-paragraph-43-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in paragraph 6(3) for “relevant Member States” substitute “the United Kingdom or relevant parts of the United Kingdom”.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+</Part>
+</ScheduleBody>
+</Schedule></Schedules></Secondary><Footnotes><Footnote id="f00227">
+<FootnoteText>
+<Para>
+<Text>OJ L 342, 22.12.2009, p.59.</Text>
+</Para>
+</FootnoteText>
+</Footnote><Footnote id="f00228">
+<FootnoteText>
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/uksi/2013/1478" id="c00375" Class="UnitedKingdomStatutoryInstrument" Year="2013" Number="1478">S.I. 2013/1478</Citation>; regulation 7(1)(a) was amended and Schedule 2 was revoked by <Citation URI="http://www.legislation.gov.uk/id/uksi/2015/1630" id="c00376" Class="UnitedKingdomStatutoryInstrument" Year="2015" Number="1630">S.I. 2015/1630</Citation>.</Text>
+</Para>
+</FootnoteText>
+</Footnote><Footnote id="f00229">
+<FootnoteText>
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/uksi/1989/1291" id="c00377" Class="UnitedKingdomStatutoryInstrument" Year="1989" Number="1291">S.I. 1989/1291</Citation>.</Text>
+</Para>
+</FootnoteText>
+</Footnote><Footnote id="f00230">
+<FootnoteText>
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/uksi/1999/3106" id="c00378" Class="UnitedKingdomStatutoryInstrument" Year="1999" Number="3106">S.I. 1999/3106</Citation>; regulation 2(1) was amended by <Citation URI="http://www.legislation.gov.uk/id/uksi/2004/994" id="c00379" Class="UnitedKingdomStatutoryInstrument" Year="2004" Number="0994">S.I. 2004/994</Citation>; there are some other amendments not relevant to these Regulations.</Text>
+</Para>
+</FootnoteText>
+</Footnote><Footnote id="f00231">
+<FootnoteText>
+<Para>
+<Text>Copies of the glossary of common ingredients is available from the Office of Product Safety and Standards, Department for Business, Energy and Industrial Strategy, 1 Victoria Street, London SW1H OET.</Text>
+</Para>
+</FootnoteText>
+</Footnote><Footnote id="f00232">
+<FootnoteText>
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/uksi/2013/1478" id="c00380" Class="UnitedKingdomStatutoryInstrument" Year="2013" Number="1478">S.I. 2013/1478</Citation>; regulation 7(1)(a) was amended and Schedule 2 was revoked by <Citation URI="http://www.legislation.gov.uk/id/uksi/2015/1630" id="c00381" Class="UnitedKingdomStatutoryInstrument" Year="2015" Number="1630">S.I. 2015/1630</Citation>.</Text>
+</Para>
+</FootnoteText>
+</Footnote><Footnote id="f00233">
+<FootnoteText>
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/uksi/2019/696" id="c00382" Class="UnitedKingdomStatutoryInstrument" Year="2019" Number="0696">S.I. 2019/696</Citation>.</Text>
+</Para>
+</FootnoteText>
+</Footnote><Footnote id="f00234">
+<FootnoteText>
+<Para>
+<Text>OJ L 342, 22.12.2009 p. 59.</Text>
+</Para>
+</FootnoteText>
+</Footnote></Footnotes></Legislation>

@@ -1,0 +1,1041 @@
+<?xml version="1.0" encoding="UTF-8"?><toestand xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" bwb-ng-vast-deel="http://wetten.overheid.nl/id/BWBR0035711/2024-01-01/0" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-toestand/2016-1/xsd/toestand_2016-1.xsd" bwb-id="BWBR0035711" inwerkingtreding="2024-01-01"><bwb-inputbestand/><bwb-wijzigingen/><redactionele-correcties/><wetgeving dtdversie="2.0" soort="AMvB" stam-id="12827213" versie-id="29340762" id="C41860811" label-id="12797034" inwerkingtredingsdatum="2023-04-12">
+  <intitule bwb-ng-variabel-deel="/Intitule" stam-id="12827243" versie-id="21790452" id="C31275591" label-id="12796714" inwerking="2015-01-01" bron="Stb.2014-409" effect="nieuwe-regeling" ondertekening_bron="2014-10-27" publicatie_bron="2014-10-31" publicatie_iwt="2014-10-31" status="goed">Besluit van 27 oktober 2014, houdende regels voor verpakkingen en verpakkingsafval (Besluit beheer verpakkingen 2014)<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></intitule>
+  <citeertitel bwb-ng-variabel-deel="/Citeertitel" status="officieel" stam-id="12827253" versie-id="21790462" id="C31275601" label-id="12796724" inwerking="2015-01-01" bron="Stb.2014-409" effect="nieuwe-regeling" ondertekening_bron="2014-10-27" publicatie_bron="2014-10-31" publicatie_iwt="2014-10-31">Besluit beheer verpakkingen 2014<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></citeertitel>
+  <wet-besluit>
+    <aanhef bwb-ng-variabel-deel="/Aanhef" stam-id="12827263" versie-id="21790472" id="C31275611" label-id="12796734" inwerking="2015-01-01" bron="Stb.2014-409" effect="nieuwe-regeling" ondertekening_bron="2014-10-27" publicatie_bron="2014-10-31" publicatie_iwt="2014-10-31" status="goed">
+  <wij>Wij Willem-Alexander, bij de gratie Gods, Koning der Nederlanden, Prins van Oranje-Nassau, enz. enz. enz.</wij>
+  <considerans>
+    <considerans.al bevat="voordracht">Op de voordracht van de Staatssecretaris van Infrastructuur en Milieu van 16 juli 2014, nr. IenM/BSK-2014/145462, Hoofddirectie Bestuurlijke en Juridische Zaken;</considerans.al>
+    <considerans.al bevat="grondslag">Gelet op <extref doc="31994L0062" label="richtlijn" reeks="Celex">richtlijn nr. 94/62/EG</extref> van het Europees Parlement en de Raad van de Europese Unie van 20 december 1994 betreffende verpakking en verpakkingsafval (PbEG 1994, L 365), zoals laatstelijk gewijzigd bij richtlijn nr. 2013/2/EU van de Europese Commissie van 13 februari 2013 (PbEU 2013, L 37) en de <extref doc="jci1.3:c:BWBR0003245&amp;artikel=9.5.2" label-id="11314664" verwijzing-id="2662835" bwb-id="BWBR0003245">artikelen 9.5.2, eerste lid</extref>, <extref doc="jci1.3:c:BWBR0003245&amp;artikel=10.41" label-id="2996234" verwijzing-id="2662836" bwb-id="BWBR0003245">10.41</extref> en <extref doc="jci1.3:c:BWBR0003245&amp;artikel=15.32" label-id="2997494" verwijzing-id="2662837" bwb-id="BWBR0003245">15.32 van de Wet milieubeheer</extref>;</considerans.al>
+    <considerans.al bevat="gehoord">De Afdeling advisering van de Raad van State gehoord (advies van 12 september 2014, nr. W14.14.0269/IV);</considerans.al>
+    <considerans.al bevat="gezien">Gezien het nader rapport van de Staatssecretaris van Infrastructuur en Milieu van 21 oktober 2014, nr. IenM/BSK-2014/231884, Hoofddirectie Bestuurlijke en Juridische Zaken;</considerans.al>
+  </considerans>
+  <afkondiging>
+    <al>Hebben goedgevonden en verstaan:</al>
+  </afkondiging>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></aanhef>
+    <wettekst>
+      <paragraaf bwb-ng-variabel-deel="/Paragraaf1" stam-id="12827283" versie-id="21790492" id="C31275631" label-id="12796754" inwerking="2015-01-01" label="§ 1" bron="Stb.2014-409" effect="nieuwe-regeling" ondertekening_bron="2014-10-27" publicatie_bron="2014-10-31" publicatie_iwt="2014-10-31" status="goed">
+  <kop>
+    <label>§</label>
+    <nr status="officieel">1</nr>
+    <titel status="officieel">Begripsbepalingen</titel>
+  </kop><artikel bwb-ng-variabel-deel="/Paragraaf1/Artikel1" stam-id="12827273" versie-id="29434062" id="C42096151" label-id="12796744" inwerking="2023-07-01" label="Artikel 1" bron="Stb.2023-178" effect="wijziging" ondertekening_bron="2023-05-30" publicatie_bron="2023-06-02" publicatie_iwt="2023-06-02" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1" label-id="12796744L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>In dit besluit en de daarop berustende bepalingen wordt verstaan onder:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>
+          <nadruk type="cur">verpakkingen:</nadruk> alle producten, vervaardigd van materiaal van welke aard ook, die kunnen worden gebruikt voor het insluiten, beschermen, verladen, afleveren en aanbieden van andere producten, van grondstoffen tot afgewerkte producten, over het gehele traject van producent tot gebruiker of consument, wegwerpartikelen die voor dit doel worden gebruikt daaronder begrepen, waarbij verpakkingen uitsluitend omvatten verkoop- of primaire verpakkingen, verzamel- of secundaire verpakkingen en verzend- of tertiaire verpakkingen, en</al>
+        <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+          <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeela/Onderdeel1">
+            <li.nr>1°.</li.nr>
+            <al>waarbij producten als verpakking worden beschouwd indien zij aan het vorenstaande voldoen, ongeacht andere functies die de verpakking ook kan vervullen, tenzij het product integraal deel uitmaakt van een ander product en het nodig is om dat product tijdens zijn levensduur te bevatten, te ondersteunen of te bewaren en alle elementen bedoeld zijn om samen gebruikt, verbruikt of verwijderd te worden;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=a&amp;o=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=1"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeela/Onderdeel2">
+            <li.nr>2°.</li.nr>
+            <al>waarbij producten die ontworpen en bedoeld zijn om op het verkooppunt te worden gevuld alsmede wegwerpartikelen die in gevulde toestand worden verkocht of die ontworpen en bedoeld zijn om op het verkooppunt te worden gevuld, slechts als verpakking worden beschouwd indien zij een verpakkingsfunctie hebben, en</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=a&amp;o=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=2"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeela/Onderdeel3">
+            <li.nr>3°.</li.nr>
+            <al>waarbij de componenten van een verpakking en de bijbehorende in de verpakking verwerkte elementen worden beschouwd als deel van de verpakking waarin ze verwerkt zijn en waarbij de bijbehorende elementen die aan een verpakt product hangen of bevestigd zijn en die een verpakkingsfunctie hebben, als verpakking worden beschouwd, tenzij zij integraal deel uitmaken van dit product en alle elementen bedoeld zijn om samen verbruikt of verwijderd te worden;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=a&amp;o=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=3"/></jcis></meta-data></li>
+        </lijst>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>
+          <nadruk type="cur">verkoop- of primaire verpakking:</nadruk> verpakking die zo is ontworpen dat zij voor de eindgebruiker of consument op het verkooppunt een verkoopeenheid vormt;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>
+          <nadruk type="cur">verzamel- of secundaire verpakking:</nadruk> verpakking die zo is ontworpen dat zij op het verkooppunt een verzameling van een aantal verkoopeenheden vormt, ongeacht of deze als dusdanig aan de eindgebruiker of consument wordt verkocht, dan wel alleen dient om de rekken op het verkooppunt bij te vullen en die van het product kan worden verwijderd zonder dat dit de kenmerken ervan beïnvloedt;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=c&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>
+          <nadruk type="cur">verzend- of tertiaire verpakking:</nadruk> verpakking die zo is ontworpen dat het verladen en het vervoer van een aantal verkoopeenheden of verzamelverpakkingen wordt vergemakkelijkt om fysieke schade door verlading of transport te voorkomen, weg-, spoor-, scheeps- of vliegcontainers daaronder niet begrepen;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=d&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=d"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeele">
+        <li.nr>e.</li.nr>
+        <al>
+          <nadruk type="cur">op de markt aanbieden:</nadruk> in het kader van een handelsactiviteit, al dan niet tegen betaling, verstrekken van een product met het oog op distributie, consumptie of gebruik op de markt;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=e&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=e"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelf">
+        <li.nr>f.</li.nr>
+        <al>
+          <nadruk type="cur">in de handel brengen:</nadruk> voor het eerst beroepsmatig in Nederland op de markt aanbieden van een product;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=f&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=f"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelg">
+        <li.nr>g.</li.nr>
+        <al>
+          <nadruk type="cur">producent of importeur:</nadruk> elke in Nederland gevestigde natuurlijke of rechtspersoon die:</al>
+        <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+          <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelg/Onderdeel1">
+            <li.nr>1°.</li.nr>
+            <al>producten in een verpakking in de handel brengt;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=g&amp;o=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=1"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelg/Onderdeel2">
+            <li.nr>2°.</li.nr>
+            <al>beroepsmatig producten in een verpakking invoert;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=g&amp;o=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=2"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelg/Onderdeel3">
+            <li.nr>3°.</li.nr>
+            <al>beroepsmatig een ander opdracht geeft de verpakking van producten te voorzien van zijn naam, logo of merkteken;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=g&amp;o=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=3"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelg/Onderdeel4">
+            <li.nr>4°.</li.nr>
+            <al>een verpakking in de handel brengt die is bestemd om bij het aan de gebruiker ter beschikking stellen van producten daaraan te worden toegevoegd;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=g&amp;o=4&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=4"/></jcis></meta-data></li>
+        </lijst>
+        <al>alsmede elke in het buitenland gevestigde natuurlijke of rechtspersoon die rechtstreeks producten in een verpakking verkoopt aan consumenten in Nederland door overeenkomsten op afstand;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=g&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=g"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelh">
+        <li.nr>h.</li.nr>
+        <al>
+          <nadruk type="cur">richtlijn verpakkingen:</nadruk> richtlijn nr. 94/62/EG van het Europese Parlement en de Raad van de Europese Unie van 20 december 1994 betreffende verpakking en verpakkingsafval (PbEG 1994, L 365);</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=h&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=h"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeeli">
+        <li.nr>i.</li.nr>
+        <al>
+          <nadruk type="cur">herbruikbare verpakking:</nadruk> verpakking die is bestemd, is ontworpen en in de handel is gebracht om binnen haar levensduur verscheidene omlopen te maken door opnieuw te worden gevuld of gebruikt voor hetzelfde doel als waarvoor zij is ontworpen;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=i&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=i"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelj">
+        <li.nr>j.</li.nr>
+        <al>
+          <nadruk type="cur">drankenkartons:</nadruk> verpakkingen, geschikt voor het verpakken van vloeibare levensmiddelen, niet zijnde drinkbekers, waarvan papier of karton het hoofdbestanddeel vormt;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=j&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=j"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelk">
+        <li.nr>k.</li.nr>
+        <al>
+          <nadruk type="cur">wet:</nadruk>
+          <extref doc="jci1.3:c:BWBR0003245" label-id="2998394" verwijzing-id="2662838" bwb-id="BWBR0003245">Wet milieubeheer</extref>;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=k&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=k"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeell">
+        <li.nr>l.</li.nr>
+        <al>
+          <nadruk type="cur">drank:</nadruk> vloeistof bestemd voor menselijke consumptie en primair bedoeld om te worden gedronken, niet zijnde een medicinale drank die als geneesmiddel, als bedoeld in <extref doc="jci1.3:c:BWBR0021505&amp;artikel=1" label-id="8974744" verwijzing-id="3082029" bwb-id="BWBR0021505">artikel 1, eerste lid, onder b, van de Geneesmiddelenwet</extref>, kan worden gekwalificeerd;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=l&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=l"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelm">
+        <li.nr>m.</li.nr>
+        <al>
+          <nadruk type="cur">systeem voor hergebruik van verpakkingen:</nadruk> organisatorische, technische of financiële regelingen die ervoor zorgen dat herbruikbare verpakkingen meerdere omlopen maken;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=m&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=m"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeeln">
+        <li.nr>n.</li.nr>
+        <al>
+          <nadruk type="cur">omloop:</nadruk> het traject dat een herbruikbare verpakking aflegt vanaf het moment waarop de verpakking samen met de door de verpakking in te sluiten, te beschermen, te verladen, af te leveren of aan te bieden producten in de handel wordt gebracht, tot het moment waarop deze met het oog op hergebruik wordt teruggezonden middels een systeem voor hergebruik van verpakkingen, met als doel deze verpakking opnieuw als verpakking van producten in de handel te brengen;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=n&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=n"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelo">
+        <li.nr>o.</li.nr>
+        <al>
+          <nadruk type="cur">overeenkomsten op afstand:</nadruk> iedere overeenkomst die tussen de handelaar en de consument wordt gesloten in het kader van een georganiseerd systeem voor verkoop of dienstverlening op afstand zonder gelijktijdige fysieke aanwezigheid van handelaar en consument en waarbij, tot op en met inbegrip van het moment waarop de overeenkomst wordt gesloten, uitsluitend gebruik wordt gemaakt van een of meer middelen voor communicatie op afstand;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=o&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=o"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelp">
+        <li.nr>p.</li.nr>
+        <al>
+          <nadruk type="cur">metalen drankverpakking:</nadruk> verpakking, geschikt voor het verpakken van drank, waarvan een metaalsoort of een mengsel daarvan het hoofdbestanddeel vormt;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=p&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=p"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelq">
+        <li.nr>q.</li.nr>
+        <al>
+          <nadruk type="cur">marktdeelnemer:</nadruk> marktdeelnemer als bedoeld in artikel 3, onderdeel 13, van de EU-verordening markttoezicht;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=q&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=q"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid1/Onderdeelr">
+        <li.nr>r.</li.nr>
+        <al>
+          <nadruk type="cur">aanbieder van diensten van de informatiemaatschappij:</nadruk> aanbieder van een dienst zoals gedefinieerd in artikel 1, eerste lid, onderdeel b, van <extref doc="32015L1535" label="richtlijn" reeks="Celex">Richtlijn (EU) 2015/1535</extref> van het Europees Parlement en de Raad van 9 september 2015 betreffende een informatieprocedure op het gebied van technische voorschriften en regels betreffende de diensten van de informatiemaatschappij (PbEU 2015, L 241).</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;o=r&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=r"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid2" label-id="12796744L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Als verpakkingen als bedoeld in het eerste lid, onderdelen a tot en met d, worden in ieder geval aangemerkt die verpakkingen die zijn genoemd in bijlage I bij de richtlijn verpakkingen.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf1/Artikel1/Lid3" label-id="12796744L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>De eisen die gelden bij of krachtens dit besluit gelden onverminderd het bepaalde bij of krachtens het <extref doc="jci1.3:c:BWBR0018370" label-id="7303834" verwijzing-id="2662839" bwb-id="BWBR0018370">Warenwetbesluit verpakkingen en gebruiksartikelen</extref> en het bepaalde in bindende besluiten van de Raad van de Europese Unie, van het Europees Parlement en de Raad gezamenlijk of van de Europese Commissie inzake materialen en voorwerpen bestemd om met levensmiddelen in contact te komen.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;lid=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2023-178"><publicatiejaar>2023</publicatiejaar><publicatienr>178</publicatienr><uitgiftedatum isodatum="2023-06-02">02-06-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-05-30">30-05-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2023-178"><publicatiejaar>2023</publicatiejaar><publicatienr>178</publicatienr><uitgiftedatum isodatum="2023-06-02">02-06-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-05-30">30-05-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-07-01">01-07-2023</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=1&amp;g=2024-01-01" onderdeel="artikel=1" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;artikel=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=1" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=1"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;paragraaf=1&amp;g=2024-01-01" onderdeel="paragraaf=1" korte-verwijzing="1.0:c:BWBR0035711&amp;paragraaf=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="paragraaf=1" korte-verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=1"/></jcis></meta-data></paragraaf>
+      <paragraaf bwb-ng-variabel-deel="/Paragraaf2" stam-id="12827323" versie-id="21790532" id="C31275671" label-id="12796794" inwerking="2015-01-01" label="§ 2" bron="Stb.2014-409" effect="nieuwe-regeling" ondertekening_bron="2014-10-27" publicatie_bron="2014-10-31" publicatie_iwt="2014-10-31" status="goed">
+  <kop>
+    <label>§</label>
+    <nr status="officieel">2</nr>
+    <titel status="officieel">Eisen aan verpakkingen en preventie</titel>
+  </kop><artikel bwb-ng-variabel-deel="/Paragraaf2/Artikel2" stam-id="12827293" versie-id="21790502" id="C31275641" label-id="12796764" inwerking="2015-01-01" label="Artikel 2" bron="Stb.2014-409" effect="nieuwe-regeling" ondertekening_bron="2014-10-27" publicatie_bron="2014-10-31" publicatie_iwt="2014-10-31" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">2</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf2/Artikel2/Lid1" label-id="12796764L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Het is verboden een verpakking in de Europese Unie op de markt aan te bieden of met dat doel voorhanden te hebben waarvan de totale concentratie van lood, cadmium, kwik, zeswaardig chroom of verbindingen daarvan in die verpakking of in een verpakkingscomponent meer dan 100 ppm-gewicht bedraagt.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=2&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf2/Artikel2/Lid2" label-id="12796764L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Het eerste lid is niet van toepassing op:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Paragraaf2/Artikel2/Lid2/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>verpakkingen die zijn vervaardigd uit kristalglas als bedoeld in richtlijn nr. 69/493/EEG van de Raad van de Europese Gemeenschappen van 15 december 1969 voor de onderlinge aanpassing der wetgeving van de Lid-Staten inzake kristalglas (PbEG L 326);</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=2&amp;lid=2&amp;o=a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf2/Artikel2/Lid2/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>kunststofkratten en -pallets die voldoen aan de voorschriften gesteld in beschikking nr. 2009/292/EG van de Commissie van de Europese Gemeenschappen van 24 maart 2009 tot vaststelling van de voorwaarden voor een afwijking ten aanzien van de bij Richtlijn nr. 94/62/EG van het Europees Parlement en de Raad betreffende verpakking en verpakkingsafval vastgestelde concentraties van zware metalen in kunststof kratten en kunststof paletten (PbEU L 79);</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=2&amp;lid=2&amp;o=b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf2/Artikel2/Lid2/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>glazen verpakkingen die voldoen aan de voorschriften gesteld bij beschikking nr. 2001/171/EG van de Commissie van de Europese Gemeenschappen van 19 februari 2001 tot vaststelling van de voorwaarden voor een afwijking voor glazen verpakkingen van de bij richtlijn nr. 94/62/EG betreffende verpakking en verpakkingsafval vastgestelde grenswaarden voor de concentratie van zware metalen (PbEG L 62).</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=2&amp;lid=2&amp;o=c&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=c"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=2&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf2/Artikel2/Lid3" label-id="12796764L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>Indien de producent of importeur op de verpakking, dan wel op het etiket van de verpakking, de aard van het verpakkingsmateriaal vermeldt en hierbij afkortingen en cijfercodes gebruikt, is beschikking nr. 97/129/EG van de Commissie van de Europese Gemeenschappen van 28 januari 1997 tot vaststelling van het identificatiesysteem voor verpakkingsmaterialen overeenkomstig <extref doc="31994L0062" label="richtlijn" reeks="Celex">Richtlijn 94/62/EG</extref> van het Europees Parlement en de Raad betreffende verpakking en verpakkingsafval (PbEG L 50) van toepassing.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=2&amp;lid=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf2/Artikel2/Lid4" label-id="12796764L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>De vermelding, bedoeld in het derde lid, is duidelijk zichtbaar, goed leesbaar en blijvend herkenbaar, ook wanneer de verpakking is geopend.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=2&amp;lid=4&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=2&amp;g=2024-01-01" onderdeel="artikel=2" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=2"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=2" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=2"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf2/Artikel3" stam-id="12827303" versie-id="21790512" id="C31275651" label-id="12796774" inwerking="2015-01-01" label="Artikel 3" bron="Stb.2014-409" effect="nieuwe-regeling" ondertekening_bron="2014-10-27" publicatie_bron="2014-10-31" publicatie_iwt="2014-10-31" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">3</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf2/Artikel3/Lid1" label-id="12796774L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Het is verboden om een verpakking die niet voldoet aan bijlage II van de richtlijn verpakkingen in de Europese Unie op de markt aan te bieden of met dat doel voorhanden te hebben.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf2/Artikel3/Lid2" label-id="12796774L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Onverminderd het eerste lid is een verpakking zodanig ontworpen en vervaardigd dat het ontstaan van zwerfafval zoveel mogelijk wordt voorkomen.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf2/Artikel3/Lid3" label-id="12796774L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>Verpakkingen voldoen in ieder geval aan één of meerdere eisen opgenomen in bijlage II van de richtlijn verpakkingen of aan het tweede lid, indien zij voldoen aan de bij ministeriële regeling per verpakkingensoort of per combinatie van een verpakking met een bepaald product, vastgestelde specificatie voor zover die specificatie betrekking heeft op een bepaalde in bijlage II van de richtlijn verpakkingen opgenomen eis of het tweede lid.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;lid=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf2/Artikel3/Lid4" label-id="12796774L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>Bij de vaststelling van de specificaties, bedoeld in het derde lid, worden een of meer van de volgende uitgangspunten in acht genomen:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Paragraaf2/Artikel3/Lid4/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>een verpakking is zodanig ontworpen en vervaardigd dat recycling wordt vergemakkelijkt;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;lid=4&amp;o=a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf2/Artikel3/Lid4/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>een verpakking is zodanig ontworpen en vervaardigd dat, indien het te verpakken product daarvoor geschikt is, hergebruik van de verpakking mogelijk is;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;lid=4&amp;o=b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf2/Artikel3/Lid4/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>een verpakking is zodanig ontworpen en vervaardigd dat het zoveel mogelijk de houdbaarheid van het verpakte product verlengt;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;lid=4&amp;o=c&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf2/Artikel3/Lid4/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>een verpakking is zodanig ontworpen en vervaardigd dat het gewicht van de verpakking of van de combinatie van de verpakking en het verpakte product zo laag mogelijk is;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;lid=4&amp;o=d&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=d"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf2/Artikel3/Lid4/Onderdeele">
+        <li.nr>e.</li.nr>
+        <al>bij de vervaardiging van een verpakking wordt zo weinig mogelijk verpakkingsmateriaal gebruikt;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;lid=4&amp;o=e&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=e"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf2/Artikel3/Lid4/Onderdeelf">
+        <li.nr>f.</li.nr>
+        <al>bij de vervaardiging van een verpakking wordt zoveel mogelijk gerecycled materiaal toegepast.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;lid=4&amp;o=f&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=f"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;lid=4&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf2/Artikel3/Lid5" label-id="12796774L5">
+    <lidnr status="officieel">5</lidnr>
+    <al>Onverminderd het derde lid voldoen verpakkingen in ieder geval aan één of meerdere eisen opgenomen in bijlage II van de richtlijn verpakkingen of aan het tweede lid, indien zij overeenstemmen met de door Onze Minister aangewezen norm voor zover die norm betrekking heeft op een bepaalde in bijlage II van de richtlijn verpakkingen opgenomen eis of het tweede lid.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;lid=5&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=5"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf2/Artikel3/Lid6" label-id="12796774L6">
+    <lidnr status="officieel">6</lidnr>
+    <al>Bepaalde bij ministeriële regeling aangewezen ongevulde verpakkingen worden door een producent of importeur niet om niet onder de in die regeling aangegeven omstandigheden aan een eindgebruiker verstrekt.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;lid=6&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=6"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=3&amp;g=2024-01-01" onderdeel="artikel=3" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=3"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=3" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=3"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf2/Artikel4" stam-id="12827313" versie-id="21790522" id="C31275661" label-id="12796784" inwerking="2015-01-01" label="Artikel 4" bron="Stb.2014-409" effect="nieuwe-regeling" ondertekening_bron="2014-10-27" publicatie_bron="2014-10-31" publicatie_iwt="2014-10-31" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">4</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf2/Artikel4/Lid1" label-id="12796784L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Een producent of importeur verstrekt op een met redenen omkleed verzoek van Onze Minister, binnen een bij dat verzoek te bepalen termijn, aan hem alle benodigde informatie en documentatie om het voldoen aan de <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=2&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796764" verwijzing-id="2662858" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf2/Artikel2">artikelen 2, eerste, derde en vierde lid</intref>, en <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796774" verwijzing-id="2662859" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf2/Artikel3">artikel 3, eerste, tweede en vijfde lid</intref>, aan te tonen.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=4&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf2/Artikel4/Lid2" label-id="12796784L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>In het geval een verpakking niet voldoet aan de verplichtingen, bedoeld in het eerste lid, brengt de producent of importeur van die verpakking Onze Minister onmiddellijk daarvan op de hoogte en neemt hij alle maatregelen om de verpakking alsnog te laten voldoen. Op verzoek van Onze Minister verleent de producent of importeur van een verpakking, die niet voldoet aan die verplichtingen, alle medewerking aan de te nemen maatregelen om te zorgen dat de verpakking alsnog voldoet aan dit besluit.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=4&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=4&amp;g=2024-01-01" onderdeel="artikel=4" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=4"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=4&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=4" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=4"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;paragraaf=2&amp;g=2024-01-01" onderdeel="paragraaf=2" korte-verwijzing="1.0:c:BWBR0035711&amp;paragraaf=2"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="paragraaf=2" korte-verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=2"/></jcis></meta-data></paragraaf>
+      <paragraaf bwb-ng-variabel-deel="/Paragraaf3" stam-id="12827363" versie-id="27845422" id="C39271851" label-id="12796834" inwerking="2023-01-01" label="§ 3" bron="Stb.2021-305" effect="wijziging" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-29" publicatie_iwt="2021-06-29" status="goed">
+  <kop>
+    <label>§</label>
+    <nr status="officieel">3</nr>
+    <titel status="officieel">Hergebruik en recycling</titel>
+  </kop><artikel bwb-ng-variabel-deel="/Paragraaf3/Artikel5" stam-id="12827333" versie-id="27845552" id="C39272251" label-id="12796804" inwerking="2023-01-01" label="Artikel 5" bron="Stb.2021-305" effect="vervallen" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-29" publicatie_iwt="2021-06-29" status="vervallen">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">5</nr>
+  </kop>
+<al><redactie type="vervanging">Vervallen</redactie></al><meta-data><brondata><oorspronkelijk><publicatie effect="vervallen" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="vervallen" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-01-01">01-01-2023</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=5&amp;g=2024-01-01" onderdeel="artikel=5" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=5"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=5" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=5"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf3/Artikel5a" stam-id="15999263" versie-id="27845402" id="C39271831" label-id="15932924" inwerking="2021-07-01" label="Artikel 5a" bron="Stb.2021-305" effect="nieuw" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-29" publicatie_iwt="2021-06-29" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">5a</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid1" label-id="15932924L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Onverminderd <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796814" verwijzing-id="3082030" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf3/Artikel6">artikel 6, eerste lid</intref>, draagt de producent of importeur er zorg voor dat per kalenderjaar van het totaal van de door hem in dat kalenderjaar, voor het insluiten, beschermen, verladen, afleveren of aanbieden van in de handel gebrachte producten, gebruikte verpakkingen tenminste het volgende gewichtspercentage wordt hergebruikt of gerecycled:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>in 2021: 71 gewichtsprocent;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=1&amp;o=a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>met ingang van 2022: 72 gewichtsprocent;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=1&amp;o=b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid1/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>in 2024: 73 gewichtsprocent;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=1&amp;o=c&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid1/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>met ingang van 2025: 74 gewichtsprocent.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=1&amp;o=d&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=d"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2" label-id="15932924L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Onverminderd <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796814" verwijzing-id="3082031" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf3/Artikel6">artikel 6, tweede lid</intref>, draagt de producent of importeur er zorg voor dat per kalenderjaar van het totaal van de door hem in dat kalenderjaar, voor het insluiten, beschermen, verladen, afleveren of aanbieden van in de handel gebrachte producten, gebruikte verpakkingen:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>van het kunststof in de verpakkingen ten minste het volgende gewichtspercentage wordt hergebruikt of gerecycled:</al>
+        <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeela/Onderdeel1">
+            <li.nr>1°.</li.nr>
+            <al>in 2021: 40 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=a&amp;o=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=1"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeela/Onderdeel2">
+            <li.nr>2°.</li.nr>
+            <al>in 2022: 42 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=a&amp;o=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=2"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeela/Onderdeel3">
+            <li.nr>3°.</li.nr>
+            <al>in 2023: 44 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=a&amp;o=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=3"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeela/Onderdeel4">
+            <li.nr>4°.</li.nr>
+            <al>in 2024: 47 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=a&amp;o=4&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=4"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeela/Onderdeel5">
+            <li.nr>5°.</li.nr>
+            <al>met ingang van 2025: 50 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=a&amp;o=5&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=5"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeela/Onderdeel6">
+            <li.nr>6°.</li.nr>
+            <al>met ingang van 2030: 55 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=a&amp;o=6&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=6"/></jcis></meta-data></li>
+        </lijst>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>van het glas in de verpakkingen ten minste 86 gewichtsprocent wordt hergebruikt of gerecycled;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>van het papier en karton in de verpakkingen ten minste 85 gewichtsprocent wordt hergebruikt of gerecycled;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=c&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>van het hout in de verpakkingen ten minste 55 gewichtsprocent wordt hergebruikt of gerecycled;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=d&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=d"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeele">
+        <li.nr>e.</li.nr>
+        <al>van het aluminium in de verpakkingen ten minste het volgende gewichtspercentage wordt hergebruikt of gerecycled:</al>
+        <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeele/Onderdeel1_1">
+            <li.nr>1°.</li.nr>
+            <al>in 2021: 73 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=e&amp;o=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=1"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeele/Onderdeel1_2">
+            <li.nr>1°.</li.nr>
+            <al>in 2022: 73 gewichtsprocent;</al>
+          </li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeele/Onderdeel2">
+            <li.nr>2°.</li.nr>
+            <al>in 2023: 76 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=e&amp;o=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=2"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeele/Onderdeel3">
+            <li.nr>3°.</li.nr>
+            <al>in 2024: 78 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=e&amp;o=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=3"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeele/Onderdeel4">
+            <li.nr>4°.</li.nr>
+            <al>met ingang van 2025: 80 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=e&amp;o=4&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=4"/></jcis></meta-data></li>
+        </lijst>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=e&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=e"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel5a/Lid2/Onderdeelf">
+        <li.nr>f.</li.nr>
+        <al>van de ferrometalen in de verpakkingen ten minste 94 gewichtsprocent wordt hergebruikt of gerecycled.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;o=f&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=f"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-01">01-07-2021</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=5a&amp;g=2024-01-01" onderdeel="artikel=5a" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=5a"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=5a" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=5a"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf3/Artikel6" stam-id="12827343" versie-id="27845302" id="C39271701" label-id="12796814" inwerking="2021-07-01" label="Artikel 6" bron="Stb.2021-305" effect="wijziging" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-29" publicatie_iwt="2021-06-29" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">6</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid1" label-id="12796814L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>De producent of importeur draagt er zorg voor dat per kalenderjaar van het totaal van de door hem in dat kalenderjaar, voor het insluiten, beschermen, verladen, afleveren of aanbieden van in de handel gebrachte producten, gebruikte verpakkingen die afval zijn geworden ten minste 70 gewichtsprocent wordt gerecycled.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2" label-id="12796814L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>De producent of importeur draagt er zorg voor dat per kalenderjaar van het totaal van de door hem in dat kalenderjaar, voor het insluiten, beschermen, verladen, afleveren of aanbieden van in de handel gebrachte producten, gebruikte verpakkingen die afval zijn geworden:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>van het kunststof in de verpakkingen ten minste het volgende gewichtspercentage wordt gerecycled:</al>
+        <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2/Onderdeela/Onderdeel1">
+            <li.nr>1°.</li.nr>
+            <al>in 2021: 40 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;o=a&amp;o=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=1"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2/Onderdeela/Onderdeel2">
+            <li.nr>2°.</li.nr>
+            <al>in 2022: 42 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;o=a&amp;o=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=2"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2/Onderdeela/Onderdeel3">
+            <li.nr>3°.</li.nr>
+            <al>in 2023: 44 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;o=a&amp;o=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=3"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2/Onderdeela/Onderdeel4">
+            <li.nr>4°.</li.nr>
+            <al>in 2024: 47 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;o=a&amp;o=4&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=4"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2/Onderdeela/Onderdeel5">
+            <li.nr>5°.</li.nr>
+            <al>met ingang van 2025: 50 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;o=a&amp;o=5&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=5"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2/Onderdeela/Onderdeel6">
+            <li.nr>6°.</li.nr>
+            <al>met ingang van 2030: 55 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;o=a&amp;o=6&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=6"/></jcis></meta-data></li>
+        </lijst>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;o=a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>van het glas in de verpakkingen ten minste het volgende gewichtspercentage wordt gerecycled:</al>
+        <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2/Onderdeelb/Onderdeel1">
+            <li.nr>1°.</li.nr>
+            <al>met ingang van 2021: 70 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;o=b&amp;o=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=1"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2/Onderdeelb/Onderdeel2">
+            <li.nr>2°.</li.nr>
+            <al>met ingang van 2030: 75 gewichtsprocent;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;o=b&amp;o=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=2"/></jcis></meta-data></li>
+        </lijst>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;o=b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>van het papier en karton in de verpakkingen ten minste 85 gewichtsprocent wordt gerecycled;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;o=c&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>van het hout in de verpakkingen ten minste 30 gewichtsprocent wordt gerecycled;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;o=d&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=d"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2/Onderdeele">
+        <li.nr>e.</li.nr>
+        <al>van het aluminium in de verpakkingen ten minste 60 gewichtsprocent wordt gerecycled; en</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;o=e&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=e"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid2/Onderdeelf">
+        <li.nr>f.</li.nr>
+        <al>van de ferrrometalen in de verpakkingen ten minste 80 gewichtsprocent wordt gerecycled.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;o=f&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=f"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid3" label-id="12796814L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>Het eerste en tweede lid zijn niet van toepassing op een producent of importeur die verpakkingen op het moment dat deze aan een ander ter beschikking worden gesteld, aan een stof, preparaat of ander product toevoegt, voor zover het deze verpakkingen betreft en voor zover deze verpakkingen niet zijn voorzien van zijn naam, logo of merkteken.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf3/Artikel6/Lid4" label-id="12796814L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>Onverminderd het eerste en tweede lid, onder a, en indien er overeenkomstig <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=5&amp;artikel=9&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796864" verwijzing-id="2663016" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf5/Artikel9">artikel 9, eerste lid</intref>, gezamenlijk uitvoering wordt gegeven aan het eerste en tweede lid, dragen producenten en importeurs er gezamenlijk zorg voor dat per kalenderjaar ten minste een bij ministeriële regeling bepaalde gewichtshoeveelheid kunststof verpakkingsafval dat bij huishoudens vrijkomt, wordt gerecycled.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;lid=4&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-01">01-07-2021</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=6&amp;g=2024-01-01" onderdeel="artikel=6" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=6"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=6" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=6"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf3/Artikel6a" stam-id="15418213" versie-id="27828042" id="C39250831" label-id="15361954" inwerking="2022-01-01" label="Artikel 6a" bron="Stb.2021-294" effect="wijziging" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-23" publicatie_iwt="2021-06-23" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">6a</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf3/Artikel6a/Lid1" label-id="15361954L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>De producent of importeur die drank in een kunststof fles met een inhoud van 3 liter of minder in Nederland in de handel brengt, draagt er zorg voor dat per kalenderjaar ten minste 90 gewichtsprocent van het totaal van deze door hem in dat kalenderjaar in Nederland in de handel gebrachte flessen, doppen en deksels inbegrepen, gescheiden wordt ingezameld.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6a&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf3/Artikel6a/Lid2" label-id="15361954L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>In afwijking van het eerste lid kan volstaan worden met gescheiden inzameling als bedoeld in dat lid van ten minste 85 gewichtsprocent, mits ten minste 5 gewichtsprocent van het totaal van de in de handel gebrachte flessen, doppen en deksels inbegrepen, dat niet geschieden is ingezameld, niet minder potentieel bevatten om voorbereiding voor hergebruik, recycling of andere behandelingen voor nuttige toepassing te ondergaan en de producten die uit die handelingen voortkomen een vergelijkbare kwaliteit hebben als producten die voortvloeien uit gescheiden ingezamelde flessen.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6a&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2022-01-01">01-01-2022</inwerkingtreding.datum></inwerkingtreding></brondata><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2020-122"><publicatiejaar>2020</publicatiejaar><publicatienr>122</publicatienr><uitgiftedatum isodatum="2020-04-24">24-04-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-03-06">06-03-2020</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2020-122"><publicatiejaar>2020</publicatiejaar><publicatienr>122</publicatienr><uitgiftedatum isodatum="2020-04-24">24-04-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-03-06">06-03-2020</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2022-01-01">01-01-2022</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=6a&amp;g=2024-01-01" onderdeel="artikel=6a" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=6a"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=6a" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=6a"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf3/Artikel6b" stam-id="15957663" versie-id="27771232" id="C39169371" label-id="15891714" inwerking="2024-01-01" label="Artikel 6b" bron="Stb.2021-228" effect="nieuw" ondertekening_bron="2021-04-30" publicatie_bron="2021-05-18" publicatie_iwt="2021-05-18" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">6b</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf3/Artikel6b/Lid1" label-id="15891714L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>De producent of importeur die drank in een metalen drankverpakking met een inhoud van 3 liter of minder in Nederland in de handel brengt, draagt er zorg voor dat per kalenderjaar ten minste 90 gewichtsprocent van het totaal van deze door hem in dat kalenderjaar in Nederland in de handel gebrachte metalen drankverpakkingen gescheiden wordt ingezameld.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6b&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf3/Artikel6b/Lid2" label-id="15891714L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>In afwijking van het eerste lid kan volstaan worden met gescheiden inzameling als bedoeld in dat lid van ten minste 80 gewichtsprocent, mits ten minste 10 gewichtsprocent van het totaal van de in de handel gebrachte metalen drankverpakkingen, dat niet gescheiden is ingezameld, niet minder potentieel bevat om voorbereiding voor hergebruik, recycling of andere behandelingen voor nuttige toepassing te ondergaan en de producten die uit die handelingen voortkomen een vergelijkbare kwaliteit hebben als producten die voortvloeien uit gescheiden ingezamelde metalen drankverpakkingen.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6b&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-228"><publicatiejaar>2021</publicatiejaar><publicatienr>228</publicatienr><uitgiftedatum isodatum="2021-05-18">18-05-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-04-30">30-04-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-228"><publicatiejaar>2021</publicatiejaar><publicatienr>228</publicatienr><uitgiftedatum isodatum="2021-05-18">18-05-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-04-30">30-04-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-01">01-01-2024</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=6b&amp;g=2024-01-01" onderdeel="artikel=6b" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=6b"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=6b" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=6b"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf3/Artikel7" stam-id="12827353" versie-id="21790562" id="C42162921" label-id="12796824" inwerking="2023-07-01" label="Artikel 7" bron="Stb.2014-409" effect="nieuwe-regeling" ondertekening_bron="2014-10-27" publicatie_bron="2014-10-31" publicatie_iwt="2023-06-30" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">7</nr>
+  </kop>
+  <al>De producent of importeur draagt er zorg voor dat per kalenderjaar van de door hem in Nederland in dat kalenderjaar in de handel gebrachte hoeveelheid drankenkartons ten minste het bij ministeriële regeling vastgestelde percentage wordt gerecycled.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2023-238"><publicatiejaar>2023</publicatiejaar><publicatienr>238</publicatienr><uitgiftedatum isodatum="2023-06-30">30-06-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-06-19">19-06-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-07-01">01-07-2023</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=7&amp;g=2024-01-01" onderdeel="artikel=7" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=7"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=7&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=7" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=7"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-01-01">01-01-2023</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;paragraaf=3&amp;g=2024-01-01" onderdeel="paragraaf=3" korte-verwijzing="1.0:c:BWBR0035711&amp;paragraaf=3"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="paragraaf=3" korte-verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=3"/></jcis></meta-data></paragraaf>
+      <paragraaf bwb-ng-variabel-deel="/Paragraaf4" stam-id="12827383" versie-id="27845562" id="C39272261" label-id="12796854" inwerking="2021-06-17" label="§ 4" bron="Stb.2021-305" effect="structuurwijziging" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-29" publicatie_iwt="2021-06-29" status="goed">
+  <kop>
+    <label>§</label>
+    <nr status="officieel">4</nr>
+    <titel status="officieel">Verslaglegging</titel>
+  </kop><artikel bwb-ng-variabel-deel="/Paragraaf4/Artikel8" stam-id="12827373" versie-id="27845542" id="C39272241" label-id="12796844" inwerking="2023-01-01" label="Artikel 8" bron="Stb.2021-305" effect="wijziging" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-29" publicatie_iwt="2021-06-29" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">8</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf4/Artikel8/Lid1" label-id="12796844L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>De producent of importeur van wie het totaal van de door hem in de handel gebrachte verpakkingen en van de door hem ingevoerde verpakkingen waarvan hij zich heeft ontdaan jaarlijks meer dan 50.000 kilogram bedraagt, zendt elk jaar voor 1 augustus aan Onze Minister een verslag over de uitvoering in het voorafgaande kalenderjaar van <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=3&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796774" verwijzing-id="3082052" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf2/Artikel3">artikel 3</intref>.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=4&amp;artikel=8&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf4/Artikel8/Lid2" label-id="12796844L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Het verslag, bedoeld in het eerste lid, gaat vergezeld van documenten waarmee de juistheid van de gegevens in het verslag wordt aangetoond.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=4&amp;artikel=8&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf4/Artikel8/Lid3" label-id="12796844L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>Indien de producent of importeur deel uitmaakt van een fiscale eenheid als bedoeld in <extref doc="jci1.3:c:BWBR0002629&amp;artikel=7" label-id="1254544" verwijzing-id="2662840" bwb-id="BWBR0002629">artikel 7, vierde lid, van de Wet op de omzetbelasting 1968</extref> en die eenheid in totaal jaarlijks meer dan 50.000 kilogram verpakkingen in de handel brengt of invoert en zich daarvan heeft ontdaan, voldoet die fiscale eenheid aan het eerste lid.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=4&amp;artikel=8&amp;lid=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-01-01">01-01-2023</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=8&amp;g=2024-01-01" onderdeel="artikel=8" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=8"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=4&amp;artikel=8&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=8" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=8"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf4/Artikel8a" stam-id="15999293" versie-id="27845652" id="C39272351" label-id="15932954" inwerking="2023-01-01" label="Artikel 8a" bron="Stb.2021-305" effect="nieuw" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-29" publicatie_iwt="2021-06-29" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">8a</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf4/Artikel8a/Lid1" label-id="15932954L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Het verslag bedoeld in <extref doc="jci1.3:c:BWBR0044197&amp;artikel=5" label-id="15596394" verwijzing-id="3082056" bwb-id="BWBR0044197">artikel 5 van het Besluit regeling voor uitgebreide producentenverantwoordelijkheid</extref> wordt jaarlijks voor 1 augustus over het voorafgaande kalenderjaar uitgebracht.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=4&amp;artikel=8a&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf4/Artikel8a/Lid2" label-id="15932954L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>
+      <extref doc="jci1.3:c:BWBR0044197&amp;artikel=5" label-id="15596394" verwijzing-id="3082057" bwb-id="BWBR0044197">Artikel 5 van het Besluit regeling voor uitgebreide producentenverantwoordelijkheid</extref> geldt niet voor een producent of importeur van wie het totaal van de door hem in de handel gebrachte verpakkingen en van de door hem ingevoerde verpakkingen die afval zijn geworden jaarlijks minder dan 50.000 kilogram bedraagt tenzij de producent of importeur deel uitmaakt van een fiscale eenheid als bedoeld in <extref doc="jci1.3:c:BWBR0002629&amp;artikel=7" label-id="1254544" verwijzing-id="3082058" bwb-id="BWBR0002629">artikel 7, vierde lid, van de Wet op de omzetbelasting 1968</extref> en die eenheid in totaal jaarlijks meer dan 50.000 kilogram verpakkingen in de handel brengt of invoert en zich daarvan heeft ontdaan.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=4&amp;artikel=8a&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-01-01">01-01-2023</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=8a&amp;g=2024-01-01" onderdeel="artikel=8a" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=8a"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=4&amp;artikel=8a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=8a" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=8a"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="structuurwijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="structuurwijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-06-17">17-06-2021</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;paragraaf=4&amp;g=2024-01-01" onderdeel="paragraaf=4" korte-verwijzing="1.0:c:BWBR0035711&amp;paragraaf=4"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=4&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="paragraaf=4" korte-verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=4"/></jcis></meta-data></paragraaf>
+      <paragraaf bwb-ng-variabel-deel="/Paragraaf5" stam-id="12827413" versie-id="27845672" id="C39272371" label-id="12796884" inwerking="2023-01-01" label="§ 5" bron="Stb.2021-305" effect="wijziging" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-29" publicatie_iwt="2021-06-29" status="goed">
+  <kop>
+    <label>§</label>
+    <nr status="officieel">5</nr>
+    <titel status="officieel">Melding en gezamenlijke uitvoering</titel>
+  </kop><artikel bwb-ng-variabel-deel="/Paragraaf5/Artikel9" stam-id="12827393" versie-id="27845602" id="C39272301" label-id="12796864" inwerking="2023-01-01" label="Artikel 9" bron="Stb.2021-305" effect="wijziging" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-29" publicatie_iwt="2021-06-29" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">9</nr>
+  </kop>
+  <al>De melding bedoeld in <extref doc="jci1.3:c:BWBR0044197&amp;artikel=4" label-id="15596384" verwijzing-id="3082060" bwb-id="BWBR0044197">artikel 4 van het Besluit regeling voor uitgebreide producentenverantwoordelijkheid</extref> geldt niet voor een producent of importeur van wie het totaal van de door hem in de handel gebrachte verpakkingen en van de door hem ingevoerde verpakkingen die afval zijn geworden, jaarlijks minder dan 50.000 kilogram bedraagt tenzij de producent of importeur deel uitmaakt van een fiscale eenheid als bedoeld in <extref doc="jci1.3:c:BWBR0002629&amp;artikel=7" label-id="1254544" verwijzing-id="3082061" bwb-id="BWBR0002629">artikel 7, vierde lid, van de Wet op de omzetbelasting 1968</extref> en die eenheid in totaal jaarlijks meer dan 50.000 kilogram verpakkingen in de handel brengt of invoert en zich daarvan heeft ontdaan.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-01-01">01-01-2023</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=9&amp;g=2024-01-01" onderdeel="artikel=9" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=9"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=5&amp;artikel=9&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=9" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=9"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf5/Artikel10" stam-id="12827403" versie-id="27845612" id="C39272311" label-id="12796874" inwerking="2023-01-01" label="Artikel 10" bron="Stb.2021-305" effect="wijziging" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-29" publicatie_iwt="2021-06-29" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">10</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf5/Artikel10/Lid1" label-id="12796874L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Een persoon als bedoeld in <extref doc="jci1.3:c:BWBR0003245&amp;artikel=10.40" label-id="2996224" verwijzing-id="2662842" bwb-id="BWBR0003245">artikel 10.40, eerste lid, van de wet</extref>, meldt elk jaar voor 1 april met betrekking tot de in het voorgaande kalenderjaar aan hem afgeleverde bedrijfsafvalstoffen, voor zover het verpakkingen betreft, de volgende gegevens aan de rechtspersoon die belast is met de uitvoering van een op grond van <extref doc="jci1.3:c:BWBR0003245&amp;artikel=15.36" label-id="2997554" verwijzing-id="2662843" bwb-id="BWBR0003245">artikel 15.36, eerste lid, van de wet</extref>, algemeen verbindend verklaarde overeenkomst over een afvalbeheerbijdrage inzake verpakkingen:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Paragraaf5/Artikel10/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>de datum van afgifte;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=5&amp;artikel=10&amp;lid=1&amp;o=a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf5/Artikel10/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>de gebruikelijke benaming van de materiaalsoort van de verpakkingen;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=5&amp;artikel=10&amp;lid=1&amp;o=b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf5/Artikel10/Lid1/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>de hoeveelheid verpakkingen;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=5&amp;artikel=10&amp;lid=1&amp;o=c&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf5/Artikel10/Lid1/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>de wijze waarop de verpakkingen nuttig worden toegepast of worden verwijderd.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=5&amp;artikel=10&amp;lid=1&amp;o=d&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=d"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=5&amp;artikel=10&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf5/Artikel10/Lid2" label-id="12796874L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>De gegevens, bedoeld in het eerste lid, worden door de in dat lid bedoelde rechtspersoon uitsluitend gebruikt ten behoeve van het verslag, bedoeld in <extref doc="jci1.3:c:BWBR0044197&amp;artikel=5" label-id="15596394" verwijzing-id="3082062" bwb-id="BWBR0044197">artikel 5 van het Besluit regeling voor uitgebreide producentenverantwoordelijkheid</extref>.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=5&amp;artikel=10&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf5/Artikel10/Lid3" label-id="12796874L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>Bij ministeriële regeling worden regels gesteld over de wijze waarop aan de verplichting, bedoeld in het eerste lid, uitvoering wordt gegeven.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=5&amp;artikel=10&amp;lid=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-01-01">01-01-2023</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=10&amp;g=2024-01-01" onderdeel="artikel=10" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=10"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=5&amp;artikel=10&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=10" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=10"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf5/Artikel10a" stam-id="15999303" versie-id="27845662" id="C39272361" label-id="15932964" inwerking="2023-01-01" label="Artikel 10a" bron="Stb.2021-305" effect="nieuw" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-29" publicatie_iwt="2021-06-29" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">10a</nr>
+  </kop>
+  <al>Bij de gezamenlijke uitvoering als bedoeld in <extref doc="jci1.3:c:BWBR0044197&amp;artikel=6" label-id="15596404" verwijzing-id="3082059" bwb-id="BWBR0044197">artikel 6 van het Besluit regeling voor uitgebreide producentenverantwoordelijkheid</extref> wordt er zorg voor gedragen dat er geen handelsbelemmeringen of vervalsing van de mededinging als bedoeld in artikel 7, eerste lid, van de richtlijn verpakkingen wordt veroorzaakt.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-01-01">01-01-2023</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=10a&amp;g=2024-01-01" onderdeel="artikel=10a" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=10a"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=5&amp;artikel=10a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=10a" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=10a"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-01-01">01-01-2023</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;paragraaf=5&amp;g=2024-01-01" onderdeel="paragraaf=5" korte-verwijzing="1.0:c:BWBR0035711&amp;paragraaf=5"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=5&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="paragraaf=5" korte-verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=5"/></jcis></meta-data></paragraaf>
+      <paragraaf bwb-ng-variabel-deel="/Paragraaf6" stam-id="12827473" versie-id="27771262" id="C39169401" label-id="12796944" inwerking="2022-12-31" label="§ 6" bron="Stb.2021-228" effect="structuurwijziging" ondertekening_bron="2021-04-30" publicatie_bron="2021-05-18" publicatie_iwt="2021-05-18" status="goed">
+  <kop>
+    <label>§</label>
+    <nr status="officieel">6</nr>
+    <titel status="officieel">Statiegeld op drankverpakkingen</titel>
+  </kop><artikel bwb-ng-variabel-deel="/Paragraaf6/Artikel11" stam-id="12827423" versie-id="26647532" id="C37858311" label-id="12796894" inwerking="2021-07-01" label="Artikel 11" bron="Stb.2020-122" effect="wijziging" ondertekening_bron="2020-03-06" publicatie_bron="2020-04-24" publicatie_iwt="2020-05-15" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">11</nr>
+  </kop>
+  <al>In deze paragraaf wordt verstaan onder frisdrank: drinkwaar als bedoeld in <extref doc="jci1.3:c:BWBR0009499&amp;artikel=7a" label-id="757224" verwijzing-id="2993916" bwb-id="BWBR0009499">artikel 7a van het Warenwetbesluit Gereserveerde aanduidingen</extref>.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2020-142"><publicatiejaar>2020</publicatiejaar><publicatienr>142</publicatienr><uitgiftedatum isodatum="2020-05-15">15-05-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-05-11">11-05-2020</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-01">01-07-2021</inwerkingtreding.datum></inwerkingtreding></brondata><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2020-122"><publicatiejaar>2020</publicatiejaar><publicatienr>122</publicatienr><uitgiftedatum isodatum="2020-04-24">24-04-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-03-06">06-03-2020</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2020-142"><publicatiejaar>2020</publicatiejaar><publicatienr>142</publicatienr><uitgiftedatum isodatum="2020-05-15">15-05-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-05-11">11-05-2020</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-01">01-07-2021</inwerkingtreding.datum></inwerkingtreding><opmerkingen-inhoud><al>De wijziging is in werking getreden op 1 juli 2020 (Stb.     2020/122).</al></opmerkingen-inhoud></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=11&amp;g=2024-01-01" onderdeel="artikel=11" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=11"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=11&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=11" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=11"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf6/Artikel12" stam-id="12827433" versie-id="26647542" id="C37858321" label-id="12796904" inwerking="2021-07-01" label="Artikel 12" bron="Stb.2020-122" effect="wijziging" ondertekening_bron="2020-03-06" publicatie_bron="2020-04-24" publicatie_iwt="2020-05-15" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">12</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf6/Artikel12/Lid1" label-id="12796904L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>De producent of importeur die water of frisdrank in een kunststof fles met een inhoud van 3 liter of minder in Nederland in de handel brengt, brengt op die fles statiegeld in rekening.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=12&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6/Artikel12/Lid2" label-id="12796904L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>De in het eerste lid bedoelde fles wordt na gebruik, met terugbetaling van het statiegeld, ingenomen door de producent of importeur die de in het eerste lid bedoelde fles in Nederland in de handel heeft gebracht.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=12&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6/Artikel12/Lid3" label-id="12796904L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>De kosten voor handelingen in het kader van de uitvoering van de in het eerste en tweede lid bedoelde verplichtingen, komen ten laste van de in het eerste lid bedoelde producent of importeur.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=12&amp;lid=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2020-142"><publicatiejaar>2020</publicatiejaar><publicatienr>142</publicatienr><uitgiftedatum isodatum="2020-05-15">15-05-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-05-11">11-05-2020</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-01">01-07-2021</inwerkingtreding.datum></inwerkingtreding></brondata><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2020-122"><publicatiejaar>2020</publicatiejaar><publicatienr>122</publicatienr><uitgiftedatum isodatum="2020-04-24">24-04-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-03-06">06-03-2020</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2020-142"><publicatiejaar>2020</publicatiejaar><publicatienr>142</publicatienr><uitgiftedatum isodatum="2020-05-15">15-05-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-05-11">11-05-2020</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-01">01-07-2021</inwerkingtreding.datum></inwerkingtreding><opmerkingen-inhoud><al>De wijziging is in werking getreden op 1 juli 2020 (Stb.     2020/122).</al></opmerkingen-inhoud></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=12&amp;g=2024-01-01" onderdeel="artikel=12" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=12"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=12&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=12" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=12"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf6/Artikel13" stam-id="15957673" versie-id="27771272" id="C39169411" label-id="12796914" inwerking="2022-12-31" label="Artikel 13" bron="Stb.2021-228" effect="nieuw" ondertekening_bron="2021-04-30" publicatie_bron="2021-05-18" publicatie_iwt="2021-05-18" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">13</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf6/Artikel13/Lid1" label-id="12796914L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>De producent of importeur die drank in een metalen drankverpakking met een inhoud van 3 liter of minder in Nederland in de handel brengt, brengt op die drankverpakking statiegeld in rekening.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=13&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6/Artikel13/Lid2" label-id="12796914L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>
+      <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=12&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796904" verwijzing-id="3076298" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf6/Artikel12">Artikel 12, tweede en derde lid</intref>, is van overeenkomstige toepassing met dien verstande dat voor fles wordt gelezen metalen drankverpakking.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=13&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-228"><publicatiejaar>2021</publicatiejaar><publicatienr>228</publicatienr><uitgiftedatum isodatum="2021-05-18">18-05-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-04-30">30-04-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-228"><publicatiejaar>2021</publicatiejaar><publicatienr>228</publicatienr><uitgiftedatum isodatum="2021-05-18">18-05-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-04-30">30-04-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2022-12-31">31-12-2022</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=13&amp;g=2024-01-01" onderdeel="artikel=13" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=13"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=13&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=13" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=13"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf6/Artikel14" stam-id="12827453" versie-id="27771282" id="C39169421" label-id="12796924" inwerking="2022-12-31" label="Artikel 14" bron="Stb.2021-228" effect="wijziging" ondertekening_bron="2021-04-30" publicatie_bron="2021-05-18" publicatie_iwt="2021-05-18" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">14</nr>
+  </kop>
+  <al>Bij ministeriële regeling wordt de minimale hoogte van het statiegeld, bedoeld in <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=12&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796904" verwijzing-id="2663015" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf6/Artikel12">artikel 12, eerste lid</intref>, bepaald. In die regeling kan per soort drankverpakking of per volume van de drankverpakking de minimale hoogte van het statiegeld worden vastgesteld.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-228"><publicatiejaar>2021</publicatiejaar><publicatienr>228</publicatienr><uitgiftedatum isodatum="2021-05-18">18-05-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-04-30">30-04-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-228"><publicatiejaar>2021</publicatiejaar><publicatienr>228</publicatienr><uitgiftedatum isodatum="2021-05-18">18-05-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-04-30">30-04-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2022-12-31">31-12-2022</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=14&amp;g=2024-01-01" onderdeel="artikel=14" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=14"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=14&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=14" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=14"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf6/Artikel15" stam-id="12827463" versie-id="27771292" id="C39169431" label-id="12796934" inwerking="2022-12-31" label="Artikel 15" bron="Stb.2021-228" effect="wijziging" ondertekening_bron="2021-04-30" publicatie_bron="2021-05-18" publicatie_iwt="2021-05-18" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">15</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf6/Artikel15/Lid1" label-id="12796934L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Indien de verplichting, bedoeld in <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=12&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796904" verwijzing-id="2663014" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf6/Artikel12">artikel 12, eerste lid</intref>, en <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=13&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796914" verwijzing-id="3076299" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf6/Artikel13">13, eerste lid</intref>, van toepassing is, voorziet de producent of importeur de verpakking van een aanduiding omtrent het statiegeld. Onze Minister kan vorm en inhoud van deze aanduiding vaststellen.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=15&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6/Artikel15/Lid2" label-id="12796934L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>De aanduiding, bedoeld in het eerste lid, wordt duidelijk en onuitwisbaar op de verpakking aangebracht.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=15&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-228"><publicatiejaar>2021</publicatiejaar><publicatienr>228</publicatienr><uitgiftedatum isodatum="2021-05-18">18-05-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-04-30">30-04-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-228"><publicatiejaar>2021</publicatiejaar><publicatienr>228</publicatienr><uitgiftedatum isodatum="2021-05-18">18-05-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-04-30">30-04-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2022-12-31">31-12-2022</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=15&amp;g=2024-01-01" onderdeel="artikel=15" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=15"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=15&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=15" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=15"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="structuurwijziging" soort="Stb" urlidentifier="stb-2021-228"><publicatiejaar>2021</publicatiejaar><publicatienr>228</publicatienr><uitgiftedatum isodatum="2021-05-18">18-05-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-04-30">30-04-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="structuurwijziging" soort="Stb" urlidentifier="stb-2021-228"><publicatiejaar>2021</publicatiejaar><publicatienr>228</publicatienr><uitgiftedatum isodatum="2021-05-18">18-05-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-04-30">30-04-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2022-12-31">31-12-2022</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;paragraaf=6&amp;g=2024-01-01" onderdeel="paragraaf=6" korte-verwijzing="1.0:c:BWBR0035711&amp;paragraaf=6"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="paragraaf=6" korte-verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6"/></jcis></meta-data></paragraaf>
+      <paragraaf bwb-ng-variabel-deel="/Paragraaf6a" stam-id="15989013" versie-id="27828122" id="C39250921" label-id="15922654" inwerking="2021-07-03" label="§ 6a" bron="Stb.2021-294" effect="nieuw" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-23" publicatie_iwt="2021-06-23" status="goed">
+  <kop>
+    <label>§</label>
+    <nr status="officieel">6a</nr>
+    <titel status="officieel">Kunststofverpakkingen voor eenmalig gebruik</titel>
+  </kop><artikel bwb-ng-variabel-deel="/Paragraaf6a/Artikel15a" stam-id="15988953" versie-id="27828062" id="C39250861" label-id="15922594" inwerking="2021-07-03" label="Artikel 15a" bron="Stb.2021-294" effect="nieuw" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-23" publicatie_iwt="2021-06-23" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">15a</nr>
+  </kop>
+  <al>In deze paragraaf en de daarop berustende bepalingen wordt verstaan onder:</al>
+  <lijst level="single" nr-sluiting="." start="1" type="ongemarkeerd">
+    <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15a/Onderdeel._1">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">EU-richtlijn kunststofproducten voor eenmalig gebruik:</nadruk> richtlijn (EU) 2019/904 van het Europees Parlement en de Raad van 5 juni 2019 betreffende de vermindering van de effecten van bepaalde kunststofproducten op het milieu (PbEU 2019, L 155);</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15a/Onderdeel._2">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">geharmoniseerde norm:</nadruk> geharmoniseerde norm als bedoeld in artikel 2, punt 1, onder c), van Verordening (EU) nr. 1025/2012;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15a/Onderdeel._3">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">kunststof:</nadruk> materiaal bestaande uit een polymeer als bedoeld in artikel 3, punt 5, van Verordening (EG) nr. 1907/2006, waaraan mogelijk additieven of andere stoffen zijn toegevoegd, en dat als een structureel hoofdbestanddeel van eindproducten kan worden gebruikt, met uitzondering van natuurlijke polymeren die niet chemisch gewijzigd zijn;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15a/Onderdeel._4">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">kunststofverpakking voor eenmalig gebruik:</nadruk> verpakking die geheel of gedeeltelijk van kunststoffen is gemaakt en niet werd bedacht, ontworpen of in de handel gebracht om binnen zijn levensduur meerdere cycli te maken door te worden teruggestuurd naar een producent of importeur om opnieuw gevuld te worden of opnieuw gebruikt te worden voor het doel waarvoor het gemaakt was;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15a/Onderdeel._5">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">oxo-degradeerbare kunststoffen:</nadruk> kunststofmaterialen die additieven bevatten die via oxidatie het kunststofmateriaal afbreken tot microfragmenten of chemisch ontbinden;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15a/Onderdeel._6">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">verordening (EU) 2020/2151:</nadruk> Uitvoeringsverordening (EU) 2020/2151 van de Commissie van 17 december 2020 tot vaststelling van regels inzake geharmoniseerde markeringsspecificaties voor kunststofproducten voor eenmalig gebruik die zijn opgenomen in deel D van de bijlage bij Richtlijn (EU) 2019/904 van het Europees Parlement en de Raad betreffende de vermindering van de effecten van bepaalde kunststofproducten op het milieu (PbEU 2020, L 428).</al>
+    </li>
+  </lijst>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-03">03-07-2021</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=15a&amp;g=2024-01-01" onderdeel="artikel=15a" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=15a"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=15a" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=15a"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf6a/Artikel15b" stam-id="15988963" versie-id="27828072" id="C39250871" label-id="15922604" inwerking="2021-07-03" label="Artikel 15b" bron="Stb.2021-294" effect="nieuw" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-23" publicatie_iwt="2021-06-23" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">15b</nr>
+  </kop>
+  <al>Het is verboden verpakkingen vervaardigd uit oxo-degradeerbare kunststoffen en de volgende kunststofverpakkingen voor eenmalig gebruik in Nederland in de handel te brengen:</al>
+  <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+    <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15b/Onderdeela">
+      <li.nr>a.</li.nr>
+      <al>voedselverpakkingen met of zonder deksel, die zijn gemaakt van geëxpandeerd polystyreen voor voedingsmiddelen, niet zijnde zakjes en wikkels met voedingsmiddelen, die:</al>
+      <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+        <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15b/Onderdeela/Onderdeel1">
+          <li.nr>1°.</li.nr>
+          <al>bestemd zijn voor onmiddellijke consumptie ter plaatse of om mee te nemen;</al>
+        <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15b&amp;o=a&amp;o=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=1"/></jcis></meta-data></li>
+        <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15b/Onderdeela/Onderdeel2">
+          <li.nr>2°.</li.nr>
+          <al>typisch uit de verpakking worden geconsumeerd; en</al>
+        <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15b&amp;o=a&amp;o=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=2"/></jcis></meta-data></li>
+        <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15b/Onderdeela/Onderdeel3">
+          <li.nr>3°.</li.nr>
+          <al>gereed zijn voor consumptie en geen verdere bereiding behoeven;</al>
+        <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15b&amp;o=a&amp;o=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=3"/></jcis></meta-data></li>
+      </lijst>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15b&amp;o=a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=a"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15b/Onderdeelb">
+      <li.nr>b.</li.nr>
+      <al>drankverpakkingen gemaakt van geëxpandeerd polystyreen, inclusief doppen en deksels;</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15b&amp;o=b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=b"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15b/Onderdeelc">
+      <li.nr>c.</li.nr>
+      <al>drinkbekers gemaakt van geëxpandeerd polystyreen, inclusief doppen en deksels.</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15b&amp;o=c&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=c"/></jcis></meta-data></li>
+  </lijst>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-03">03-07-2021</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=15b&amp;g=2024-01-01" onderdeel="artikel=15b" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=15b"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=15b" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=15b"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf6a/Artikel15c" stam-id="15988973" versie-id="27828082" id="C39250881" label-id="15922614" inwerking="2021-07-03" label="Artikel 15c" bron="Stb.2021-294" effect="nieuw" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-23" publicatie_iwt="2021-06-23" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">15c</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf6a/Artikel15c/Lid1" label-id="15922614L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Het is met ingang van 3 juli 2024 verboden kunststof drankverpakkingen en samengestelde drankverpakkingen van ten hoogste 3 liter, voor eenmalig gebruik, inclusief doppen en deksels, in Nederland in de handel te brengen indien deze niet zijn voorzien van doppen en deksels die tijdens het beoogd gebruik bevestigd blijven aan de verpakking.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15c&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6a/Artikel15c/Lid2" label-id="15922614L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Het eerste lid is niet van toepassing op:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15c/Lid2/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>glazen of metalen drankverpakkingen met kunststoffen doppen en deksels;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15c&amp;lid=2&amp;o=a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15c/Lid2/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>drankverpakkingen bestemd en gebruikt voor vloeibare voeding voor specifiek medisch gebruik zoals gedefinieerd in artikel 2, onder g, van verordening (EU) 609/2013; en</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15c&amp;lid=2&amp;o=b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15c/Lid2/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>metalen doppen en deksels met kunststofverzegeling.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15c&amp;lid=2&amp;o=c&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=c"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15c&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6a/Artikel15c/Lid3" label-id="15922614L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>Drankverpakkingen die overeenstemmen met de in het Publicatieblad van de Europese Unie gepubliceerde geharmoniseerde normen als bedoeld in artikel 6, vierde lid, van de EU-richtlijn kunststofproducten voor eenmalig gebruik, worden vermoed te voldoen aan het eerste lid.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15c&amp;lid=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6a/Artikel15c/Lid4" label-id="15922614L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>De producent of importeur draagt er zorg voor dat door hem in Nederland in de handel gebrachte kunststof drankflessen voor eenmalig gebruik van ten hoogste 3 liter, inclusief doppen en deksels, met als hoofdbestanddeel polyethyleentereftalaat, niet zijnde drankverpakkingen als bedoeld in het tweede lid, onder a en b, met ingang van 2025 ten minste 25% gerecyclede kunststoffen bevatten.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15c&amp;lid=4&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6a/Artikel15c/Lid5" label-id="15922614L5">
+    <lidnr status="officieel">5</lidnr>
+    <al>De producent of importeur draagt er zorg voor dat door hem in Nederland in de handel gebrachte kunststof drankflessen voor eenmalig gebruik van ten hoogste 3 liter, inclusief doppen en deksels, niet zijnde drankverpakkingen als bedoeld in het tweede lid, onder a en b, en vierde lid, met ingang van 2030 ten minste 30% gerecyclede kunststoffen bevatten.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15c&amp;lid=5&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=5"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6a/Artikel15c/Lid6" label-id="15922614L6">
+    <lidnr status="officieel">6</lidnr>
+    <al>De producent of importeur van kunststof drankflessen als bedoeld in het vierde en vijfde lid levert aan Onze Minister de gegevens aan over het gehalte recyclaat in de kunststof drankflessen die door hem met ingang van het daarvoor vastgestelde kalenderjaar jaarlijks in Nederland in de handel zijn gebracht.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15c&amp;lid=6&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=6"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6a/Artikel15c/Lid7" label-id="15922614L7">
+    <lidnr status="officieel">7</lidnr>
+    <al>Producenten of importeurs kunnen gezamenlijk uitvoering geven aan de verplichtingen, bedoeld in het vierde, vijfde en zesde lid, waarbij de percentages, genoemd in het vierde en vijfde lid, worden berekend als gemiddelde van alle drankflessen, bedoeld in die artikelen.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15c&amp;lid=7&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=7"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-03">03-07-2021</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=15c&amp;g=2024-01-01" onderdeel="artikel=15c" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=15c"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15c&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=15c" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=15c"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf6a/Artikel15d" stam-id="15988983" versie-id="27828092" id="C39250891" label-id="15922624" inwerking="2021-07-03" label="Artikel 15d" bron="Stb.2021-294" effect="nieuw" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-23" publicatie_iwt="2021-06-23" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">15d</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf6a/Artikel15d/Lid1" label-id="15922624L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>De producent of importeur van de volgende kunststofverpakkingen voor eenmalig gebruik, levert met ingang van het daarvoor vastgestelde kalenderjaar in overeenstemming met het daarvoor geldende format aan Onze Minister de gegevens aan over de door hem jaarlijks in Nederland in de handel gebrachte hoeveelheid van die kunststofverpakkingen:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15d/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>voedselverpakkingen, met of zonder deksel, voor voedingsmiddelen die:</al>
+        <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+          <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15d/Lid1/Onderdeela/Onderdeel1">
+            <li.nr>1°.</li.nr>
+            <al>bestemd zijn voor onmiddellijke consumptie ter plaatse of om mee te nemen;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15d&amp;lid=1&amp;o=a&amp;o=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=1"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15d/Lid1/Onderdeela/Onderdeel2">
+            <li.nr>2°.</li.nr>
+            <al>typisch uit de verpakking worden geconsumeerd; en</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15d&amp;lid=1&amp;o=a&amp;o=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=2"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15d/Lid1/Onderdeela/Onderdeel3">
+            <li.nr>3°.</li.nr>
+            <al>gereed zijn voor consumptie en geen verdere bereiding behoeven;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15d&amp;lid=1&amp;o=a&amp;o=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=3"/></jcis></meta-data></li>
+        </lijst>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15d&amp;lid=1&amp;o=a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15d/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>drinkbekers, inclusief doppen en deksels.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15d&amp;lid=1&amp;o=b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=b"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15d&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6a/Artikel15d/Lid2" label-id="15922624L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Voor het bereiken van een ambitieuze en aanhoudende consumptievermindering kunnen ter uitvoering van artikel 4, eerste lid, van de EU-richtlijn kunststofproducten voor eenmalig gebruik met ingang van 1 januari 2023 de volgende maatregelen gelden voor een of meer van de kunststofverpakkingen, bedoeld in het eerste lid, onder a en b:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15d/Lid2/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>de verplichting om voor het verstrekken aan de eindgebruiker een bedrag in rekening te brengen;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15d&amp;lid=2&amp;o=a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15d/Lid2/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>de verplichting om aan de eindgebruiker op verkoop- en uitgiftepunten een herbruikbaar alternatief te verstrekken; of</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15d&amp;lid=2&amp;o=b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15d/Lid2/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>het verbod tot het verstrekken aan de eindgebruiker op bepaalde locaties of bij bepaalde gelegenheden.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15d&amp;lid=2&amp;o=c&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=c"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15d&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-03">03-07-2021</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=15d&amp;g=2024-01-01" onderdeel="artikel=15d" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=15d"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15d&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=15d" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=15d"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf6a/Artikel15e" stam-id="15988993" versie-id="27828102" id="C39250901" label-id="15922634" inwerking="2021-07-03" label="Artikel 15e" bron="Stb.2021-294" effect="nieuw" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-23" publicatie_iwt="2021-06-23" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">15e</nr>
+  </kop>
+  <al>De producent of importeur van kunststof drinkbekers voor eenmalig gebruik voorziet in overeenstemming met verordening (EU) 2020/2151 die drinkbekers van markeringen waarmee opvallende, duidelijk leesbare en onuitwisbare informatie wordt verstrekt over:</al>
+  <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+    <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15e/Onderdeela">
+      <li.nr>a.</li.nr>
+      <al>passende en niet passende manieren om zich van de drinkbekers te ontdoen, in overeenstemming met de afvalhiërarchie, bedoeld in <extref doc="jci1.3:c:BWBR0003245&amp;artikel=10.4" label-id="2995614" verwijzing-id="3080636" bwb-id="BWBR0003245">artikel 10.4 van de wet</extref>;</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15e&amp;o=a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=a"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15e/Onderdeelb">
+      <li.nr>b.</li.nr>
+      <al>de aanwezigheid van kunststoffen in de drinkbekers en de negatieve effecten op het milieu van zwerfafval of andere ongepaste manieren om zich van de drinkbekers te ontdoen.</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15e&amp;o=b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=b"/></jcis></meta-data></li>
+  </lijst>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-03">03-07-2021</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=15e&amp;g=2024-01-01" onderdeel="artikel=15e" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=15e"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15e&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=15e" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=15e"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f" stam-id="15989003" versie-id="27828112" id="C39250911" label-id="15922644" inwerking="2021-07-03" label="Artikel 15f" bron="Stb.2021-294" effect="nieuw" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-23" publicatie_iwt="2021-06-23" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">15f</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid1" label-id="15922644L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Dit artikel is met ingang van 5 januari 2023 van toepassing op de producent of importeur die de volgende kunststofverpakkingen voor eenmalig gebruik in Nederland in de handel brengt:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>voedselverpakkingen met of zonder deksel, voor voedingsmiddelen, niet zijnde zakjes en wikkels, die:</al>
+        <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+          <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid1/Onderdeela/Onderdeel1">
+            <li.nr>1°.</li.nr>
+            <al>bestemd zijn voor onmiddellijke consumptie ter plaatse of om mee te nemen;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=1&amp;o=a&amp;o=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=1"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid1/Onderdeela/Onderdeel2">
+            <li.nr>2°.</li.nr>
+            <al>typisch uit de verpakking worden geconsumeerd; en</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=1&amp;o=a&amp;o=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=2"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid1/Onderdeela/Onderdeel3">
+            <li.nr>3°.</li.nr>
+            <al>gereed zijn voor consumptie en geen verdere bereiding behoeven;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=1&amp;o=a&amp;o=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=3"/></jcis></meta-data></li>
+        </lijst>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=1&amp;o=a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>zakjes en wikkels gemaakt van flexibel materiaal die voedingsmiddelen bevatten die bedoeld zijn om onmiddellijk uit het zakje of de wikkel te worden geconsumeerd, zonder verdere bereiding;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=1&amp;o=b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid1/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>drankverpakkingen en samengestelde drankverpakkingen van ten hoogste 3 liter, inclusief doppen en deksels met uitzondering van glazen of metalen drankverpakkingen met kunststoffen doppen en deksels;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=1&amp;o=c&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid1/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>drinkbekers, inclusief doppen en deksels;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=1&amp;o=d&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=d"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid1/Onderdeele">
+        <li.nr>e.</li.nr>
+        <al>lichte plastic draagtassen als bedoeld in artikel 3, onder 1, quater, van de richtlijn verpakkingen.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=1&amp;o=e&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=e"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid2" label-id="15922644L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>De producent of importeur dekt de kosten van de volgende maatregelen ter bewustmaking van de consument:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid2/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>de beschikbaarheid van herbruikbare alternatieven voor de verpakkingen, bedoeld in het eerste lid, systemen voor hergebruik en de mogelijkheden en de beste praktijken voor een deugdelijk afvalbeheer;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=2&amp;o=a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid2/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>de effecten op het milieu, met name het mariene milieu, van zwerfafval en onjuiste manieren van afvalverwijdering van die verpakkingen; en</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=2&amp;o=b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid2/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>de gevolgen van onjuiste manieren van afvalverwijdering op de riolering</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=2&amp;o=c&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="o=c"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid3" label-id="15922644L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>De producent of importeur dekt tevens de kosten van het opruimen van zwerfafval van de door hem in Nederland de handel gebrachte verpakkingen als bedoeld in het eerste lid, het vervoer en de verwerking daarvan door of namens de overheid.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6a/Artikel15f/Lid4" label-id="15922644L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>Een in Nederland gevestigde producent of importeur die verpakkingen als bedoeld in het eerste lid in een andere lidstaat verkoopt, wijst in die lidstaat een gemachtigde vertegenwoordiger aan, die verantwoordelijk is voor het naleven van de verplichtingen van de producent die voortvloeien uit de uitgebreide producentenverantwoordelijkheid ter implementatie van EU-richtlijn kunststofproducten voor eenmalig gebruik in die andere lidstaat.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;lid=4&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-03">03-07-2021</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=15f&amp;g=2024-01-01" onderdeel="artikel=15f" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=15f"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;artikel=15f&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=15f" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=15f"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2021-294"><publicatiejaar>2021</publicatiejaar><publicatienr>294</publicatienr><uitgiftedatum isodatum="2021-06-23">23-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-03">03-07-2021</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;paragraaf=6a&amp;g=2024-01-01" onderdeel="paragraaf=6a" korte-verwijzing="1.0:c:BWBR0035711&amp;paragraaf=6a"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="paragraaf=6a" korte-verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6a"/></jcis></meta-data></paragraaf>
+      <paragraaf bwb-ng-variabel-deel="/Paragraaf6b" stam-id="16724463" versie-id="29340782" id="C41860851" label-id="16640914" inwerking="2023-04-19" label="§ 6b" bron="Stb.2023-124" effect="nieuw" ondertekening_bron="2023-04-12" publicatie_bron="2023-04-18" publicatie_iwt="2023-04-18" status="goed">
+  <kop>
+    <label>§</label>
+    <nr status="officieel">6b</nr>
+    <titel status="officieel">Uitvoering van de EU-verordening markttoezicht</titel>
+  </kop><artikel bwb-ng-variabel-deel="/Paragraaf6b/Artikel15g" stam-id="16724453" versie-id="29340772" id="C41860841" label-id="16640904" inwerking="2023-04-19" label="Artikel 15g" bron="Stb.2023-124" effect="nieuw" ondertekening_bron="2023-04-12" publicatie_bron="2023-04-18" publicatie_iwt="2023-04-18" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">15g</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf6b/Artikel15g/Lid1" label-id="16640904L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Het is marktdeelnemers die betrokken zijn of zijn geweest bij het op de markt aanbieden van verpakkingen en herbruikbare verpakkingen, verboden te handelen in strijd met artikel 7, eerste lid, van de EU-verordening markttoezicht.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6b&amp;artikel=15g&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf6b/Artikel15g/Lid2" label-id="16640904L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Het is een aanbieder van diensten van de informatiemaatschappij die betrokken is of is geweest bij het online te koop aanbieden van verpakkingen en herbruikbare verpakkingen, verboden te handelen in strijd met artikel 7, tweede lid, van de EU-verordening markttoezicht.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6b&amp;artikel=15g&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2023-124"><publicatiejaar>2023</publicatiejaar><publicatienr>124</publicatienr><uitgiftedatum isodatum="2023-04-18">18-04-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-04-12">12-04-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2023-125"><publicatiejaar>2023</publicatiejaar><publicatienr>125</publicatienr><uitgiftedatum isodatum="2023-04-18">18-04-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-04-03">03-04-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-04-19">19-04-2023</inwerkingtreding.datum></inwerkingtreding><opmerkingen-inhoud><al>Treedt in werking op het tijdstip waarop de artikelen 2.7 en 2.14,
+    onderdelen A tot en met K, van de Wet uitvoering
+    markttoezichtverordening in werking treden.</al></opmerkingen-inhoud></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=15g&amp;g=2024-01-01" onderdeel="artikel=15g" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=15g"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6b&amp;artikel=15g&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=15g" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=15g"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2023-124"><publicatiejaar>2023</publicatiejaar><publicatienr>124</publicatienr><uitgiftedatum isodatum="2023-04-18">18-04-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-04-12">12-04-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2023-125"><publicatiejaar>2023</publicatiejaar><publicatienr>125</publicatienr><uitgiftedatum isodatum="2023-04-18">18-04-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-04-03">03-04-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-04-19">19-04-2023</inwerkingtreding.datum></inwerkingtreding><opmerkingen-inhoud><al>Treedt in werking op het tijdstip waarop de artikelen 2.7 en 2.14,
+    onderdelen A tot en met K, van de Wet uitvoering
+    markttoezichtverordening in werking treden.</al></opmerkingen-inhoud></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;paragraaf=6b&amp;g=2024-01-01" onderdeel="paragraaf=6b" korte-verwijzing="1.0:c:BWBR0035711&amp;paragraaf=6b"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6b&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="paragraaf=6b" korte-verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=6b"/></jcis></meta-data></paragraaf>
+      <paragraaf bwb-ng-variabel-deel="/Paragraaf7" stam-id="12827543" versie-id="21790752" id="C31275891" label-id="12797014" inwerking="2015-01-01" label="§ 7" bron="Stb.2014-409" effect="nieuwe-regeling" ondertekening_bron="2014-10-27" publicatie_bron="2014-10-31" publicatie_iwt="2014-10-31" status="goed">
+  <kop>
+    <label>§</label>
+    <nr status="officieel">7</nr>
+    <titel status="officieel">Slotbepalingen</titel>
+  </kop><artikel bwb-ng-variabel-deel="/Paragraaf7/Artikel16" stam-id="12827483" versie-id="27845322" id="C39271721" label-id="12796954" inwerking="2021-07-01" label="Artikel 16" bron="Stb.2021-305" effect="wijziging" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-29" publicatie_iwt="2021-06-29" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">16</nr>
+  </kop>
+  <al>Onze Minister zendt uiterlijk in 2024 een verslag over de doeltreffendheid en de effecten van de <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=5a&amp;z=2024-01-01&amp;g=2024-01-01" label-id="15932924" verwijzing-id="3082039" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf3/Artikel5a">artikelen 5a</intref>, <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796814" verwijzing-id="3082040" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf3/Artikel6">6</intref>, <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6a&amp;z=2024-01-01&amp;g=2024-01-01" label-id="15361954" verwijzing-id="3082041" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf3/Artikel6a">6a</intref> en <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=12&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796904" verwijzing-id="3082042" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf6/Artikel12">12</intref> van dit besluit aan de Staten-Generaal.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-01">01-07-2021</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=16&amp;g=2024-01-01" onderdeel="artikel=16" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=16"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=7&amp;artikel=16&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=16" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=16"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf7/Artikel17" stam-id="12827493" versie-id="21790702" id="C31275841" label-id="12796964" inwerking="2015-01-01" label="Artikel 17" bron="Stb.2014-409" effect="nieuwe-regeling" ondertekening_bron="2014-10-27" publicatie_bron="2014-10-31" publicatie_iwt="2014-10-31" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">17</nr>
+  </kop>
+  <al>Een wijziging van de richtlijn verpakkingen of van de beschikkingen, genoemd in <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=2&amp;artikel=2&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796764" verwijzing-id="2662861" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf2/Artikel2">artikel 2, tweede lid, onder b onderscheidenlijk onder c, en in het derde lid</intref>, gaat voor de toepassing van dit besluit gelden met ingang van de dag waarop aan de desbetreffende wijziging uitvoering moet zijn gegeven, tenzij bij ministerieel besluit, dat in de Staatscourant wordt bekendgemaakt, een ander tijdstip wordt vastgesteld.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=17&amp;g=2024-01-01" onderdeel="artikel=17" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=17"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=7&amp;artikel=17&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=17" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=17"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf7/Artikel18" stam-id="12827503" versie-id="27845332" id="C39271731" label-id="12796974" inwerking="2021-07-01" label="Artikel 18" bron="Stb.2021-305" effect="vervallen" ondertekening_bron="2021-06-17" publicatie_bron="2021-06-29" publicatie_iwt="2021-06-29" status="vervallen">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">18</nr>
+  </kop>
+<al><redactie type="vervanging">Vervallen</redactie></al><meta-data><brondata><oorspronkelijk><publicatie effect="vervallen" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="vervallen" soort="Stb" urlidentifier="stb-2021-305"><publicatiejaar>2021</publicatiejaar><publicatienr>305</publicatienr><uitgiftedatum isodatum="2021-06-29">29-06-2021</uitgiftedatum><ondertekeningsdatum isodatum="2021-06-17">17-06-2021</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2021-07-01">01-07-2021</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=18&amp;g=2024-01-01" onderdeel="artikel=18" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=18"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=7&amp;artikel=18&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=18" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=18"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf7/Artikel19" stam-id="12827513" versie-id="21790722" id="C31275861" label-id="12796984" inwerking="2015-01-01" label="Artikel 19" bron="Stb.2014-409" effect="nieuwe-regeling" ondertekening_bron="2014-10-27" publicatie_bron="2014-10-31" publicatie_iwt="2014-10-31" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">19</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf7/Artikel19/Lid1" label-id="12796984L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Het <extref doc="jci1.3:c:BWBR0018139" label-id="6898864" verwijzing-id="2662849" bwb-id="BWBR0018139">Besluit beheer verpakkingen en papier en karton</extref> wordt ingetrokken.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=7&amp;artikel=19&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf7/Artikel19/Lid2" label-id="12796984L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Het <extref doc="jci1.3:c:BWBR0018139" label-id="6898864" verwijzing-id="2662850" bwb-id="BWBR0018139">Besluit beheer verpakkingen en papier en karton</extref> blijft van toepassing op verplichtingen ten aanzien van kalenderjaren die zijn verstreken voor het tijdstip van intrekking van dat besluit.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=7&amp;artikel=19&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf7/Artikel19/Lid3" label-id="12796984L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>
+      <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796814" verwijzing-id="2662856" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf3/Artikel6">Artikel 6, tweede lid, onderdelen a en b</intref>, zoals gewijzigd ingevolge <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=7&amp;artikel=18&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796974" verwijzing-id="2662857" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf7/Artikel18">artikel 18</intref>, is niet van toepassing op verplichtingen ten aanzien van kalenderjaren die zijn verstreken voor 1 januari 2022.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=7&amp;artikel=19&amp;lid=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=19&amp;g=2024-01-01" onderdeel="artikel=19" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=19"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=7&amp;artikel=19&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=19" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=19"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf7/Artikel20" stam-id="12827523" versie-id="26647572" id="C37798931" label-id="12796994" inwerking="2020-07-01" label="Artikel 20" bron="Stb.2020-122" effect="wijziging" ondertekening_bron="2020-03-06" publicatie_bron="2020-04-24" publicatie_iwt="2020-04-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">20</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Paragraaf7/Artikel20/Lid1" label-id="12796994L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Dit besluit treedt, met uitzondering van de <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796814" verwijzing-id="2662868" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf3/Artikel6">artikelen 6, vierde lid</intref>, <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=7&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796824" verwijzing-id="2662869" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf3/Artikel7">7</intref> en <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=11&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796894,12796904,12796914,12796924,12796934" verwijzing-id="2662870" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf6/Artikel11">11 tot en met 15</intref>, in werking op 1 januari 2015.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=7&amp;artikel=20&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf7/Artikel20/Lid2" label-id="12796994L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>
+      <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=6&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796814" verwijzing-id="2662871" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf3/Artikel6">Artikel 6, vierde lid</intref>, treedt in werking op 1 januari 2016.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=7&amp;artikel=20&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Paragraaf7/Artikel20/Lid3" label-id="12796994L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>De artikelen <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=3&amp;artikel=7&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796824" verwijzing-id="2993917" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf3/Artikel7">7</intref>, <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=11&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796894" verwijzing-id="2993918" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf6/Artikel11">11</intref>, <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=12&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796904" verwijzing-id="2993919" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf6/Artikel12">12</intref>, <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=14&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796924" verwijzing-id="2993920" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf6/Artikel14">14</intref> en <intref doc="jci1.3:c:BWBR0035711&amp;paragraaf=6&amp;artikel=15&amp;z=2024-01-01&amp;g=2024-01-01" label-id="12796934" verwijzing-id="2993921" bwb-id="BWBR0035711" bwb-ng-variabel-deel="/Paragraaf6/Artikel15">15</intref> treden in werking op een bij koninklijk besluit te bepalen tijdstip.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=7&amp;artikel=20&amp;lid=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2020-122"><publicatiejaar>2020</publicatiejaar><publicatienr>122</publicatienr><uitgiftedatum isodatum="2020-04-24">24-04-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-03-06">06-03-2020</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2020-122"><publicatiejaar>2020</publicatiejaar><publicatienr>122</publicatienr><uitgiftedatum isodatum="2020-04-24">24-04-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-03-06">06-03-2020</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2020-07-01">01-07-2020</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=20&amp;g=2024-01-01" onderdeel="artikel=20" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=20"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=7&amp;artikel=20&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=20" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=20"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Paragraaf7/Artikel21" stam-id="12827533" versie-id="21790742" id="C31275881" label-id="12797004" inwerking="2015-01-01" label="Artikel 21" bron="Stb.2014-409" effect="nieuwe-regeling" ondertekening_bron="2014-10-27" publicatie_bron="2014-10-31" publicatie_iwt="2014-10-31" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">21</nr>
+  </kop>
+  <al>Dit besluit wordt aangehaald als: Besluit beheer verpakkingen 2014.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;artikel=21&amp;g=2024-01-01" onderdeel="artikel=21" korte-verwijzing="1.0:c:BWBR0035711&amp;artikel=21"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=7&amp;artikel=21&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=21" korte-verwijzing="jci1.3:c:BWBR0035711&amp;artikel=21"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;paragraaf=7&amp;g=2024-01-01" onderdeel="paragraaf=7" korte-verwijzing="1.0:c:BWBR0035711&amp;paragraaf=7"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=7&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="paragraaf=7" korte-verwijzing="jci1.3:c:BWBR0035711&amp;paragraaf=7"/></jcis></meta-data></paragraaf>
+    </wettekst>
+    <wetsluiting bwb-ng-variabel-deel="/SlotformulierEnOndertekening" stam-id="12827553" versie-id="21790762" id="C31275901" label-id="12797024" inwerking="2015-01-01" bron="Stb.2014-409" effect="nieuwe-regeling" ondertekening_bron="2014-10-27" publicatie_bron="2014-10-31" publicatie_iwt="2014-10-31" status="goed">
+  <slotformulering>
+    <al>Lasten en bevelen dat dit besluit met de daarbij behorende nota van toelichting in het Staatsblad zal worden geplaatst.</al>
+  </slotformulering>
+  <gegeven>
+    <dagtekening>
+      <plaats>Wassenaar</plaats>
+      <datum isodatum="2014-10-27">27 oktober 2014</datum>
+    </dagtekening>
+    <koning>Willem-Alexander</koning>
+  </gegeven>
+  <ondertekening>
+    <functie>De Staatssecretaris van Infrastructuur en Milieu, </functie>
+    <naam>
+      <voornaam>W.J.</voornaam>
+      <achternaam>Mansveld</achternaam>
+    </naam>
+  </ondertekening>
+  <uitgifte>
+    <datum isodatum="2014-10-31">de <nadruk type="cur">eenendertigste</nadruk> oktober 2014</datum>
+    <ondertekening>
+      <functie>De Minister van Veiligheid en Justitie, </functie>
+      <naam>
+        <voornaam>I.W.</voornaam>
+        <achternaam>Opstelten</achternaam>
+      </naam>
+    </ondertekening>
+  </uitgifte>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-409"><publicatiejaar>2014</publicatiejaar><publicatienr>409</publicatienr><uitgiftedatum isodatum="2014-10-31">31-10-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-10-27">27-10-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></wetsluiting>
+  </wet-besluit>
+<meta-data><brondata><oorspronkelijk><publicatie effect="structuurwijziging" soort="Stb" urlidentifier="stb-2023-124"><publicatiejaar>2023</publicatiejaar><publicatienr>124</publicatienr><uitgiftedatum isodatum="2023-04-18">18-04-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-04-12">12-04-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="structuurwijziging" soort="Stb" urlidentifier="stb-2023-124"><publicatiejaar>2023</publicatiejaar><publicatienr>124</publicatienr><uitgiftedatum isodatum="2023-04-18">18-04-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-04-12">12-04-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-04-12">12-04-2023</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035711&amp;g=2024-01-01" onderdeel="wetgeving" korte-verwijzing="1.0:c:BWBR0035711"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035711&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="wetgeving" korte-verwijzing="jci1.3:c:BWBR0035711"/></jcis></meta-data></wetgeving></toestand>

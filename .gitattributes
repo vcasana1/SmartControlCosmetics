@@ -1,0 +1,4 @@
+laws/**/*.pdf -text
+laws/**/*.xhtml -text
+laws/**/*.xml -text
+laws/**/*.json -text

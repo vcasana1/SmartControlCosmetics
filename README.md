@@ -1,5 +1,18 @@
 # Smart Control of Cosmetics
 
-An English-language book project on the cosmetic Product Information File for the European Union, Spain, the Netherlands, and the United Kingdom.
+An English-language book on the Product Information File (PIF) for cosmetic products in the European Union, with detailed treatment of Spain, the Netherlands and the United Kingdom.
 
-This repository records legislative texts, regulator guidance and industry standards used for the book. The scope includes cosmetic safety, ingredients, claims, consumer protection, and chemical regulation.
+## Source collection
+
+| Collection | Contents |
+| --- | --- |
+| [European Union · English](laws/eu/en/) | EU-wide legislation and supporting publications |
+| [España · español](laws/es/es/) | Spanish national texts and official Spanish versions of EU texts |
+| [Nederland · Nederlands](laws/nl/nl/) | Dutch national texts and official Dutch versions of EU texts |
+| [United Kingdom · UK English](laws/uk/en-GB/) | [Great Britain](laws/uk/en-GB/great-britain/), [Northern Ireland](laws/uk/en-GB/northern-ireland/) and [UK instruments and references shared by both](laws/uk/en-GB/shared/) |
+
+Start with the [archived-text index](laws/INDEX.tsv), the [regulator and standards references](laws/REFERENCES.md) and the [coverage record](laws/COVERAGE.md). The index records the publisher, official publication link, download link, language, version, file size and SHA-256. EU instruments collected for Northern Ireland are present as physical copies in both collections.
+
+## Book
+
+The [table of contents](book/CONTENTS.md) follows Chapters I–X of Regulation (EC) No 1223/2009 after the Introduction. Chapter III contains the detailed treatment of the five components of the PIF under Article 11(2). Annex I supplies the structure for the cosmetic product safety report within that chapter.

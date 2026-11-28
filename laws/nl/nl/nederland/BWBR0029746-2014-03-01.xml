@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?><toestand xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" bwb-ng-vast-deel="http://wetten.overheid.nl/id/BWBR0029746/2014-03-01/0" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-toestand/2016-1/xsd/toestand_2016-1.xsd" bwb-id="BWBR0029746" inwerkingtreding="2014-03-01"><bwb-inputbestand/><bwb-wijzigingen/><redactionele-correcties/><wetgeving dtdversie="2.0" soort="AMvB" stam-id="11275453" versie-id="18465882" id="C25748401" label-id="11249644" inwerkingtredingsdatum="2011-03-23">
+  <intitule bwb-ng-variabel-deel="/Intitule" stam-id="11275483" versie-id="18465712" id="C25748231" label-id="11249474" inwerking="2011-03-23" bron="Stb.2011-137" effect="nieuwe-regeling" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22" status="goed">Besluit van 7 maart 2011, houdende vaststelling van het Warenwetbesluit cosmetische producten 2011<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2011-03-23">23-03-2011</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></intitule>
+  <citeertitel bwb-ng-variabel-deel="/Citeertitel" status="officieel" stam-id="11275493" versie-id="18465722" id="C25748241" label-id="11249484" inwerking="2011-03-23" bron="Stb.2011-137" effect="nieuwe-regeling" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22">Warenwetbesluit cosmetische producten 2011<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2011-03-23">23-03-2011</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></citeertitel>
+  <wet-besluit>
+    <aanhef bwb-ng-variabel-deel="/Aanhef" stam-id="11275503" versie-id="18465732" id="C25748251" label-id="11249494" inwerking="2011-03-23" bron="Stb.2011-137" effect="nieuwe-regeling" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22" status="goed">
+  <wij>Wij Beatrix, bij de gratie Gods, Koningin der Nederlanden, Prinses van Oranje-Nassau, enz. enz. enz.</wij>
+  <considerans>
+    <considerans.al bevat="voordracht">Op de voordracht van Onze Minister van Volksgezondheid, Welzijn en Sport van 20 januari 2011, kenmerk VGP/VC 3045961, gedaan in overeenstemming met Onze Ministers van Economische Zaken, Landbouw en Innovatie en van Veiligheid en Justitie;</considerans.al>
+    <considerans.al>Gelet op:</considerans.al>
+    <considerans.lijst bevat="grondslag" type="expliciet">
+      <li bwb-ng-variabel-deel="/Aanhef/Onderdeel._1">
+        <li.nr>–</li.nr>
+        <al>
+          <extref doc="32009R1223" label="verordening" reeks="Celex">Verordening (EG) nr. 1223/2009</extref> van het Europees Parlement en de Raad van de Europese Unie van 30 november 2009 betreffende cosmetische producten (PbEU L 342);</al>
+      </li>
+      <li bwb-ng-variabel-deel="/Aanhef/Onderdeel._2">
+        <li.nr>–</li.nr>
+        <al>de <extref doc="jci1.3:c:BWBR0001969&amp;artikel=4" verwijzing-id="2428981" bwb-id="BWBR0001969" label-id="1749644">artikelen 4, eerste lid</extref>, <extref doc="jci1.3:c:BWBR0001969&amp;artikel=5" verwijzing-id="2428982" bwb-id="BWBR0001969" label-id="1749654">5, eerste lid, onder a</extref>, <extref doc="jci1.3:c:BWBR0001969&amp;artikel=6" verwijzing-id="2428983" bwb-id="BWBR0001969" label-id="1749664">6</extref>, <extref doc="jci1.3:c:BWBR0001969&amp;artikel=8" verwijzing-id="2428984" bwb-id="BWBR0001969" label-id="1749684">8, eerste lid, onder c</extref>, <extref doc="jci1.3:c:BWBR0001969&amp;artikel=9" verwijzing-id="2428985" bwb-id="BWBR0001969" label-id="1749694">9</extref>, <extref doc="jci1.3:c:BWBR0001969&amp;artikel=11" verwijzing-id="2428986" bwb-id="BWBR0001969" label-id="1749714">11</extref>, <extref doc="jci1.3:c:BWBR0001969&amp;artikel=13" verwijzing-id="2428987" bwb-id="BWBR0001969" label-id="1749734">13, onder a</extref>, en <extref doc="jci1.3:c:BWBR0001969&amp;artikel=32b" verwijzing-id="2428988" bwb-id="BWBR0001969" label-id="1750104">32b van de Warenwet</extref>;</al>
+      </li>
+    </considerans.lijst>
+    <considerans.al bevat="gehoord">De Afdeling advisering van de Raad van State gehoord (advies van 16 februari 2011, nr. W13.11.0017/III);</considerans.al>
+    <considerans.al bevat="gezien">Gezien het nader rapport van Onze Minister van Volksgezondheid, Welzijn en Sport van 1 maart 2011, VGP/VC 3053411, uitgebracht in overeenstemming met Onze Ministers van Economische Zaken, Landbouw en Innovatie en van Veiligheid en Justitie;</considerans.al>
+  </considerans>
+  <afkondiging>
+    <al>Hebben goedgevonden en verstaan:</al>
+  </afkondiging>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2011-03-23">23-03-2011</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></aanhef>
+    <wettekst>
+      <artikel bwb-ng-variabel-deel="/Artikel1" stam-id="11275513" versie-id="18465742" id="C31193731" label-id="11249504" inwerking="2011-03-23" label="Artikel 1" bron="Stb.2011-137" effect="nieuwe-regeling" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>In dit besluit wordt verstaan onder <extref doc="32009R1223" label="verordening" reeks="Celex">verordening (EG) 1223/2009</extref>: Verordening (EG) nr. 1223/2009 van het Europees Parlement en de Raad van de Europese Unie van 30 november 2009 betreffende cosmetische producten (PbEU L 342).</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2011-03-23">23-03-2011</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0029746&amp;artikel=1&amp;g=2014-03-01" onderdeel="artikel=1" korte-verwijzing="1.0:c:BWBR0029746&amp;artikel=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=1&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="artikel=1" korte-verwijzing="jci1.3:c:BWBR0029746&amp;artikel=1"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel2" stam-id="11275523" versie-id="21242692" id="C31203911" label-id="11249514" inwerking="2014-03-01" label="Artikel 2" bron="Stb.2014-81" effect="wijziging" ondertekening_bron="2014-02-03" publicatie_bron="2014-02-20" publicatie_iwt="2014-02-20" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">2</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid1" label-id="11249514L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Het is verboden te handelen in strijd met de volgende artikelen van <extref doc="32009R1223" label="verordening" reeks="Celex">verordening (EG) 1223/2009</extref>:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>artikel 3;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=a&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>artikel 4, eerste en tweede lid;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=b&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>artikel 5;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=c&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>artikel 6;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=d&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=d"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeele">
+        <li.nr>e.</li.nr>
+        <al>artikel 7;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=e&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=e"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelf">
+        <li.nr>f.</li.nr>
+        <al>artikel 8, eerste lid;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=f&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=f"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelg">
+        <li.nr>g.</li.nr>
+        <al>artikel 10, eerste lid, eerste tot en met derde alinea, tweede en derde lid;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=g&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=g"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelh">
+        <li.nr>h.</li.nr>
+        <al>artikel 11, eerste tot en met derde lid;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=h&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=h"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeeli">
+        <li.nr>i.</li.nr>
+        <al>artikel 12, eerste lid;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=i&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=i"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelj">
+        <li.nr>j.</li.nr>
+        <al>artikel 13, eerste tot en met vierde lid en zevende lid;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=j&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=j"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelk">
+        <li.nr>k.</li.nr>
+        <al>artikel 14, eerste lid en tweede lid, eerste alinea:</al>
+        <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+          <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelk/Onderdeel1">
+            <li.nr>1°</li.nr>
+            <al>voorzover dit noodzakelijk is voor de toepassing van artikel 15, eerste lid en tweede lid, eerste tot en met derde alinea, van verordening (EG) 1223/2009;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=k&amp;o=1&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=1"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelk/Onderdeel2">
+            <li.nr>2°</li.nr>
+            <al>voorzover dit noodzakelijk is voor de toepassing van andere bepalingen dan artikel 15, eerste lid en tweede lid, eerste tot en met derde alinea, van verordening (EG) 1223/2009;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=k&amp;o=2&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=2"/></jcis></meta-data></li>
+        </lijst>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=k&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=k"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeell">
+        <li.nr>l.</li.nr>
+        <al>artikel 15, eerste lid en tweede lid, eerste tot en met derde alinea;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=l&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=l"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelm">
+        <li.nr>m.</li.nr>
+        <al>artikel 16, eerste en derde lid;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=m&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=m"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeeln">
+        <li.nr>n.</li.nr>
+        <al>artikel 18 eerste lid;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=n&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=n"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelo">
+        <li.nr>o.</li.nr>
+        <al>artikel 19, eerste tot en met derde lid en zesde lid;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=o&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=o"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelp">
+        <li.nr>p.</li.nr>
+        <al>artikel 20, eerste en derde lid,</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=p&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=p"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelq">
+        <li.nr>q.</li.nr>
+        <al>artikel 21;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=q&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=q"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelr">
+        <li.nr>r.</li.nr>
+        <al>artikel 23, eerste lid; en</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=r&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=r"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeels">
+        <li.nr>s.</li.nr>
+        <al>artikel 25, derde lid.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;o=s&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="o=s"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=1&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid2" label-id="11249514L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Het is verboden te handelen in strijd met <intref doc="jci1.3:c:BWBR0029746&amp;artikel=3&amp;z=2014-03-01&amp;g=2014-03-01" label-id="11249524" verwijzing-id="2429010" bwb-id="BWBR0029746" bwb-ng-variabel-deel="/Artikel3">artikel 3</intref>.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=2&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid3" label-id="11249514L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>Het is verboden te handelen in strijd met de krachtens artikel 20, tweede lid, van verordening (EG) 1223/2009 gestelde voorschriften.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;lid=3&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2014-81"><publicatiejaar>2014</publicatiejaar><publicatienr>81</publicatienr><uitgiftedatum isodatum="2014-02-20">20-02-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-02-03">03-02-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2014-81"><publicatiejaar>2014</publicatiejaar><publicatienr>81</publicatienr><uitgiftedatum isodatum="2014-02-20">20-02-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-02-03">03-02-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2014-03-01">01-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0029746&amp;artikel=2&amp;g=2014-03-01" onderdeel="artikel=2" korte-verwijzing="1.0:c:BWBR0029746&amp;artikel=2"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="artikel=2" korte-verwijzing="jci1.3:c:BWBR0029746&amp;artikel=2"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel3" stam-id="11275533" versie-id="18465762" id="C31193741" label-id="11249524" inwerking="2013-07-11" label="Artikel 3" bron="Stb.2011-137" effect="nieuwe-regeling" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">3</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel3/Lid1" label-id="11249524L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Het productinformatiedossier, bedoeld in artikel 11, eerste lid, van <extref doc="32009R1223" label="verordening" reeks="Celex">verordening (EG) 1223/2009</extref> is in ieder geval gesteld in de Nederlandse of Engelse taal.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=3&amp;lid=1&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel3/Lid2" label-id="11249524L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>De aanduidingen, bedoeld in artikel 19, eerste lid, onder b, c, d en f, en tweede tot en met vierde lid, van <extref doc="32009R1223" label="verordening" reeks="Celex">verordening (EG) 1223/2009</extref> zijn in ieder geval gesteld in de Nederlandse taal.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=3&amp;lid=2&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel3/Lid3" label-id="11249524L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>De aanduidingen, bedoeld in artikel 19, eerste lid, van <extref doc="32009R1223" label="verordening" reeks="Celex">verordening (EG) 1223/2009</extref> worden bij niet-voorverpakte cosmetische producten of bij cosmetische producten die op de plaats van verkoop op verzoek van de koper worden verpakt of worden voorverpakt met het oog op de onmiddellijke verkoop daarvan, aangebracht op een mededeling in de onmiddellijke nabijheid van het te koop aangeboden product dan wel op een informatieblad of folder die aan de koper wordt meegegeven.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=3&amp;lid=3&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2013-07-11">11-07-2013</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0029746&amp;artikel=3&amp;g=2014-03-01" onderdeel="artikel=3" korte-verwijzing="1.0:c:BWBR0029746&amp;artikel=3"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=3&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="artikel=3" korte-verwijzing="jci1.3:c:BWBR0029746&amp;artikel=3"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel4" stam-id="11275543" versie-id="19292292" id="C31193751" label-id="11249534" inwerking="2012-03-21" label="Artikel 4" bron="Stb.2012-110" effect="wijziging" ondertekening_bron="2012-03-07" publicatie_bron="2012-03-20" publicatie_iwt="2012-03-20" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">4</nr>
+  </kop>
+  <al>Als nationale bevoegde autoriteit, bedoeld in artikel 34, eerste lid, van <extref doc="32009R1223" label="verordening" reeks="Celex">verordening (EG) 1223/2009</extref> wordt aangewezen de Nederlandse Voedsel- en Warenautoriteit.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2012-110"><publicatiejaar>2012</publicatiejaar><publicatienr>110</publicatienr><uitgiftedatum isodatum="2012-03-20">20-03-2012</uitgiftedatum><ondertekeningsdatum isodatum="2012-03-07">07-03-2012</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2012-110"><publicatiejaar>2012</publicatiejaar><publicatienr>110</publicatienr><uitgiftedatum isodatum="2012-03-20">20-03-2012</uitgiftedatum><ondertekeningsdatum isodatum="2012-03-07">07-03-2012</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2012-03-21">21-03-2012</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0029746&amp;artikel=4&amp;g=2014-03-01" onderdeel="artikel=4" korte-verwijzing="1.0:c:BWBR0029746&amp;artikel=4"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=4&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="artikel=4" korte-verwijzing="jci1.3:c:BWBR0029746&amp;artikel=4"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel5" stam-id="11275553" versie-id="18465782" id="C25748301" label-id="11249544" inwerking="2013-07-11" label="Artikel 5" bron="Stb.2011-137" effect="nieuwe-regeling" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">5</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Wijzigt het Warenwetbesluit bestuurlijke boeten.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2013-07-11">11-07-2013</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0029746&amp;artikel=5&amp;g=2014-03-01" onderdeel="artikel=5" korte-verwijzing="1.0:c:BWBR0029746&amp;artikel=5"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=5&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="artikel=5" korte-verwijzing="jci1.3:c:BWBR0029746&amp;artikel=5"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel6" stam-id="11275563" versie-id="18465792" id="C25748311" label-id="11249554" inwerking="2013-01-11" label="Artikel 6" bron="Stb.2011-137" effect="nieuwe-regeling" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">6</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Wijzigt het Warenwetbesluit cosmetische producten.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2013-01-11">11-01-2013</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0029746&amp;artikel=6&amp;g=2014-03-01" onderdeel="artikel=6" korte-verwijzing="1.0:c:BWBR0029746&amp;artikel=6"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=6&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="artikel=6" korte-verwijzing="jci1.3:c:BWBR0029746&amp;artikel=6"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel7" stam-id="11275573" versie-id="18465802" id="C25748321" label-id="11249564" inwerking="2013-01-11" label="Artikel 7" bron="Stb.2011-137" effect="nieuwe-regeling" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">7</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Wijzigt het Warenwetbesluit bestuurlijke boeten.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2013-01-11">11-01-2013</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0029746&amp;artikel=7&amp;g=2014-03-01" onderdeel="artikel=7" korte-verwijzing="1.0:c:BWBR0029746&amp;artikel=7"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=7&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="artikel=7" korte-verwijzing="jci1.3:c:BWBR0029746&amp;artikel=7"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel8" stam-id="11275583" versie-id="18465892" id="C25748411" label-id="11249574" inwerking="2013-07-11" label="Artikel 8" bron="Stb.2011-137" effect="vervallen" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22" status="vervallen">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">8</nr>
+  </kop>
+<al><redactie type="vervanging">Vervallen</redactie></al><meta-data><brondata><oorspronkelijk><publicatie effect="vervallen" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="vervallen" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2013-07-11">11-07-2013</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0029746&amp;artikel=8&amp;g=2014-03-01" onderdeel="artikel=8" korte-verwijzing="1.0:c:BWBR0029746&amp;artikel=8"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=8&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="artikel=8" korte-verwijzing="jci1.3:c:BWBR0029746&amp;artikel=8"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel9" stam-id="11275593" versie-id="18465822" id="C31193761" label-id="11249584" inwerking="2013-07-11" label="Artikel 9" bron="Stb.2011-137" effect="nieuwe-regeling" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">9</nr>
+  </kop>
+  <al>Het <extref doc="jci1.3:c:BWBR0007603" label-id="2718414" verwijzing-id="2428996" bwb-id="BWBR0007603">Warenwetbesluit cosmetische producten</extref> wordt ingetrokken.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2013-07-11">11-07-2013</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0029746&amp;artikel=9&amp;g=2014-03-01" onderdeel="artikel=9" korte-verwijzing="1.0:c:BWBR0029746&amp;artikel=9"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=9&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="artikel=9" korte-verwijzing="jci1.3:c:BWBR0029746&amp;artikel=9"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel10" stam-id="11275603" versie-id="18465832" id="C25748351" label-id="11249594" inwerking="2013-07-11" label="Artikel 10" bron="Stb.2011-137" effect="nieuwe-regeling" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">10</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Wijzigt het Warenwetbesluit Kruidenpreparaten.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2013-07-11">11-07-2013</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0029746&amp;artikel=10&amp;g=2014-03-01" onderdeel="artikel=10" korte-verwijzing="1.0:c:BWBR0029746&amp;artikel=10"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=10&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="artikel=10" korte-verwijzing="jci1.3:c:BWBR0029746&amp;artikel=10"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel11" stam-id="11275613" versie-id="18465842" id="C25748361" label-id="11249604" inwerking="2013-07-11" label="Artikel 11" bron="Stb.2011-137" effect="nieuwe-regeling" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">11</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Wijzigt het Besluit verpakking en aanduiding milieugevaarlijke stoffen en preparaten.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2013-07-11">11-07-2013</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0029746&amp;artikel=11&amp;g=2014-03-01" onderdeel="artikel=11" korte-verwijzing="1.0:c:BWBR0029746&amp;artikel=11"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=11&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="artikel=11" korte-verwijzing="jci1.3:c:BWBR0029746&amp;artikel=11"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel12" stam-id="11275623" versie-id="18465852" id="C31193771" label-id="11249614" inwerking="2013-07-11" label="Artikel 12" bron="Stb.2011-137" effect="nieuwe-regeling" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">12</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel12/Lid1" label-id="11249614L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Dit besluit treedt in werking met ingang van 11 juli 2013.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=12&amp;lid=1&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel12/Lid2" label-id="11249614L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>In afwijking van het eerste lid treden <intref doc="jci1.3:c:BWBR0029746&amp;artikel=1&amp;z=2014-03-01&amp;g=2014-03-01" label-id="11249504" verwijzing-id="2428989" bwb-id="BWBR0029746" bwb-ng-variabel-deel="/Artikel1">artikel 1</intref>, <intref doc="jci1.3:c:BWBR0029746&amp;artikel=2&amp;z=2014-03-01&amp;g=2014-03-01" label-id="11249514" verwijzing-id="2428990" bwb-id="BWBR0029746" bwb-ng-variabel-deel="/Artikel2">artikel 2, eerste lid, aanhef en onder k, 1°, en l</intref>, en <intref doc="jci1.3:c:BWBR0029746&amp;artikel=4&amp;z=2014-03-01&amp;g=2014-03-01" label-id="11249534" verwijzing-id="2428991" bwb-id="BWBR0029746" bwb-ng-variabel-deel="/Artikel4">artikel 4</intref> in werking met ingang van de dag na de datum van uitgifte van het Staatsblad waarin dit besluit wordt geplaatst.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=12&amp;lid=2&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel12/Lid3" label-id="11249614L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>In afwijking van het eerste lid treedt <intref doc="jci1.3:c:BWBR0029746&amp;artikel=8&amp;z=2014-03-01&amp;g=2014-03-01" label-id="11249574" verwijzing-id="2428992" bwb-id="BWBR0029746" bwb-ng-variabel-deel="/Artikel8">artikel 8</intref> in werking met ingang van acht weken na de datum van uitgifte van het Staatsblad waarin dit besluit geplaatst wordt en vervalt met ingang van 11 juli 2013.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=12&amp;lid=3&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel12/Lid4" label-id="11249614L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>In afwijking van het eerste lid treden <intref doc="jci1.3:c:BWBR0029746&amp;artikel=6&amp;z=2014-03-01&amp;g=2014-03-01" label-id="11249554" verwijzing-id="2428993" bwb-id="BWBR0029746" bwb-ng-variabel-deel="/Artikel6">artikel 6</intref> en <intref doc="jci1.3:c:BWBR0029746&amp;artikel=7&amp;z=2014-03-01&amp;g=2014-03-01" label-id="11249564" verwijzing-id="2428994" bwb-id="BWBR0029746" bwb-ng-variabel-deel="/Artikel7">artikel 7</intref> in werking met ingang van 11 januari 2013.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=12&amp;lid=4&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2013-07-11">11-07-2013</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0029746&amp;artikel=12&amp;g=2014-03-01" onderdeel="artikel=12" korte-verwijzing="1.0:c:BWBR0029746&amp;artikel=12"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=12&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="artikel=12" korte-verwijzing="jci1.3:c:BWBR0029746&amp;artikel=12"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel13" stam-id="11275633" versie-id="18465862" id="C31193781" label-id="11249624" inwerking="2013-07-11" label="Artikel 13" bron="Stb.2011-137" effect="nieuwe-regeling" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">13</nr>
+  </kop>
+  <al>Dit besluit wordt aangehaald als: Warenwetbesluit cosmetische producten 2011.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2013-07-11">11-07-2013</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0029746&amp;artikel=13&amp;g=2014-03-01" onderdeel="artikel=13" korte-verwijzing="1.0:c:BWBR0029746&amp;artikel=13"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;artikel=13&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="artikel=13" korte-verwijzing="jci1.3:c:BWBR0029746&amp;artikel=13"/></jcis></meta-data></artikel>
+    </wettekst>
+    <wetsluiting bwb-ng-variabel-deel="/SlotformulierEnOndertekening" stam-id="11275643" versie-id="18465872" id="C25748391" label-id="11249634" inwerking="2011-03-23" bron="Stb.2011-137" effect="nieuwe-regeling" ondertekening_bron="2011-03-07" publicatie_bron="2011-03-22" publicatie_iwt="2011-03-22" status="goed">
+  <slotformulering>
+    <al>Lasten en bevelen dat dit besluit met de daarbij behorende nota van toelichting in het Staatsblad zal worden geplaatst.</al>
+  </slotformulering>
+  <gegeven>
+    <dagtekening>
+      <plaats>’s-Gravenhage</plaats>
+      <datum isodatum="2011-03-07">7 maart 2011</datum>
+    </dagtekening>
+    <koning>Beatrix</koning>
+  </gegeven>
+  <ondertekening>
+    <functie>De Minister van Volksgezondheid, Welzijn en Sport,</functie>
+    <naam>
+      <voornaam>E. I.</voornaam>
+      <achternaam>Schippers</achternaam>
+    </naam>
+  </ondertekening>
+  <uitgifte>
+    <datum isodatum="2011-03-22">de <nadruk type="cur">tweeëntwintigste</nadruk> maart 2011</datum>
+    <ondertekening>
+      <functie>De Minister van Veiligheid en Justitie,</functie>
+      <naam>
+        <voornaam>I. W.</voornaam>
+        <achternaam>Opstelten</achternaam>
+      </naam>
+    </ondertekening>
+  </uitgifte>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2011-03-23">23-03-2011</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></wetsluiting>
+  </wet-besluit>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2011-137"><publicatiejaar>2011</publicatiejaar><publicatienr>137</publicatienr><uitgiftedatum isodatum="2011-03-22">22-03-2011</uitgiftedatum><ondertekeningsdatum isodatum="2011-03-07">07-03-2011</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2011-03-23">23-03-2011</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0029746&amp;g=2014-03-01" onderdeel="wetgeving" korte-verwijzing="1.0:c:BWBR0029746"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0029746&amp;z=2014-03-01&amp;g=2014-03-01" onderdeel="wetgeving" korte-verwijzing="jci1.3:c:BWBR0029746"/></jcis></meta-data></wetgeving></toestand>

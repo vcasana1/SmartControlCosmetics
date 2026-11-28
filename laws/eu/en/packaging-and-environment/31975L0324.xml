@@ -1,0 +1,37 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/eudr/1975/324/adopted" IdURI="http://www.legislation.gov.uk/id/eudr/1975/324" NumberOfProvisions="0" SchemaVersion="1.0" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/eudr/1975/324/adopted</dc:identifier><dc:title>Council Directive 75/324/EEC of 20 May 1975 on the approximation of the laws of the Member States relating to aerosol dispensers</dc:title><dct:alternative>Council Directive 75/324/EEC</dct:alternative><dc:language>en</dc:language><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2020-03-04</dc:modified>
+					
+					<atom:link rel="self" href="http://www.legislation.gov.uk/eudr/1975/324/adopted/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/eudr/1975/324/resources" title="More Resources"/>
+					
+					
+					
+					
+					
+					
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/date/euexitday" href="http://www.legislation.gov.uk/eudr/1975/324/adopted/2020-01-31" title="2020-01-31"/>					
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/eudr/1975/324/adopted/data.rdf" title="RDF/XML"/>
+					
+
+					<atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_adopted_en.pdf" type="application/pdf" title="Original PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_1981-01-01_en.pdf" type="application/pdf" title="Revised PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_1986-01-01_en.pdf" type="application/pdf" title="Revised PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_1994-02-17_en.pdf" type="application/pdf" title="Revised PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_2003-06-05_en.pdf" type="application/pdf" title="Revised PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_2008-04-29_en.pdf" type="application/pdf" title="Revised PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_2009-04-20_en.pdf" type="application/pdf" title="Revised PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_2013-04-09_en.pdf" type="application/pdf" title="Revised PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_2018-02-12_en.pdf" type="application/pdf" title="Revised PDF"/>
+					
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eudr/1975/324/2008-04-29" title="2008-04-29"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eudr/1975/324/2009-04-20" title="2009-04-20"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eudr/1975/324/2013-04-09" title="2013-04-09"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eudr/1975/324/2018-02-12" title="2018-02-12"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eudr/1975/324" title="current"/>
+					
+					
+					<ukm:EUMetadata><ukm:DocumentClassification>
+         <ukm:DocumentCategory Value="euretained"/>
+         <ukm:DocumentMainType Value="EuropeanUnionDirective"/>
+         <ukm:DocumentStatus Value="final"/>
+      </ukm:DocumentClassification><ukm:Year Value="1975"/><ukm:Number Value="324"/></ukm:EUMetadata>
+					
+
+                    
+									 
+					<ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_adopted_en.pdf" Date="1975-05-20" Size="604271"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_1981-01-01_en.pdf" Date="1981-01-01" Size="47154" Revised="1981-01-01"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_1986-01-01_en.pdf" Date="1986-01-01" Size="47975" Revised="1986-01-01"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_1994-02-17_en.pdf" Date="1994-02-17" Size="50599" Revised="1994-02-17"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_2003-06-05_en.pdf" Date="2003-06-05" Size="50104" Revised="2003-06-05"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_2008-04-29_en.pdf" Date="2008-04-29" Size="152393" Revised="2008-04-29"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_2009-04-20_en.pdf" Date="2009-04-20" Size="270328" Revised="2009-04-20"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_2013-04-09_en.pdf" Date="2013-04-09" Size="433535" Revised="2013-04-09"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1975/324/pdfs/eudr_19750324_2018-02-12_en.pdf" Date="2018-02-12" Size="478879" Revised="2018-02-12"/></ukm:Alternatives>
+					
+					
+				</ukm:Metadata></Legislation>

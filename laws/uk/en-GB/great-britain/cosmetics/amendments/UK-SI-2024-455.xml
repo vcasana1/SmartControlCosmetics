@@ -1,0 +1,188 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/uksi/2024/455/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/455" NumberOfProvisions="3" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd" SchemaVersion="2.0"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/uksi/2024/455/made</dc:identifier><dc:title>The Cosmetic Products (Restriction of Chemical Substances) Regulations 2024</dc:title><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2024-04-03</dc:modified><dc:subject scheme="SIheading">CONSUMER PROTECTION</dc:subject>
+					<dc:description>These Regulations amend assimilated law, Regulation (EC) No 1223/2009 (“the Cosmetics Regulation”) following advice from the Scientific Advisory Group on Chemical Safety on the safety of using butylated hydroxytoluene in cosmetic products.</dc:description>
+					<atom:link rel="self" href="http://www.legislation.gov.uk/uksi/2024/455/made/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/uksi/2024/455/resources" title="More Resources"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/memorandum" href="http://www.legislation.gov.uk/uksi/2024/455/memorandum" title="Explanatory Memorandum"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/memorandum/toc" href="http://www.legislation.gov.uk/uksi/2024/455/memorandum/contents" title="Explanatory Memorandum Table of Contents"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/act" href="http://www.legislation.gov.uk/uksi/2024/455/made" title="whole act"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/introduction" href="http://www.legislation.gov.uk/uksi/2024/455/introduction/made" title="introduction"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/signature" href="http://www.legislation.gov.uk/uksi/2024/455/signature/made" title="signature"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/note" href="http://www.legislation.gov.uk/uksi/2024/455/note/made" title="note"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/body" href="http://www.legislation.gov.uk/uksi/2024/455/body/made" title="body"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/schedules" href="http://www.legislation.gov.uk/uksi/2024/455/schedules/made" title="schedules"/>
+					
+										
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/uksi/2024/455/made/data.rdf" title="RDF/XML"/><atom:link rel="alternate" type="application/akn+xml" href="http://www.legislation.gov.uk/uksi/2024/455/made/data.akn" title="AKN"/><atom:link rel="alternate" type="application/xhtml+xml" href="http://www.legislation.gov.uk/uksi/2024/455/made/data.xht" title="HTML snippet"/><atom:link rel="alternate" type="text/html" href="http://www.legislation.gov.uk/uksi/2024/455/made/data.htm" title="Website (XHTML) Default View"/><atom:link rel="alternate" type="text/csv" href="http://www.legislation.gov.uk/uksi/2024/455/made/data.csv" title="CSV"/><atom:link rel="alternate" type="application/pdf" href="http://www.legislation.gov.uk/uksi/2024/455/made/data.pdf" title="PDF"/>
+					<atom:link rel="alternate" type="application/akn+xhtml" href="http://www.legislation.gov.uk/uksi/2024/455/made/data.html" title="HTML5 snippet"/>
+
+					<atom:link rel="alternate" href="http://www.legislation.gov.uk/uksi/2024/455/pdfs/uksi_20240455_en.pdf" type="application/pdf" title="Original PDF"/>
+					<atom:link rel="http://purl.org/dc/terms/tableOfContents" hreflang="en" href="http://www.legislation.gov.uk/uksi/2024/455/contents/made" title="Table of Contents"/>
+					
+					
+					
+					
+					<ukm:SecondaryMetadata><ukm:DocumentClassification>
+<ukm:DocumentCategory Value="secondary"/>
+<ukm:DocumentMainType Value="UnitedKingdomStatutoryInstrument"/>
+<ukm:DocumentStatus Value="final"/>
+<ukm:DocumentMinorType Value="regulation"/>
+</ukm:DocumentClassification><ukm:Year Value="2024"/><ukm:Number Value="455"/><ukm:Made Date="2024-04-01"/><ukm:Laid Date="2024-04-03" Time="00:00:00" Class="UnitedKingdomParliament"/><ukm:ComingIntoForce>
+<ukm:DateTime Date="2024-04-22" Time="00:00:00"/>
+</ukm:ComingIntoForce><ukm:ISBN Value="9780348260052"/></ukm:SecondaryMetadata>
+					
+
+                    
+									<ukm:Notes><ukm:Note IdURI="http://www.legislation.gov.uk/id/uksi/2024/455/notes"/><ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/uksi/2024/455/pdfs/uksiem_20240455_en_002.pdf" Date="2024-04-09" Title="Revised UK Explanatory Memorandum" Size="53915"/><ukm:Alternative URI="http://www.legislation.gov.uk/uksi/2024/455/pdfs/uksiem_20240455_en_001.pdf" Date="2024-04-03" Title="UK Explanatory Memorandum" Size="53101"/></ukm:Alternatives>       
+								</ukm:Notes> 
+					<ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/uksi/2024/455/pdfs/uksi_20240455_en.pdf" Date="2024-04-03" Size="183807" Print="true"/></ukm:Alternatives>
+					
+					<ukm:Statistics>
+									<ukm:TotalParagraphs Value="3"/>
+									<ukm:BodyParagraphs Value="3"/>
+									<ukm:ScheduleParagraphs Value="0"/>
+									<ukm:AttachmentParagraphs Value="0"/>
+									<ukm:TotalImages Value="0"/>
+								</ukm:Statistics>
+				</ukm:Metadata><Secondary>
+<SecondaryPrelims DocumentURI="http://www.legislation.gov.uk/uksi/2024/455/introduction/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/455/introduction">
+<Number>2024 No. 455</Number>
+<SubjectInformation>
+<Subject>
+<Title>CONSUMER PROTECTION</Title>
+</Subject>
+</SubjectInformation>
+<Title>The Cosmetic Products (Restriction of Chemical Substances) Regulations 2024</Title>
+<MadeDate>
+<Text>Made</Text>
+<DateText>1st April 2024</DateText>
+</MadeDate>
+<LaidDate>
+<Text>Laid before Parliament</Text>
+<DateText>3rd April 2024</DateText>
+</LaidDate>
+<ComingIntoForce>
+<Text>Coming into force</Text>
+<DateText>22nd April 2024</DateText>
+</ComingIntoForce>
+<SecondaryPreamble>
+<EnactingText>
+<Para>
+<Text>The Secretary of State makes these Regulations in exercise of the power conferred by Article 31(1)(b) of Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2009/1223" id="c00001" Year="2009" Number="1223" Class="EuropeanUnionRegulation">(EC) No 1223/2009</Citation> of the European Parliament and of the Council on cosmetic products<FootnoteRef Ref="f00001"/>.</Text>
+</Para>
+</EnactingText>
+</SecondaryPreamble>
+</SecondaryPrelims>
+<Body DocumentURI="http://www.legislation.gov.uk/uksi/2024/455/body/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/455/body" NumberOfProvisions="3">
+<P1group>
+<Title>Citation, commencement and extent</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2024/455/regulation/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/455/regulation/1" id="regulation-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2024/455/regulation/1/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/455/regulation/1/1" id="regulation-1-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>These Regulations may be cited as the Cosmetic Products (Restriction of Chemical Substances) Regulations 2024.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2024/455/regulation/1/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/455/regulation/1/2" id="regulation-1-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>These Regulations come into force 21 days after the day on which they are made.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2024/455/regulation/1/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/455/regulation/1/3" id="regulation-1-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>These Regulations extend to England and Wales and Scotland.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Amendment to Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2009/1223" id="c00002" Year="2009" Number="1223" Class="EuropeanUnionRegulation">(EC) No 1223/2009</Citation></Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2024/455/regulation/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/455/regulation/2" id="regulation-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2024/455/regulation/2/1/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/455/regulation/2/1" id="regulation-2-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2009/1223" id="c00003" Year="2009" Number="1223" Class="EuropeanUnionRegulation">(EC) No 1223/2009</Citation> of the European Parliament and of the Council on cosmetic products is amended as follows.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/uksi/2024/455/regulation/2/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/455/regulation/2/2" id="regulation-2-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>At the end of the table in Annex 3 (list of substances which cosmetic products must not contain except subject to the restrictions laid down), insert the entry set out in the Schedule to these Regulations.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Transitional Provision</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/uksi/2024/455/regulation/3/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/455/regulation/3" id="regulation-3">
+<Pnumber>3</Pnumber>
+<P1para>
+<Text>Notwithstanding the amendment in regulation 2(2), a cosmetic product that is placed on the market on or prior to 24th February 2025 can continue to be made available on the market until the end of 24th June 2025.</Text>
+</P1para>
+</P1>
+</P1group>
+<SignedSection DocumentURI="http://www.legislation.gov.uk/uksi/2024/455/signature/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/455/signature">
+<Signatory>
+<Signee>
+<PersonName>Kevin Hollinrake</PersonName>
+<JobTitle>Minister of State for Enterprise, Markets and Small Business</JobTitle>
+<Department>Department for Business and Trade</Department>
+<DateSigned Date="2024-04-01">
+<DateText>1st April 2024</DateText>
+</DateSigned>
+</Signee>
+</Signatory>
+</SignedSection>
+</Body>
+<Schedules>
+<Schedule DocumentURI="http://www.legislation.gov.uk/uksi/2024/455/schedule/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/455/schedule" id="schedule">
+<Number>Schedule</Number>
+<TitleBlock>
+<Title>Amendment to Annex 3</Title>
+</TitleBlock>
+<Reference>Regulation 2(2)</Reference>
+<ScheduleBody>
+<Tabular Orientation="portrait">
+<table xmlns="http://www.w3.org/1999/xhtml" cols="9">
+<tbody><tr><td colspan="1" rowspan="1">322</td><td colspan="1" rowspan="1">2,6-di-tert-butyl-4-methylphenol</td><td colspan="1" rowspan="1">Butylated hydroxytoluene</td><td colspan="1" rowspan="1">128-37-0</td><td colspan="1" rowspan="1">204-881-4</td><td colspan="1" rowspan="1">(a) Toothpaste (b) mouthwash (c) leave-on oral care products (d) other leave-on and rinse-off products</td><td colspan="1" rowspan="1">(a) 0.1% (b) 0.001% (c) 0.001% (d) 0.8%</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/></tr></tbody>
+</table>
+</Tabular>
+</ScheduleBody>
+</Schedule>
+</Schedules>
+<ExplanatoryNotes DocumentURI="http://www.legislation.gov.uk/uksi/2024/455/note/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/455/note">
+<Title>Explanatory Note</Title>
+<Comment>
+<Para>
+<Text>(This note is not part of the Regulations)</Text>
+</Para>
+</Comment>
+<P>
+<Text>These Regulations amend assimilated law, Regulation <Citation URI="http://www.legislation.gov.uk/european/regulation/2009/1223" id="c00004" Year="2009" Number="1223" Class="EuropeanUnionRegulation">(EC) No 1223/2009</Citation> (“<Term>the Cosmetics Regulation</Term>”) following advice from the Scientific Advisory Group on Chemical Safety on the safety of using butylated hydroxytoluene in cosmetic products.</Text>
+</P>
+<P>
+<Text>Regulation 2 and the Schedule to these Regulations amend a technical annex to the Cosmetics Regulation to restrict the use of butylated hydroxytoluene in cosmetic products.</Text>
+</P>
+<P>
+<Text>Regulation 3 provides for transitional arrangements for cosmetics products containing butylated hydroxytoluene and provides that where products were already placed on the market prior to 24th February 2025, they can continue to be made available on the market until 24th June 2025.</Text>
+</P>
+<P>
+<Text>A full impact assessment has not been produced for this instrument as no, or no significant, impact on the private, voluntary or business sectors is foreseen. An Explanatory Memorandum has been published alongside these Regulations and is available at 
+<ExternalLink Title="UK Legislation website" URI="http://www.legislation.gov.uk">www.legislation.gov.uk</ExternalLink>.</Text>
+</P>
+</ExplanatoryNotes>
+</Secondary><Footnotes><Footnote id="f00001">
+<FootnoteText>
+<Para>
+<Text>EUR 1223/2009 was incorporated into domestic law by virtue of section 3(1) of the European Union (Withdrawal) Act <Citation URI="http://www.legislation.gov.uk/id/ukpga/2018/16" id="c00005" Year="2018" Number="16" Class="UnitedKingdomPublicGeneralAct">2018 (c. 16)</Citation> with relevant amendments made by <Citation URI="http://www.legislation.gov.uk/id/uksi/2019/696" id="c00006" Year="2019" Number="696" Class="UnitedKingdomStatutoryInstrument">S.I. 2019/696</Citation>, <Citation URI="http://www.legislation.gov.uk/id/uksi/2022/659" id="c00007" Year="2022" Number="659" Class="UnitedKingdomStatutoryInstrument">2022/659</Citation> and <Citation URI="http://www.legislation.gov.uk/id/uksi/2023/764" id="c00008" Year="2023" Number="764" Class="UnitedKingdomStatutoryInstrument">S.I. 2023/764</Citation>.</Text>
+</Para>
+</FootnoteText>
+</Footnote></Footnotes></Legislation>

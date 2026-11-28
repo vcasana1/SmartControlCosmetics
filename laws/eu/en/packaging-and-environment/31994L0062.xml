@@ -1,0 +1,37 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/eudr/1994/62/adopted" IdURI="http://www.legislation.gov.uk/id/eudr/1994/62" NumberOfProvisions="0" SchemaVersion="1.0" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/eudr/1994/62/adopted</dc:identifier><dc:title>European Parliament and Council Directive 94/62/EC of 20 December 1994 on packaging and packaging waste</dc:title><dct:alternative>European Parliament and Council Directive 94/62/EC</dct:alternative><dc:language>en</dc:language><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2020-09-15</dc:modified>
+					
+					<atom:link rel="self" href="http://www.legislation.gov.uk/eudr/1994/62/adopted/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/eudr/1994/62/resources" title="More Resources"/>
+					
+					
+					
+					
+					
+					
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/date/euexitday" href="http://www.legislation.gov.uk/eudr/1994/62/adopted/2020-01-31" title="2020-01-31"/>					
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/eudr/1994/62/adopted/data.rdf" title="RDF/XML"/>
+					
+
+					<atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_adopted_en.pdf" type="application/pdf" title="Original PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_2003-11-20_en.pdf" type="application/pdf" title="Revised PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_2004-02-18_en.pdf" type="application/pdf" title="Revised PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_2005-04-05_en.pdf" type="application/pdf" title="Revised PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_2009-04-20_en.pdf" type="application/pdf" title="Revised PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_2013-02-28_en.pdf" type="application/pdf" title="Revised PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_2015-05-26_en.pdf" type="application/pdf" title="Revised PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_2018-07-04_en.pdf" type="application/pdf" title="Revised PDF"/>
+					
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eudr/1994/62/2005-04-05" title="2005-04-05"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eudr/1994/62/2009-04-20" title="2009-04-20"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eudr/1994/62/2013-02-28" title="2013-02-28"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eudr/1994/62/2015-05-26" title="2015-05-26"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eudr/1994/62/2018-07-04" title="2018-07-04"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eudr/1994/62" title="current"/>
+					
+					
+					<ukm:EUMetadata><ukm:DocumentClassification>
+         <ukm:DocumentCategory Value="euretained"/>
+         <ukm:DocumentMainType Value="EuropeanUnionDirective"/>
+         <ukm:DocumentStatus Value="final"/>
+      </ukm:DocumentClassification><ukm:Year Value="1994"/><ukm:Number Value="62"/></ukm:EUMetadata>
+					
+
+                    
+									 
+					<ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_adopted_en.pdf" Date="1994-12-20" Size="1382207"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_2003-11-20_en.pdf" Date="2003-11-20" Size="122187" Revised="2003-11-20"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_2004-02-18_en.pdf" Date="2004-02-18" Size="131201" Revised="2004-02-18"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_2005-04-05_en.pdf" Date="2005-04-05" Size="141959" Revised="2005-04-05"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_2009-04-20_en.pdf" Date="2009-04-20" Size="153169" Revised="2009-04-20"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_2013-02-28_en.pdf" Date="2013-02-28" Size="303220" Revised="2013-02-28"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_2015-05-26_en.pdf" Date="2015-05-26" Size="318417" Revised="2015-05-26"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1994/62/pdfs/eudr_19940062_2018-07-04_en.pdf" Date="2018-07-04" Size="730699" Revised="2018-07-04"/></ukm:Alternatives>
+					
+					
+				</ukm:Metadata></Legislation>

@@ -1,0 +1,31 @@
+# Smart Control of Cosmetics
+
+## Table of contents
+
+| Chapter | Title | Regulation (EC) No 1223/2009 |
+| --- | --- | --- |
+|  | Introduction | The PIF and the markets covered |
+| I | Scope, definitions | Articles 1–2 |
+| II | Safety, responsibility, free movement | Articles 3–9 |
+| III | Safety assessment, product information file, notification | Articles 10–13 |
+| IV | Restrictions for certain substances | Articles 14–17 |
+| V | Animal testing | Article 18 |
+| VI | Consumer information | Articles 19–21 |
+| VII | Market surveillance | Articles 22–24 |
+| VIII | Non-compliance, safeguard clause | Articles 25–28 |
+| IX | Administrative cooperation | Articles 29–30 |
+| X | Implementing measures, final provisions | Articles 31–40 |
+
+[Regulation (EC) No 1223/2009, official EU text](https://eur-lex.europa.eu/eli/reg/2009/1223/oj/eng)
+
+### Chapter III sections on the Product Information File
+
+| Article 11(2) | Section |
+| --- | --- |
+| (a) | Product description and identification |
+| (b) | Cosmetic product safety report, including Annex I Part A and Part B |
+| (c) | Manufacturing method and statement of compliance with good manufacturing practice |
+| (d) | Evidence supporting the claimed effects where warranted |
+| (e) | Animal testing data covered by the article |
+
+Chapter III also covers the duty to maintain and update the dossier, retention, access by competent authorities, language requirements, and the relationship between the PIF and product notification. Each chapter will identify the provisions and guidance relevant to EU law, Spain, the Netherlands, Great Britain and Northern Ireland.

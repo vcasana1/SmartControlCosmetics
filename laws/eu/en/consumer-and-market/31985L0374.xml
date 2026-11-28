@@ -1,0 +1,37 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/eudr/1985/374/adopted" IdURI="http://www.legislation.gov.uk/id/eudr/1985/374" NumberOfProvisions="0" SchemaVersion="1.0" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/eudr/1985/374/adopted</dc:identifier><dc:title>Council Directive 85/374/EEC of 25 July 1985 on the approximation of the laws, regulations and administrative provisions of the Member States concerning liability for defective products</dc:title><dct:alternative>Council Directive 85/374/EEC</dct:alternative><dc:language>en</dc:language><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2020-09-15</dc:modified>
+					
+					<atom:link rel="self" href="http://www.legislation.gov.uk/eudr/1985/374/adopted/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/eudr/1985/374/resources" title="More Resources"/>
+					
+					
+					
+					
+					
+					
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/date/euexitday" href="http://www.legislation.gov.uk/eudr/1985/374/adopted/2020-01-31" title="2020-01-31"/>					
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/eudr/1985/374/adopted/data.rdf" title="RDF/XML"/>
+					
+
+					<atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1985/374/pdfs/eudr_19850374_adopted_en.pdf" type="application/pdf" title="Original PDF"/><atom:link rel="alternate" href="http://www.legislation.gov.uk/eudr/1985/374/pdfs/eudr_19850374_1999-06-04_en.pdf" type="application/pdf" title="Revised PDF"/>
+					
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eudr/1985/374/1999-06-04" title="1999-06-04"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/eudr/1985/374" title="current"/>
+					
+					
+					<ukm:EUMetadata><ukm:DocumentClassification>
+         <ukm:DocumentCategory Value="euretained"/>
+         <ukm:DocumentMainType Value="EuropeanUnionDirective"/>
+         <ukm:DocumentStatus Value="final"/>
+      </ukm:DocumentClassification><ukm:Year Value="1985"/><ukm:Number Value="374"/></ukm:EUMetadata>
+					
+
+                    
+									 
+					<ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1985/374/pdfs/eudr_19850374_adopted_en.pdf" Date="1985-07-25" Size="583688"/><ukm:Alternative URI="http://www.legislation.gov.uk/eudr/1985/374/pdfs/eudr_19850374_1999-06-04_en.pdf" Date="1999-06-04" Size="152592" Revised="1999-06-04"/></ukm:Alternatives><ukm:CorrectionSlips><ukm:CorrectionSlip URI="http://www.legislation.gov.uk/eudr/1985/374/pdfs/eudrcs_19850374_en_001.pdf" Date="1988-11-12" Size="123665"/></ukm:CorrectionSlips>
+					
+					
+				</ukm:Metadata></Legislation>
