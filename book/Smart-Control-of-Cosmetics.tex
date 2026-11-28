@@ -1,0 +1,322 @@
+\documentclass[11pt,a4paper,oneside,openany]{book}
+\usepackage{libertinus}
+\usepackage[a4paper,inner=29mm,outer=29mm,top=25mm,bottom=24mm]{geometry}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{zref-user,zref-abspage}
+\usepackage[pagebackref,hypertexnames=true]{hyperref}
+\definecolor{ink}{HTML}{243041}
+\definecolor{lawblue}{HTML}{214878}
+\definecolor{rulegrey}{HTML}{C1C9D3}
+\hypersetup{colorlinks,linkcolor=lawblue,citecolor=lawblue,urlcolor=lawblue,
+  pdftitle={Smart Control of Cosmetics}}
+\renewcommand{\thechapter}{\Roman{chapter}}
+\renewcommand{\bibname}{Bibliography}
+\titleformat{\chapter}[display]{\normalfont\color{ink}}%
+  {\large\scshape\chaptertitlename\ \thechapter}{9pt}{\LARGE\bfseries}
+\titlespacing*{\chapter}{0pt}{18pt}{24pt}
+\renewcommand*{\backref}[1]{}
+\renewcommand*{\backrefsep}{, }
+\renewcommand*{\backreftwosep}{, }
+\renewcommand*{\backreflastsep}{, }
+\renewcommand*{\backrefalt}[4]{%
+  \ifnum#1>0\relax\space\emph{Cited in pg.}\ #2.\fi}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\headheight}{15pt}
+\setcounter{tocdepth}{0}
+\setlist{itemsep=3pt,topsep=4pt,leftmargin=*}
+\setlength{\emergencystretch}{1.5em}
+\fancypagestyle{running}{%
+  \fancyhf{}
+  \fancyhead[L]{\small\scshape Smart Control of Cosmetics}
+  \fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0.3pt}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\newenvironment{lawtext}{%
+   \begin{list}{}{\setlength{\leftmargin}{13pt}\setlength{\rightmargin}{13pt}}
+   \item\relax\color{lawblue}\itshape\small\raggedright
+}{\end{list}}
+\begin{document}
+\color{ink}
+\pagenumbering{roman}
+\thispagestyle{empty}
+\vspace*{47mm}
+{\color{lawblue}\rule{\linewidth}{0.55pt}\par}
+\vspace{9mm}
+{\Huge\rmfamily Smart Control of Cosmetics\par}
+\vspace{4mm}
+{\Large\itshape The Product Information File\par}
+\vspace{3mm}
+{\large European Union, Spain, the Netherlands and the United Kingdom\par}
+\vfill
+{\small Manuscript draft\par}
+\clearpage
+\hypertarget{book-contents}{}\tableofcontents
+\clearpage
+\pagenumbering{arabic}
+\pagestyle{running}
+
+\chapter*{Introduction}\label{book:introduction}\zlabel{book:introduction-physical}\addcontentsline{toc}{chapter}{Introduction}
+
+When a cosmetic product reaches the consumer, its label tells them what it contains, how to use it and what they can expect from it. The responsible person must be able to account for the decisions behind that label. Which formulation was assessed? How was it manufactured? What supports the safety conclusion and the effects claimed for the product? The Product Information File (PIF) brings together the evidence needed to answer those questions for the product actually placed on the market \cite{EuropeanParliamentCouncil2009}.
+
+\section*{What the file contains}
+
+Article 11 of the EU Cosmetics Regulation requires the responsible person to keep a PIF for a cosmetic product once it is placed on the market. In this context, \emph{placing on the market} means making the product available on the EU market for the first time. The file must be updated as necessary and retained for ten years from the date the last batch was placed on the market. The responsible person must make it readily accessible to the competent authority, electronically or in another format, at the responsible person's address indicated on the label \cite{EuropeanParliamentCouncil2009}.
+
+Article 11(2) identifies five parts of the file \cite{EuropeanParliamentCouncil2009}.
+
+\begin{enumerate}
+\item A description that clearly identifies the cosmetic product covered by the file.
+\item The Cosmetic Product Safety Report (CPSR).
+\item A description of the manufacturing method and a statement of compliance with good manufacturing practice.
+\item Evidence of the claimed effect where the product's nature or effect warrants it.
+\item Data on any animal testing covered by the provision, including testing undertaken to meet requirements in third countries.
+\end{enumerate}
+
+Annex I divides the CPSR into Part A, which records the safety information, and Part B, which records the safety assessment and its reasoning. The PIF holds that report alongside the other evidence listed above. Article 13 sets out a separate duty to notify prescribed information before placing the product on the market \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport}.
+
+\section*{The markets covered}
+
+The book uses the EU Cosmetics Regulation as its starting point. It then examines the rules that apply when a business supplies a product in Spain, the Netherlands or the United Kingdom. The UK discussion covers Great Britain and Northern Ireland separately. Great Britain applies its assimilated and amended version of the cosmetics regulation. In Northern Ireland, the EU Cosmetics Regulation applies under the Windsor Framework. The two UK routes can therefore differ in matters such as product notification and ingredient restrictions \cite{OPSS2026}.
+
+Language illustrates why the place of supply and the place where the file is held both matter. Spain requires Spanish for the PIF information held in its territory and for specified label particulars on products supplied to end users in Spain. The authority may accept specialised scientific documentation in French or English and can require Spanish where it has doubts about how to assess that information. The Netherlands accepts Dutch or English for the PIF and requires Dutch for specified label particulars. In Great Britain, the PIF must be in English \cite{Spain2018,Netherlands2011,GreatBritain2026}.
+
+\section*{How the rules meet in one product}
+
+Consider a body lotion whose fragrance is replaced while the product name and marketing claims stay the same. The responsible person needs to establish which batches use the new formulation and check whether the existing safety assessment and supporting data still cover it. The change may affect the ingredient list, fragrance allergen declarations or the relevance of evidence for a claim. It can also require a review of the information already notified. Recording which version of the formula was assessed, which label accompanied each version and when each version was first supplied helps trace those decisions to the batches concerned \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance}.
+
+The claims review extends to how buyers encounter the product. A website or advertisement can make a claim even when it is absent from the label. The EU common criteria require the wording of cosmetic claims to match the evidence for the effects claimed. General consumer protection and advertising rules also apply where relevant, including rules on misleading practices \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013Claims,EuropeanParliamentCouncil2005}.
+
+Supplier records bring in another set of questions. The scope of chemical regulation depends on the substance or mixture and the activity. For example, EU CLP exempts finished cosmetic products intended for the final user, while ingredients and mixtures supplied for manufacture can fall within CLP. Relevant REACH restrictions must be checked for the intended use. ECHA provides guidance and access to chemical information. An International Fragrance Association (IFRA) conformity certificate records a supplier's declaration for a specified use of a fragrance mixture. The finished product still requires its own cosmetic safety assessment under the applicable law \cite{EuropeanParliamentCouncil2008,EuropeanParliamentCouncil2006,ECHA2026,IFRA2026}.
+
+\section*{How to use this book}
+
+The chapters that follow use the ten chapters of the EU Cosmetics Regulation in their published order. Chapter III explains how to build and maintain the PIF. The other chapters explain the decisions that supply its evidence, from establishing the product's legal classification and identifying the responsible person to checking ingredients, substantiating claims and responding to market surveillance. The book is written for the people who make those decisions or supply information for them, including manufacturers, importers, responsible persons, safety assessors, regulatory teams and distributors. \hyperlink{book-contents}{Table of contents}
+
+When reading a provision, identify the market, the product and the relevant date together. An amending act can specify one date for first placing a product on the market and a later date until which existing stock may continue to be supplied. The source collection gives the publication and version for each archived text and identifies regulator guidance and industry standards by their status. That record allows readers to trace a requirement back to its legal source and check which version applies to their product \cite{SmartControlCosmetics2026Archive,SmartControlCosmetics2026Guidance}.
+
+\chapter{Scope, definitions}
+
+\section*{The text of the Regulation}
+
+The provisions below reproduce the English text of Regulation (EC) No 1223/2009 as consolidated on 18.05.2026. Editorial amendment markers and display spacing have been omitted. The spelling in the consolidation is retained \cite{EuropeanParliamentCouncil2009}.
+
+\begin{lawtext}
+\needspace{4\baselineskip}
+\textbf{Article 1}
+
+\textbf{Scope and objective}
+
+This Regulation establishes rules to be complied with by any cosmetic product made available on the market, in order to ensure the functioning of the internal market and a high level of protection of human health.
+
+\needspace{4\baselineskip}
+\textbf{Article 2}
+
+\textbf{Definitions}
+
+1. For the purposes of this Regulation, the following definitions shall apply:
+
+(a) ‘cosmetic product’ means any substance or mixture intended to be placed in contact with the external parts of the human body (epidermis, hair system, nails, lips and external genital organs) or with the teeth and the mucous membranes of the oral cavity with a view exclusively or mainly to cleaning them, perfuming them, changing their appearance, protecting them, keeping them in good condition or correcting body odours;
+
+(b) ‘substance’ means a chemical element and its compounds in the natural state or obtained by any manufacturing process, including any additive necessary to preserve its stability and any impurity deriving from the process used but excluding any solvent which may be separated without affecting the stability of the substance or changing its composition;
+
+(c) ‘mixture’ means a mixture or solution composed of two or more substances;
+
+(d) ‘manufacturer’ means any natural or legal person who manufactures a cosmetic product or has such a product designed or manufactured, and markets that cosmetic product under his name or trademark;
+
+(e) ‘distributor’ means any natural or legal person in the supply chain, other than the manufacturer or the importer, who makes a cosmetic product available on the Community market;
+
+(f) ‘end user’ means either a consumer or professional using the cosmetic product;
+
+(g) ‘making available on the market’ means any supply of a cosmetic product for distribution, consumption or use on the Community market in the course of a commercial activity, whether in return for payment or free of charge;
+
+(h) ‘placing on the market’ means the first making available of a cosmetic product on the Community market;
+
+(i) ‘importer’ means any natural or legal person established within the Community, who places a cosmetic product from a third country on the Community market;
+
+(j) ‘harmonised standard’ means a standard adopted by one of the European standardisation bodies listed in Annex I to Directive 98/34/EC of the European Parliament and of the Council of 22 June 1998 laying down a procedure for the provision of information in the field of technical standards and regulations and of rules on information society services (1) on the basis of a request made by the Commission in accordance with Article 6 of that Directive;
+
+(k) ‘nanomaterial’ means an insoluble or biopersistant and intentionally manufactured material with one or more external dimensions, or an internal structure, on the scale from 1 to 100 nm;
+
+(l) ‘preservatives’ means substances which are exclusively or mainly intended to inhibit the development of micro-organisms in the cosmetic product;
+
+(m) ‘colorants’ means substances which are exclusively or mainly intended to colour the cosmetic product, the body as a whole or certain parts thereof, by absorption or reflection of visible light; in addition, precursors of oxidative hair colorants shall be deemed colorants;
+
+(n) ‘UV-filters’ means substances which are exclusively or mainly intended to protect the skin against certain UV radiation by absorbing, reflecting or scattering UV radiation;
+
+(o) ‘undesirable effect’ means an adverse reaction for human health attributable to the normal or reasonably foreseeable use of a cosmetic product;
+
+(p) ‘serious undesirable effect’ means an undesirable effect which results in temporary or permanent functional incapacity, disability, hospitalisation, congenital anomalies or an immediate vital risk or death;
+
+(q) ‘withdrawal’ means any measure aimed at preventing the making available on the market of a cosmetic product in the supply chain;
+
+(r) ‘recall’ means any measure aimed at achieving the return of a cosmetic product that has already been made available to the end user;
+
+(s) ‘frame formulation’ means a formulation which lists the category or function of ingredients and their maximum concentration in the cosmetic product or gives relevant quantitative and qualitative information whenever a cosmetic product is not covered or only partially covered by such a formulation. The Commission shall provide indications for the establishment of the frame formulation and adapt them regularly to technical and scientific progress.
+
+2. For the purposes of point (a) of paragraph 1, a substance or mixture intended to be ingested, inhaled, injected or implanted into the human body shall not be considered to be a cosmetic product.
+
+3. In view of the various definitions of nanomaterials published by different bodies and the constant technical and scientific developments in the field of nanotechnologies, the Commission shall adjust and adapt point (k) of paragraph 1 to technical and scientific progress and to definitions subsequently agreed at international level. That measure, designed to amend non-essential elements of this Regulation, shall be adopted in accordance with the regulatory procedure with scrutiny referred to in Article 32(3).
+
+4. The Commission may, at the request of a Member State or on its own initiative, adopt the necessary measures to determine whether or not a specific product or group of products falls within the definition ‘cosmetic product’. Those measures shall be adopted in accordance with the regulatory procedure referred to in Article 32(2).
+
+(1) OJ L 204, 21.7.1998, p. 37.
+\end{lawtext}
+
+Source for the reproduced provisions \cite{EuropeanParliamentCouncil2009}.
+
+\section{Article 1 and the scope of the Regulation}
+
+Start with the product as it will be supplied. Article 1 connects two questions. Does the product satisfy the definition in Article 2, and is it made available on the market? The first determines whether the cosmetics rules are the right product regime. The second defines the commercial setting in which those rules operate. A cosmetic product may be supplied to the public or reserved for professionals. Article 2 includes both kinds of users. Article 1 identifies the two purposes of the Regulation as the functioning of the internal market and a high level of protection of human health \cite{EuropeanParliamentCouncil2009}.
+
+Classification precedes the Product Information File. An operator needs a documented basis for reaching it before investing in the safety assessment, designing the label or notifying a product as a cosmetic. A working classification record should identify the formulation or article, the use intended by the supplier, the exact site and method of application, what the label and advertising say, and the market in which the product will be supplied. The Regulation calls for a product-by-product assessment that takes account of all its characteristics. The Working Group on Cosmetic Products illustrates that assessment in its borderline manual. The manual is a collection of regulatory practice and expressly describes its views as non-binding \cite{EuropeanParliamentCouncil2009,WorkingGroupCosmeticProducts2025}.
+
+\section{Article 2(1)(a) and (2) — Is the product a cosmetic?}
+
+The Court of Justice has identified three cumulative criteria. Examine them separately and record the evidence for each. An appearance-related claim alone cannot establish that a product is a cosmetic \cite{Colena2015}.
+
+\begin{enumerate}
+\item \textbf{What the product is.} The product must be a substance or a mixture. Where a pack contains a formula and an applicator, identify the element being classified. The formula and the applicator may require separate analysis. Finished articles such as artificial nails and false eyelashes raise a different question from any adhesive, eyeliner or other preparation supplied for use with them \cite{EuropeanParliamentCouncil2009,WorkingGroupCosmeticProducts2025,Colena2015}.
+\item \textbf{Where it is intended to act by contact.} The allowed sites are those listed in Article 2(1)(a). For example, the lips, teeth and oral mucosa are listed. The surface of the eye is not listed. A product supplied for application to the skin around the eyes presents a different site-of-contact question from a lens worn on the cornea \cite{EuropeanParliamentCouncil2009,Colena2015}.
+\item \textbf{Why it is used.} At least one of the listed cosmetic purposes must be exclusive or predominant. Consider the intended use as a whole, including the composition, the target body site, directions, surrounding graphics and claims on the package or website. For a product with more than one purpose, assess which purpose predominates and whether another legal regime applies. The Working Group's examples illustrate why similar-looking products can fall under different regimes \cite{EuropeanParliamentCouncil2009,WorkingGroupCosmeticProducts2025}.
+\end{enumerate}
+
+Article 2(2) excludes substances and mixtures intended to be ingested, inhaled, injected or implanted. Intended administration is the point to establish. A mouth rinse used on the teeth or oral mucosa and then spat out may meet the contact criterion. A preparation intended to be swallowed cannot qualify on the strength of an oral-care claim. For a skin spray, document external application as directed and examine foreseeable inhalation as a safety question. Take account of the delivery system and the way the product is presented. A preparation presented for inhalation falls within Article 2(2), and a vial or ampoule alone does not determine the route \cite{EuropeanParliamentCouncil2009,WorkingGroupCosmeticProducts2025}.
+
+\section{Boundaries with other product regimes}
+
+\subsection*{Medicines}
+
+The EU medicinal-products code distinguishes a medicine by presentation from a medicine by function. In the first case, examine whether the product is presented as treating or preventing disease. In the second, assess the intended use and the relevant pharmacological, immunological or metabolic action, or use in making a medical diagnosis. Article 2(2) of Directive 2001/83/EC gives the medicinal-products code priority where, after considering all the product's characteristics, the product may fall within both the medicinal-product definition and another EU product regime \cite{EuropeanParliamentCouncil2001}.
+
+The eyelash-serum case \emph{M2Beauté Cosmetics} shows why product presentation and function both deserve attention. The Court addressed the use of scientifically grounded evidence about a structural analogue and the significance of a direct or indirect beneficial effect on health when assessing a medicine by function. It left the product-specific assessment to the competent authority under the criteria in the ruling. In \emph{Kreussler}, a dispute involving a mouth rinse, the Court examined the meaning of pharmacological action and the need to consider the product as a whole. Together, the cases show why a category name, an ingredient name or a change in appearance cannot settle a medicinal classification on its own \cite{EuropeanParliamentCouncil2001,M2Beaute2022,Kreussler2012}.
+
+\subsection*{Medical devices and products without a medical purpose}
+
+In \emph{Colena}, the Court found that decorative, non-corrective contact lenses were outside the cosmetics definition. The lenses were articles, were worn on the cornea, and were intended to change the appearance of a site outside the list in Article 2(1)(a). The description on the packaging did not bring them into the cosmetics regime. When applying that judgment today, check the separate framework in the Medical Devices Regulation (MDR). Annex XVI includes contact lenses and certain other products without an intended medical purpose. Common specifications for the relevant groups and the Medical Device Coordination Group's qualification guidance give further detail \cite{Colena2015,EuropeanParliamentCouncil2017,EuropeanCommission2022AnnexXVI,MDCG2023}.
+
+A product described as a facial filler illustrates the importance of the route. A topical preparation intended mainly to change the appearance of the skin may qualify as a cosmetic if it meets the three criteria. An injectable preparation falls outside cosmetics under Article 2(2). Classification under the MDR or another regime then depends on the product's purpose and characteristics. Annex XVI includes certain filling products introduced by injection or other means. The fact that the intended result is aesthetic does not itself settle either classification \cite{EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2017,EuropeanCommission2022AnnexXVI,MDCG2023}.
+
+\subsection*{Biocidal products}
+
+For a hand gel, compare the purpose of cleaning skin with that of disinfecting it. A preparation whose principal purpose is ordinary skin cleansing can qualify as a cosmetic. A product predominantly presented to disinfect skin or control harmful organisms calls for assessment under the Biocidal Products Regulation. Check the claims as consumers will see them, including images and emphasis, alongside presentation, composition and instructions. The Commission's hand-product guidance addresses this distinction. Under the Biocidal Products Regulation, disinfectants applied to skin or scalp for human hygiene are covered by product type 1. A preservative used to control growth within a cosmetic formulation serves a different purpose from a claim to disinfect the user's skin \cite{EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2012Biocides,EuropeanCommission2020}.
+
+\section{Article 2(1)(b)–(i) — Materials, operators and market events}
+
+The distinction between a substance and a mixture supplies the first element of the cosmetic-product definition. Article 2(1)(b) includes certain stabilising additives and process impurities in the description of a substance. A mixture contains two or more substances. These definitions address product classification and materials. Ingredient labelling has its own provision in Article 19(1)(g), which Chapter VI examines \cite{EuropeanParliamentCouncil2009}.
+
+The manufacturer definition covers a person who makes the cosmetic or has it designed or made and then markets it under that person's name or mark. A brand owner can therefore fall within that definition when production is contracted out. An importer is established in the Union and places a cosmetic from a third country on the Union market. A distributor makes the product available in the supply chain and is distinct from the manufacturer and importer in Article 2's definition. Analyse the roles for the particular product and supply route. Chapter II examines when these operators become, designate or act as the responsible person under Article 4 \cite{EuropeanParliamentCouncil2009}.
+
+Making a product available covers commercial supply for distribution, consumption or use, including supply free of charge. Placing on the market is the first making available. A cosmetic sample supplied as part of a commercial promotion can therefore fall within scope even when the recipient pays nothing. Later supply of the same unit remains making available. The European Commission's \emph{Blue Guide} explains why placing on the market is assessed for the individual product and when a supply can occur without physical handover. For an offer online or by other distance sales, Article 6 of Regulation (EU) 2019/1020 also addresses offers targeted at end users in the Union \cite{EuropeanParliamentCouncil2009,EuropeanCommission2022BlueGuide,EuropeanParliamentCouncil2019}.
+
+For example, a non-EU brand may sell a moisturiser to an EU importer, who then supplies a wholesaler and retailers. Identify the event that first makes the relevant units available on the EU market and which later transfers constitute distribution. Record the batches and dates with the transaction evidence. The distinction matters when recording the date of last placement for the ten-year PIF retention period under Article 11, and when checking placing-on-the-market and sell-through dates in ingredient amendments \cite{EuropeanParliamentCouncil2009,EuropeanCommission2022BlueGuide}.
+
+\section{Article 2(1)(j)–(s) — Terms used in later chapters}
+
+\textbf{Harmonised standard (j).} This identifies the status of a standard developed at the Commission's request within the European standardisation framework. For compliance work, verify the scope and the applicable Official Journal reference. Article 8(2) connects published harmonised standards with the presumption of compliance with good manufacturing practice \cite{EuropeanParliamentCouncil2009,EuropeanCommission2022BlueGuide}.
+
+\textbf{Nanomaterial (k).} Apply the cosmetic-specific definition, which includes the intention to manufacture the material, its insolubility or biopersistence, and the specified dimensions or internal structure. Article 2(3) provides a procedure to update the definition. The Commission's 2022 Recommendation contains a general definition for policy and legislation where used. A determination under that Recommendation alone does not establish the result under Article 2(1)(k). Record the definition, the material information and any uncertainty that the safety assessor must resolve \cite{EuropeanParliamentCouncil2009,EuropeanCommission2022Nanomaterial}.
+
+\textbf{Preservatives, colorants and UV-filters (l)–(n).} The definitions turn on the exclusive or main intended function. Identify whether the substance is intended to inhibit microbial growth in the product, to produce colour through the specified interaction with visible light, or to protect the skin against certain ultraviolet radiation. The provision expressly includes precursors of oxidative hair colorants. Ingredient classification feeds into the checks under Article 14 and the corresponding annexes, which Chapter IV covers \cite{EuropeanParliamentCouncil2009}.
+
+\textbf{Undesirable and serious undesirable effects (o)–(p).} An undesirable effect concerns an adverse reaction attributable to normal or reasonably foreseeable use. Seriousness depends on the outcomes specified in the Regulation, including hospitalisation, incapacity and the other listed consequences. Record enough detail for the responsible person to assess attribution and seriousness. Chapter VII deals with the reporting duties in Article 23 \cite{EuropeanParliamentCouncil2009}.
+
+\textbf{Withdrawal and recall (q)–(r).} Withdrawal aims to prevent further availability in the supply chain. Recall aims to obtain the return of product already made available to an end user. In a single case the facts may justify measures at both stages. Records should identify affected units, their distribution and which measures correspond to each stage \cite{EuropeanParliamentCouncil2009}.
+
+\textbf{Frame formulation (s).} A frame formulation represents ingredient functions or categories and maximum concentrations, or supplies the qualitative and quantitative information needed where the product is wholly or partly outside such a formulation. Article 13(1)(h) links this information to prompt and appropriate medical treatment. Chapter III will relate the notification information to the product-specific composition and safety evidence \cite{EuropeanParliamentCouncil2009}.
+
+\textbf{Commission determination under Article 2(4).} The Commission may adopt measures determining whether a specified product or group meets the definition, either on its own initiative or following a Member State request. When a borderline question affects a formulation or launch decision, check for an applicable measure as well as any interpretive guidance. A working-group example and a measure adopted under Article 2(4) have different legal status \cite{EuropeanParliamentCouncil2009,WorkingGroupCosmeticProducts2025}.
+
+\section{Applying the scope test in Spain, the Netherlands and the UK}
+
+\textbf{Spain.} Apply the EU cosmetics definition and then check the national provisions affecting classification or supply. Spain also recognises a national category of \emph{productos de cuidado personal} under Real Decreto Legislativo 1/2015. It covers qualifying substances or mixtures intended for hygiene, aesthetics or control of ectoparasites, outside the legal categories of medicines, medical devices, cosmetics and biocides. Whether a particular product qualifies requires an assessment of its intended purpose and characteristics. AEMPS sets out the national category and authorisation pathway in its guidance \cite{EuropeanParliamentCouncil2009,Spain2018,Spain2015,AEMPS2026}.
+
+\textbf{The Netherlands.} The national \emph{Warenwetbesluit cosmetische producten 2011} operates alongside Regulation (EC) No 1223/2009. It identifies provisions subject to national enforcement and specifies dossier and labelling languages. The NVWA describes the practical responsibilities of manufacturers, importers and distributors. A Dutch classification record should identify the EU definition and separately record the national provisions that affect the product and its documentation \cite{EuropeanParliamentCouncil2009,Netherlands2011,NVWA2026}.
+
+\textbf{Great Britain.} Use Articles 1–2 of the revised GB legislation for supplies to England, Scotland and Wales. Check the GB definitions and territorial amendments directly, especially for the market and importer terms. When a presentation or claimed function raises a medicinal classification question, the Medicines and Healthcare products Regulatory Agency publishes borderline guidance for the UK market \cite{OPSS2026,GreatBritain2026,MHRA2026}.
+
+\textbf{Northern Ireland.} Apply the EU Cosmetics Regulation under the Windsor Framework and check the OPSS guide for the route into or within Northern Ireland. Where the borderline analysis points to another sector, check the legislation applicable to that sector in Northern Ireland. Applicability of the cosmetics regime does not determine the territorial operation of every other product regime \cite{EuropeanParliamentCouncil2009,OPSS2026,JointCommittee2023}.
+
+\section{Recording the conclusion}
+
+A useful classification note identifies the product version and market, states how each of the three criteria is met, records the intended application and checks the exclusions in Article 2(2). It cites the instruments, judgments or guidance that resolve any competing classification. For a borderline case, preserve the actual wording of claims, the instructions and the evidence used to assess the ingredients' intended functions. Record the date and the person responsible for the decision. Changes in formulation, presentation, application or distribution can alter the analysis. Once the product is classified as a cosmetic, Chapter II takes up the corresponding safety and responsibility obligations \cite{EuropeanParliamentCouncil2009,WorkingGroupCosmeticProducts2025,Colena2015}.
+
+\clearpage\phantomsection\addcontentsline{toc}{chapter}{Bibliography}
+\begingroup\interlinepenalty=10000
+\begin{thebibliography}{99}
+\bibitem{EuropeanParliamentCouncil2009} European Parliament and Council. Regulation (EC) No 1223/2009 of 30 November 2009 on cosmetic products (recast). \emph{Off J Eur Union}. L 342, 22 December 2009. \href{https://eur-lex.europa.eu/eli/reg/2009/1223/oj/eng}{Official Journal text} · \href{https://eur-lex.europa.eu/eli/reg/2009/1223/2026-05-18/eng}{Consolidated text of 18.05.2026}
+
+\bibitem{EuropeanCommission2013SafetyReport} European Commission. Commission Implementing Decision 2013/674/EU of 25 November 2013 on guidelines for Annex I to Regulation (EC) No 1223/2009. \emph{Off J Eur Union}. L 315, 26 November 2013. \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX\%3A32013D0674}{Official Journal text}
+
+\bibitem{OPSS2026} Office for Product Safety and Standards. \emph{Cosmetic Products Enforcement Regulations 2013}. [Internet]. GOV.UK. [updated 29.06.2026, accessed 28.11.2026]. \href{https://www.gov.uk/government/publications/cosmetic-products-enforcement-regulations-2013}{Publication page} · \href{https://www.gov.uk/government/publications/cosmetic-products-enforcement-regulations-2013/regulation-20091223-and-the-cosmetic-products-enforcement-regulations-2013-great-britain}{Great Britain guide} · \href{https://www.gov.uk/government/publications/cosmetic-products-enforcement-regulations-2013/regulation-20091223-and-the-cosmetic-products-enforcement-regulations-2013-northern-ireland}{Northern Ireland guide}
+
+\bibitem{Spain2018} Spain. \emph{Real Decreto 85/2018, de 23 de febrero, por el que se regulan los productos cosméticos}. \emph{Boletín Oficial del Estado}, 27 February 2018, BOE-A-2018-2693. \href{https://www.boe.es/buscar/act.php?id=BOE-A-2018-2693\#a6}{Consolidated text, Article 6}
+
+\bibitem{Netherlands2011} Netherlands. \emph{Warenwetbesluit cosmetische producten 2011}, 7 March 2011. \emph{Staatsblad} 2011, 137. \href{https://zoek.officielebekendmakingen.nl/stb-2011-137.html}{Official publication} · \href{https://wetten.overheid.nl/BWBR0029746/2014-03-01\#Artikel3}{Consolidated text, Article 3}
+
+\bibitem{GreatBritain2026} United Kingdom. Regulation (EC) No 1223/2009 on cosmetic products, as amended for Great Britain. The National Archives, legislation.gov.uk. \href{https://www.legislation.gov.uk/eur/2009/1223/article/11}{Article 11} · \href{https://www.legislation.gov.uk/eur/2009/1223/2026-08-15}{Revised text of 15.08.2026}
+
+\bibitem{EuropeanCommission2023Fragrance} European Commission. Commission Regulation (EU) 2023/1545 of 26 July 2023 on labelling fragrance allergens in cosmetic products. \emph{Off J Eur Union}. L 188, 27 July 2023. \href{https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng}{Official Journal text} · \href{https://eur-lex.europa.eu/eli/reg/2023/1545/corrigendum/2025-11-07/oj/eng}{Corrigendum published 11.11.2025}
+
+\bibitem{EuropeanCommission2013Claims} European Commission. Commission Regulation (EU) No 655/2013 of 10 July 2013 on common criteria for substantiating cosmetic claims. \emph{Off J Eur Union}. L 190, 11 July 2013. \href{https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng}{Official Journal text}
+
+\bibitem{EuropeanParliamentCouncil2005} European Parliament and Council. Directive 2005/29/EC of 11 May 2005 on unfair business-to-consumer commercial practices in the internal market. \emph{Off J Eur Union}. L 149, 11 June 2005. \href{https://eur-lex.europa.eu/eli/dir/2005/29/2026-09-27/eng}{Consolidated text of 27.09.2026}
+
+\bibitem{EuropeanParliamentCouncil2008} European Parliament and Council. Regulation (EC) No 1272/2008 of 16 December 2008 on classification, labelling and packaging of substances and mixtures. \emph{Off J Eur Union}. L 353, 31 December 2008. \href{https://eur-lex.europa.eu/eli/reg/2008/1272/2026-07-01/eng}{Consolidated text of 01.07.2026} · \href{https://eur-lex.europa.eu/eli/reg/2026/2382/oj/eng}{Subsequent defence-readiness amendment (EU) 2026/2382}
+
+\bibitem{EuropeanParliamentCouncil2006} European Parliament and Council. Regulation (EC) No 1907/2006 of 18 December 2006 concerning the registration, evaluation, authorisation and restriction of chemicals (REACH) and establishing the European Chemicals Agency. \emph{Off J Eur Union}. L 396, 30 December 2006. \href{https://eur-lex.europa.eu/eli/reg/2006/1907/2026-06-22/eng}{Consolidated text of 22.06.2026} · \href{https://eur-lex.europa.eu/eli/reg/2026/2382/oj/eng}{Subsequent defence-readiness amendment (EU) 2026/2382}
+
+\bibitem{ECHA2026} European Chemicals Agency (ECHA). \emph{Guidance on the Application of the CLP Criteria}. Series overview, version 1.0, and Part 1, General Principles for Classification and Labelling, version 5.0. November 2024. [Internet, accessed 28.11.2026]. \href{https://doi.org/10.2823/1704764}{Overview, doi:10.2823/1704764} · \href{https://doi.org/10.2823/9933798}{Part 1, doi:10.2823/9933798}
+
+\bibitem{IFRA2026} International Fragrance Association (IFRA). \emph{Using the Standards}. [Internet]. [accessed 28.11.2026]. \href{https://ifrafragrance.org/using-the-standards}{IFRA guidance}
+
+\bibitem{SmartControlCosmetics2026Archive} \emph{Smart Control of Cosmetics}. 2026. Index of archived legislative and regulatory texts, including language, publisher, version and checksum. \href{https://github.com/vcasana1/SmartControlCosmetics/blob/main/laws/INDEX.tsv}{Legal-source index}
+
+\bibitem{SmartControlCosmetics2026Guidance} \emph{Smart Control of Cosmetics}. 2026. Companion directory of regulator guidance, registers and industry standards cited or collected for the book. \href{https://github.com/vcasana1/SmartControlCosmetics/blob/main/laws/REFERENCES.md}{Regulator and standards references}
+
+\bibitem{WorkingGroupCosmeticProducts2025} Working Group on Cosmetic Products, Sub-Group on Borderline Products. \emph{Manual on the scope of application of the Cosmetics Regulation (EC) No 1223/2009, Article 2(1)(a)}. Version 5.5. June 2025. [Internet, accessed 28.11.2026]. \href{https://webgate.ec.europa.eu/circabc-ewpp/d/d/workspace/SpacesStore/95fd87e4-5ded-4921-958c-75ff482b3d4c/download}{Publisher PDF}
+
+\bibitem{Colena2015} Court of Justice of the European Union. \emph{Colena AG v Karnevalservice Bastian GmbH}. Judgment of 03.09.2015, C-321/14, ECLI:EU:C:2015:540, paras 15–27. \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX\%3A62014CJ0321}{Judgment}
+
+\bibitem{EuropeanParliamentCouncil2001} European Parliament and Council. Directive 2001/83/EC of 06.11.2001 on the Community code relating to medicinal products for human use. \emph{Off J Eur Union}. L 311, 28.11.2001. Arts 1 and 2. \href{https://eur-lex.europa.eu/eli/dir/2001/83/2025-01-01/eng}{Consolidated text of 01.01.2025}
+
+\bibitem{M2Beaute2022} Court of Justice of the European Union. \emph{M2Beauté Cosmetics GmbH v Bundesrepublik Deutschland}. Judgment of 13.10.2022, C-616/20, ECLI:EU:C:2022:781. \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX\%3A62020CJ0616}{Judgment}
+
+\bibitem{Kreussler2012} Court of Justice of the European Union. \emph{Chemische Fabrik Kreussler \& Co. GmbH v Sunstar Deutschland GmbH}. Judgment of 06.09.2012, C-308/11, ECLI:EU:C:2012:548. \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX\%3A62011CJ0308}{Judgment}
+
+\bibitem{EuropeanParliamentCouncil2017} European Parliament and Council. Regulation (EU) 2017/745 of 05.04.2017 on medical devices. \emph{Off J Eur Union}. L 117, 05.05.2017. Art 1 and Annex XVI. \href{https://eur-lex.europa.eu/eli/reg/2017/745/2026-07-19/eng}{Consolidated text of 19.07.2026}
+
+\bibitem{EuropeanCommission2022AnnexXVI} European Commission. Commission Implementing Regulation (EU) 2022/2346 of 01.12.2022 laying down common specifications for the products without an intended medical purpose listed in Annex XVI to Regulation (EU) 2017/745. \emph{Off J Eur Union}. L 311, 02.12.2022. \href{https://eur-lex.europa.eu/eli/reg\_impl/2022/2346/2023-06-22/eng}{Consolidated text of 22.06.2023}
+
+\bibitem{MDCG2023} Medical Device Coordination Group. \emph{Guidance on qualification and classification of Annex XVI products}. MDCG 2023-5. December 2023. [Internet, accessed 28.11.2026]. \href{https://health.ec.europa.eu/system/files/2023-12/mdcg\_2023-5\_en.pdf}{Publisher PDF}
+
+\bibitem{EuropeanParliamentCouncil2012Biocides} European Parliament and Council. Regulation (EU) No 528/2012 of 22.05.2012 concerning the making available on the market and use of biocidal products. \emph{Off J Eur Union}. L 167, 27.06.2012. Arts 2–3 and Annex V. \href{https://eur-lex.europa.eu/eli/reg/2012/528/2026-08-19/eng}{Consolidated text of 19.08.2026} · \href{https://eur-lex.europa.eu/eli/reg/2026/2382/oj/eng}{Subsequent defence-readiness amendment (EU) 2026/2382}
+
+\bibitem{EuropeanCommission2020} European Commission. \emph{Guidance on the applicable legislation for leave-on hand cleaners and hand disinfectants (gel, solution, etc.)}. Ares(2020)1816975, 30.03.2020. [Internet, accessed 28.11.2026]. \href{https://ec.europa.eu/docsroom/documents/40523/attachments/2/translations/en/renditions/pdf}{Publisher PDF}
+
+\bibitem{EuropeanCommission2022BlueGuide} European Commission. \emph{The Blue Guide on the implementation of EU product rules 2022}. Commission notice 2022/C 247/01. \emph{Off J Eur Union}. C 247, 29.06.2022. Sections 2.2–2.4 and 4.1.2. \href{https://eur-lex.europa.eu/eli/2022/C247/01/oj/eng}{Official Journal text} · \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ\%3AC\_202690070}{Corrigendum of 24.09.2026}
+
+\bibitem{EuropeanParliamentCouncil2019} European Parliament and Council. Regulation (EU) 2019/1020 of 20.06.2019 on market surveillance and compliance of products. \emph{Off J Eur Union}. L 169, 25.06.2019. Art 6 and Annex I. \href{https://eur-lex.europa.eu/eli/reg/2019/1020/2026-08-12/eng}{Consolidated text of 12.08.2026}
+
+\bibitem{EuropeanCommission2022Nanomaterial} European Commission. Commission Recommendation of 10.06.2022 on the definition of nanomaterial, 2022/C 229/01. \emph{Off J Eur Union}. C 229, 14.06.2022. \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ\%3AJOC\_2022\_229\_R\_0001}{Official Journal text}
+
+\bibitem{Spain2015} Spain. \emph{Real Decreto Legislativo 1/2015, de 24 de julio}, texto refundido de la Ley de garantías y uso racional de los medicamentos y productos sanitarios. \emph{Boletín Oficial del Estado}. BOE-A-2015-8343, 25.07.2015. Art 2. \href{https://www.boe.es/buscar/act.php?id=BOE-A-2015-8343\#a2}{Consolidated text, last update published 31.07.2026}
+
+\bibitem{AEMPS2026} Agencia Española de Medicamentos y Productos Sanitarios. \emph{Preguntas y respuestas sobre productos de cuidado personal} [Internet]. [Accessed 28.11.2026]. \href{https://www.aemps.gob.es/biocidas-y-cuidado-personal/productos-de-cuidado-personal/preguntas-y-respuestas-sobre-productos-de-cuidado-personal/}{AEMPS website}
+
+\bibitem{NVWA2026} Nederlandse Voedsel- en Warenautoriteit. \emph{EU-regels voor cosmetica} [Internet]. [Accessed 28.11.2026]. \href{https://www.nvwa.nl/onderwerpen/productveiligheid/cosmetica/eu-regels}{NVWA website}
+
+\bibitem{MHRA2026} Medicines and Healthcare products Regulatory Agency. \emph{Borderline products: how to tell if your product is a medicine} [Internet]. GOV.UK. [Updated 02.07.2026, accessed 28.11.2026]. \href{https://www.gov.uk/guidance/borderline-products-how-to-tell-if-your-product-is-a-medicine}{MHRA guidance}
+
+\bibitem{JointCommittee2023} EU–UK Joint Committee. Decision No 1/2023 of 24.03.2023 laying down arrangements relating to the Windsor Framework [2023/819]. \emph{Off J Eur Union}. L 102, 17.04.2023. \href{https://eur-lex.europa.eu/eli/dec/2023/819/oj/eng}{Official Journal text}
+
+\end{thebibliography}
+\endgroup
+\end{document}

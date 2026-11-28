@@ -5,7 +5,7 @@
 | Chapter | Title | Regulation (EC) No 1223/2009 |
 | --- | --- | --- |
 |  | [Introduction](INTRODUCTION.md) | The PIF and the markets covered |
-| I | Scope, definitions | Articles 1–2 |
+| I | [Scope, definitions](CHAPTER-I.md) | Articles 1–2 |
 | II | Safety, responsibility, free movement | Articles 3–9 |
 | III | Safety assessment, product information file, notification | Articles 10–13 |
 | IV | Restrictions for certain substances | Articles 14–17 |
@@ -15,8 +15,9 @@
 | VIII | Non-compliance, safeguard clause | Articles 25–28 |
 | IX | Administrative cooperation | Articles 29–30 |
 | X | Implementing measures, final provisions | Articles 31–40 |
+|  | [Bibliography](BIBLIOGRAPHY.md) | References and cited-page links |
 
-[Regulation (EC) No 1223/2009, official EU text](https://eur-lex.europa.eu/eli/reg/2009/1223/oj/eng)
+Chapter titles and article ranges follow the EU Cosmetics Regulation [[1]](BIBLIOGRAPHY.md#ref-1).
 
 ### Chapter III sections on the Product Information File
 

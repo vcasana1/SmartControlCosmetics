@@ -18,3 +18,7 @@ Start with the [archived-text index](laws/INDEX.tsv), the [regulator and standar
 Read the [Introduction](book/INTRODUCTION.md) for the purpose of the PIF, the markets covered and an example of how a formulation change can affect the file.
 
 The [table of contents](book/CONTENTS.md) follows Chapters I–X of Regulation (EC) No 1223/2009 after the Introduction. Chapter III contains the detailed treatment of the five components of the PIF under Article 11(2). Annex I supplies the structure for the cosmetic product safety report within that chapter.
+
+The current manuscript contains the Introduction, [Chapter I](book/CHAPTER-I.md) and the final [Bibliography](book/BIBLIOGRAPHY.md). The [paginated PDF](output/pdf/Smart-Control-of-Cosmetics.pdf) presents the legal text in blue italics and links each bibliography entry back to the pages that cite it. The [LaTeX source](book/Smart-Control-of-Cosmetics.tex) is a complete document.
+
+To regenerate the LaTeX source, PDF and cited-page links after a manuscript edit, run `python3 book/build_book.py` with XeLaTeX and `latexmk` installed.

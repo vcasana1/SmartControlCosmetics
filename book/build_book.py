@@ -1,0 +1,259 @@
+#!/usr/bin/env python3
+"""Build the LaTeX book and refresh the bibliography's cited-page links."""
+
+from collections import defaultdict
+from pathlib import Path
+import re
+import shutil
+import subprocess
+from tempfile import TemporaryDirectory
+
+BOOK = Path(__file__).resolve().parent
+ROOT = BOOK.parent
+TEX = BOOK / 'Smart-Control-of-Cosmetics.tex'
+PDF = ROOT / 'output' / 'pdf' / 'Smart-Control-of-Cosmetics.pdf'
+BIBLIOGRAPHY = BOOK / 'BIBLIOGRAPHY.md'
+CITE = re.compile(r'\[\[(\d+)\]\]\(BIBLIOGRAPHY\.md#ref-\1\)')
+REFERENCE = re.compile(r'^(\d+)\. <a id="ref-\1" name="ref-\1"></a>(.+)$', re.M)
+PAGE_SUFFIX = re.compile(r' (?=\*Cited in pg\.\*).*$', re.M)
+PUBLIC_REPOSITORY = 'https://github.com/vcasana1/SmartControlCosmetics/blob/main/'
+CITATION_KEYS = [
+    'EuropeanParliamentCouncil2009', 'EuropeanCommission2013SafetyReport',
+    'OPSS2026', 'Spain2018', 'Netherlands2011', 'GreatBritain2026',
+    'EuropeanCommission2023Fragrance', 'EuropeanCommission2013Claims',
+    'EuropeanParliamentCouncil2005', 'EuropeanParliamentCouncil2008',
+    'EuropeanParliamentCouncil2006', 'ECHA2026', 'IFRA2026',
+    'SmartControlCosmetics2026Archive', 'SmartControlCosmetics2026Guidance',
+    'WorkingGroupCosmeticProducts2025', 'Colena2015', 'EuropeanParliamentCouncil2001',
+    'M2Beaute2022', 'Kreussler2012', 'EuropeanParliamentCouncil2017',
+    'EuropeanCommission2022AnnexXVI', 'MDCG2023', 'EuropeanParliamentCouncil2012Biocides',
+    'EuropeanCommission2020', 'EuropeanCommission2022BlueGuide',
+    'EuropeanParliamentCouncil2019', 'EuropeanCommission2022Nanomaterial',
+    'Spain2015', 'AEMPS2026', 'NVWA2026', 'MHRA2026', 'JointCommittee2023',
+]
+ESCAPES = str.maketrans({
+    '\\': r'\textbackslash{}', '&': r'\&', '%': r'\%', '$': r'\$',
+    '#': r'\#', '_': r'\_', '{': r'\{', '}': r'\}',
+    '~': r'\textasciitilde{}', '^': r'\textasciicircum{}',
+})
+INLINE = re.compile(
+    r'\[\[\d+\]\]\(BIBLIOGRAPHY\.md#ref-\d+\)'
+    r'(?: \[\[\d+\]\]\(BIBLIOGRAPHY\.md#ref-\d+\))*'
+    r'|\[([^\[\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*|\*([^*]+)\*'
+)
+
+PREAMBLE = r'''
+\documentclass[11pt,a4paper,oneside,openany]{book}
+\usepackage{libertinus}
+\usepackage[a4paper,inner=29mm,outer=29mm,top=25mm,bottom=24mm]{geometry}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{zref-user,zref-abspage}
+\usepackage[pagebackref,hypertexnames=true]{hyperref}
+\definecolor{ink}{HTML}{243041}
+\definecolor{lawblue}{HTML}{214878}
+\definecolor{rulegrey}{HTML}{C1C9D3}
+\hypersetup{colorlinks,linkcolor=lawblue,citecolor=lawblue,urlcolor=lawblue,
+  pdftitle={Smart Control of Cosmetics}}
+\renewcommand{\thechapter}{\Roman{chapter}}
+\renewcommand{\bibname}{Bibliography}
+\titleformat{\chapter}[display]{\normalfont\color{ink}}%
+  {\large\scshape\chaptertitlename\ \thechapter}{9pt}{\LARGE\bfseries}
+\titlespacing*{\chapter}{0pt}{18pt}{24pt}
+\renewcommand*{\backref}[1]{}
+\renewcommand*{\backrefsep}{, }
+\renewcommand*{\backreftwosep}{, }
+\renewcommand*{\backreflastsep}{, }
+\renewcommand*{\backrefalt}[4]{%
+  \ifnum#1>0\relax\space\emph{Cited in pg.}\ #2.\fi}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\headheight}{15pt}
+\setcounter{tocdepth}{0}
+\setlist{itemsep=3pt,topsep=4pt,leftmargin=*}
+\setlength{\emergencystretch}{1.5em}
+\fancypagestyle{running}{%
+  \fancyhf{}
+  \fancyhead[L]{\small\scshape Smart Control of Cosmetics}
+  \fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0.3pt}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\newenvironment{lawtext}{%
+   \begin{list}{}{\setlength{\leftmargin}{13pt}\setlength{\rightmargin}{13pt}}
+   \item\relax\color{lawblue}\itshape\small\raggedright
+}{\end{list}}
+\begin{document}
+\color{ink}
+\pagenumbering{roman}
+\thispagestyle{empty}
+\vspace*{47mm}
+{\color{lawblue}\rule{\linewidth}{0.55pt}\par}
+\vspace{9mm}
+{\Huge\rmfamily Smart Control of Cosmetics\par}
+\vspace{4mm}
+{\Large\itshape The Product Information File\par}
+\vspace{3mm}
+{\large European Union, Spain, the Netherlands and the United Kingdom\par}
+\vfill
+{\small Manuscript draft\par}
+\clearpage
+\tableofcontents
+\clearpage
+\pagenumbering{arabic}
+\pagestyle{running}
+'''
+
+
+def citation_key(number):
+    return CITATION_KEYS[int(number) - 1]
+
+
+def inline(text, source):
+    pieces = []
+    position = 0
+    for match in INLINE.finditer(text):
+        pieces.append(text[position:match.start()].translate(ESCAPES))
+        citations = CITE.findall(match[0])
+        if citations:
+            keys = ','.join(citation_key(number) for number in citations)
+            pieces.append(r'\cite{' + keys + '}')
+        elif match[1]:
+            label, url = match[1], match[2]
+            if url == 'CONTENTS.md':
+                pieces.append(r'\hyperlink{book-contents}{' + label.translate(ESCAPES) + '}')
+            else:
+                if not url.startswith(('https://', 'http://')):
+                    url = PUBLIC_REPOSITORY + (source.parent / url).resolve().relative_to(ROOT).as_posix()
+                pieces.append(r'\href{' + url.translate(ESCAPES) + '}{' + label.translate(ESCAPES) + '}')
+        elif match[3]:
+            pieces.append(r'\textbf{' + match[3].translate(ESCAPES) + '}')
+        else:
+            pieces.append(r'\emph{' + match[4].translate(ESCAPES) + '}')
+        position = match.end()
+    pieces.append(text[position:].translate(ESCAPES))
+    return ''.join(pieces)
+
+
+def manuscript_paths():
+    links = re.findall(r'^\|[^|]*\|\s*\[[^\]]+\]\(([^/()]+\.md)\)', (BOOK / 'CONTENTS.md').read_text(), re.M)
+    return [BOOK / name for name in links if name != BIBLIOGRAPHY.name]
+
+
+def legal_block(block, source):
+    chunks = []
+    for line in block.splitlines():
+        text = line.removeprefix('>').strip()
+        if text.startswith('**Article '):
+            chunks.append(r'\needspace{4\baselineskip}')
+        chunks.append(inline(text, source))
+    return '\n'.join(chunks)
+
+
+def chapter(source):
+    text = source.read_text()
+    chunks = []
+    for block in re.split(r'\n\n+', text.strip()):
+        if block.startswith('# '):
+            title = block[2:]
+            numbered = re.fullmatch(r'Chapter [IVXLCDM]+\. (.+)', title)
+            if numbered:
+                chunks.append(r'\chapter{' + named_title(numbered[1], source) + '}')
+            else:
+                title = named_title(title, source)
+                chunks.append(r'\chapter*{' + title + r'}\label{book:introduction}\zlabel{book:introduction-physical}\addcontentsline{toc}{chapter}{' + title + '}')
+        elif block.startswith(('## ', '### ')):
+            marker, title = block.split(' ', 1)
+            numbered = re.fullmatch(r'[IVXLCDM]+\.\d+\. (.+)', title)
+            level = 'section' if len(marker) == 2 else 'subsection'
+            star = '' if numbered else '*'
+            title = named_title(numbered[1] if numbered else title, source)
+            chunks.append('\\' + level + star + '{' + title + '}')
+        elif block.startswith('>'):
+            chunks.append(r'\begin{lawtext}' + '\n' + legal_block(block, source) + '\n' + r'\end{lawtext}')
+        elif re.match(r'^(?:\d+\. |[-*] )', block):
+            env = 'enumerate' if block[0].isdigit() else 'itemize'
+            items = re.split(r'(?:^|\n)(?:\d+\. |[-*] )', block)[1:]
+            chunks.append('\\begin{' + env + '}\n' + '\n'.join(
+                r'\item ' + inline(item, source) for item in items) + '\n\\end{' + env + '}')
+        else:
+            chunks.append(inline(block, source))
+    return '\n\n'.join(chunks)
+
+
+def named_title(text, source):
+    return inline(text.replace(' · ', ' — '), source)
+
+
+def entries():
+    return REFERENCE.findall(PAGE_SUFFIX.sub('', BIBLIOGRAPHY.read_text()))
+
+
+def build_tex(paths, references):
+    written = '\n\n'.join(chapter(path) for path in paths)
+    definition = '\n\n'.join(
+        r'\bibitem{' + citation_key(number) + '} ' + inline(item, BIBLIOGRAPHY)
+        for number, item in references
+    )
+    configured = PREAMBLE.replace(r'\tableofcontents', r'\hypertarget{book-contents}{}\tableofcontents')
+    appendix = (r'\clearpage\phantomsection\addcontentsline{toc}{chapter}{Bibliography}'
+                + '\n' + r'\begingroup\interlinepenalty=10000')
+    return configured.strip() + '\n\n' + written + '\n\n' + appendix + '\n' + (
+        r'\begin{thebibliography}{99}' + '\n' + definition + '\n\n' +
+        r'\end{thebibliography}' + '\n' + r'\endgroup' + '\n' + r'\end{document}' + '\n'
+    )
+
+
+def refresh_bibliography(references, backlinks, prefix_pages):
+    current = PAGE_SUFFIX.sub('', BIBLIOGRAPHY.read_text())
+    link = '../' + PDF.relative_to(ROOT).as_posix()
+    for number, item in references:
+        pages = sorted(backlinks[citation_key(number)])
+        if not pages:
+            raise ValueError(f'Reference {number} has no cited page')
+        locations = ', '.join(f'[{page}]({link}#page={prefix_pages + page})' for page in pages)
+        current = current.replace(item, f'{item} *Cited in pg.* {locations}.', 1)
+    BIBLIOGRAPHY.write_text(current)
+
+
+def main():
+    paths = manuscript_paths()
+    references = entries()
+    citation_order = list(dict.fromkeys(n for path in paths for n in CITE.findall(path.read_text())))
+    if citation_order != [n for n, _ in references] or len(references) != len(CITATION_KEYS):
+        raise ValueError('The bibliography must list all citations in first-use order')
+    TEX.write_text(build_tex(paths, references))
+    with TemporaryDirectory(prefix='smart-control-book-') as temporary:
+        build = Path(temporary)
+        command = ['latexmk', '-xelatex', '-interaction=nonstopmode', '-halt-on-error',
+                   f'-outdir={build}', str(TEX)]
+        run = subprocess.run(command, cwd=BOOK, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+        if run.returncode:
+            raise RuntimeError(run.stdout[-7000:])
+        brf = (build / TEX.with_suffix('.brf').name).read_text()
+        backlinks = defaultdict(set)
+        for keys, page in re.findall(r'\\backcite\s*\{([^}]+)\}\{\{(\d+)\}', brf):
+            for key in keys.split(','):
+                backlinks[key].add(int(page))
+        labels = (build / TEX.with_suffix('.aux').name).read_text()
+        intro = re.search(r'\\newlabel\{book:introduction\}\{\{[^}]*\}\{(\d+)\}', labels)
+        if intro is None:
+            raise ValueError('Introduction page label missing from LaTeX output')
+        intro_page = int(intro[1])
+        if intro_page != 1:
+            raise ValueError('Book numbering must start on the Introduction')
+        physical = re.search(r'\\zref@newlabel\{book:introduction-physical\}\{.*?\\abspage\{(\d+)\}', labels)
+        if physical is None:
+            raise ValueError('Introduction physical page missing from LaTeX output')
+        PDF.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(build / PDF.name, PDF)
+        refresh_bibliography(references, backlinks, prefix_pages=int(physical[1]) - intro_page)
+        print(f'Built {PDF.name} with cited-page links for {len(references)} references')
+
+
+if __name__ == '__main__':
+    main()
