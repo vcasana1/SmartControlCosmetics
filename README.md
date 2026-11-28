@@ -15,4 +15,6 @@ Start with the [archived-text index](laws/INDEX.tsv), the [regulator and standar
 
 ## Book
 
+Read the [Introduction](book/INTRODUCTION.md) for the purpose of the PIF, the markets covered and an example of how a formulation change can affect the file.
+
 The [table of contents](book/CONTENTS.md) follows Chapters I–X of Regulation (EC) No 1223/2009 after the Introduction. Chapter III contains the detailed treatment of the five components of the PIF under Article 11(2). Annex I supplies the structure for the cosmetic product safety report within that chapter.

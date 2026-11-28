@@ -4,7 +4,7 @@
 
 | Chapter | Title | Regulation (EC) No 1223/2009 |
 | --- | --- | --- |
-|  | Introduction | The PIF and the markets covered |
+|  | [Introduction](INTRODUCTION.md) | The PIF and the markets covered |
 | I | Scope, definitions | Articles 1–2 |
 | II | Safety, responsibility, free movement | Articles 3–9 |
 | III | Safety assessment, product information file, notification | Articles 10–13 |
