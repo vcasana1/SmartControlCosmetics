@@ -51,8 +51,9 @@ CITATION_KEYS = [
     'EuropeanParliamentCouncil2016GDPR', 'UnitedKingdom2013Enforcement', 'EuropeanCommission2024SafetyGate',
     'EuropeanCommission2024RecallTemplate', 'OPSS2026BusinessNotifications', 'OPSS2026MicellarRecall',
     'EuropeanCommissionICSMS', 'EuropeanParliamentCouncil2011Comitology', 'EuropeanCommissionCosmeticsContacts',
-    'EuropeanCommission2019AlternativesReport', 'EuropeanParliamentCouncil2012Standardisation', 'UnitedKingdom2021DesignatedCosmeticsStandards',
-    'Spain2015CosmeticsPenalties', 'NetherlandsCosmeticsFines', 'Council1976CosmeticsDirective',
+    'SpanishDutch2026AuthorityContacts', 'EuropeanCommission2019AlternativesReport', 'EuropeanParliamentCouncil2012Standardisation',
+    'UnitedKingdom2021DesignatedCosmeticsStandards', 'Spain2015CosmeticsPenalties', 'NetherlandsCosmeticsFines',
+    'Council1976CosmeticsDirective',
 ]
 ESCAPES = str.maketrans({
     '\\': r'\textbackslash{}', '&': r'\&', '%': r'\%', '$': r'\$',

@@ -15,6 +15,12 @@ The REACH collection includes the full Official Journal republication correcting
 
 The [Commission cosmetovigilance collection](https://single-market-economy.ec.europa.eu/sectors/cosmetics/market-surveillance_en) is archived, together with the Commission reporting guidelines, Forms A and C, and the instructions for Forms A and C from official national authorities. The downloadable national SUE contact list, Form B and the Form B instructions remained unavailable on 29.11.2026. The collection links to those documents.
 
-The [Commission cosmetics overview](https://single-market-economy.ec.europa.eu/sectors/cosmetics_en#contacts) is archived. Its separate download for the Article 34 directory of competent authorities and poison centres did not resolve on 29.11.2026. The book links to the overview and to the relevant national authorities.
-
 GitHub's secret scanner rejected two UK legislative XML files containing publisher-generated reference identifiers. The archive contains the official printer PDFs for S.I. 2019/758 and S.I. 2009/2824, with the revised text available from the publisher links in the index. Other affected UK XML snapshots have repository-local technical identifiers. The legislative and editorial text nodes were checked against the original XML and are unchanged. The index retains the original download link and checksum for each adapted file.
+
+### Article 34 directory of competent authorities and poison centres
+
+On **29.11.2026** the [Commission cosmetics page](https://single-market-economy.ec.europa.eu/sectors/cosmetics_en#contacts) loaded and still linked to [DocsRoom record 64695](https://ec.europa.eu/docsroom/documents/64695). That address issued an HTTP 301 redirect to CIRCABC, which redirected the request with HTTP 307 to a temporary unavailability page. The final HTTP 200 response contained that error page. The native and PDF attachments led to the same outcome.
+
+The [archived Commission metadata](eu/en/cosmetics/administration/EC-Article34-DocsRoom-64695-metadata.json) identify the English workbook `2025-02-04 List of competent authorities and poison centres.xlsx` and record public release on **11.02.2025**. The Excel and PDF files could not be retrieved. The metadata are also available in the [archived DocsRoom response](https://web.archive.org/web/20251228104820id_/https://ec.europa.eu/docsroom/documents/64695).
+
+Use the [AEMPS cosmetics market contacts](https://www.aemps.gob.es/cosmeticos/control-del-mercado/puntos-de-contacto/) and the [INTCF toxicology directory](https://www.mjusticia.gob.es/BUSCADIR/ServletControlador?apartado=buscadorToxicologicos&lang=es_es) for Spain, and the [NVWA cosmetics page](https://www.nvwa.nl/onderwerpen/productveiligheid/cosmetica) and the [NVIC contact page](https://www.nvic.umcutrecht.nl/nvic/nl/contact) for the Netherlands.
