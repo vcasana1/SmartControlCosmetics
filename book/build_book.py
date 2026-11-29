@@ -13,7 +13,9 @@ ROOT = BOOK.parent
 TEX = BOOK / 'Smart-Control-of-Cosmetics.tex'
 PDF = ROOT / 'output' / 'pdf' / 'Smart-Control-of-Cosmetics.pdf'
 BIBLIOGRAPHY = BOOK / 'BIBLIOGRAPHY.md'
+COMMISSION_APPENDIX = 'APPENDIX-COMMISSION-DOCUMENTS.md'
 CITE = re.compile(r'\[\[(\d+)\]\]\(BIBLIOGRAPHY\.md#ref-\1\)')
+FACSIMILE = re.compile(r'\[PDF facsimile · ([^\]]+)\]\(([^()]+\.pdf)\)')
 REFERENCE = re.compile(r'^(\d+)\. <a id="ref-\1" name="ref-\1"></a>(.+)$', re.M)
 PAGE_SUFFIX = re.compile(r' (?=\*Cited in pg\.\*).*$', re.M)
 PUBLIC_REPOSITORY = 'https://github.com/vcasana1/SmartControlCosmetics/blob/main/'
@@ -85,6 +87,12 @@ CITATION_KEYS = [
     'CommissionTopicSccsregister',
     'CommissionTopicOecdtest',
     'CommissionTopicMethodvolume',
+    'EuropeanCommissionNaturalOrganic2012',
+    'EuropeanCommissionToothWhitening2011',
+    'EuropeanCommissionFragranceConsultation2014',
+    'ICCRPreservativesFAQ2016',
+    'EuropeanCommissionProfessionalUse2005',
+    'EuropeanCommissionPeriodAfterOpening2004',
 ]
 ESCAPES = str.maketrans({
     '\\': r'\textbackslash{}', '&': r'\&', '%': r'\%', '$': r'\$',
@@ -109,6 +117,7 @@ PREAMBLE = r'''
 \usepackage{fancyhdr}
 \usepackage{titlesec}
 \usepackage{zref-user,zref-abspage}
+\usepackage{pdfpages}
 \usepackage[pagebackref,hypertexnames=true]{hyperref}
 \definecolor{ink}{HTML}{243041}
 \definecolor{lawblue}{HTML}{214878}
@@ -144,6 +153,12 @@ PREAMBLE = r'''
   \fancyfoot[C]{\small\thepage}
   \renewcommand{\headrulewidth}{0.3pt}}
 \fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\newcommand{\facsimilecredit}{}
+\fancypagestyle{sourcefacsimile}{%
+  \fancyhf{}
+  \fancyfoot[L]{\small\facsimilecredit}
+  \fancyfoot[R]{\small\thepage}
   \renewcommand{\headrulewidth}{0pt}}
 \newenvironment{lawtext}{%
    \begin{list}{}{\setlength{\leftmargin}{13pt}\setlength{\rightmargin}{13pt}}
@@ -188,6 +203,8 @@ def inline(text, source):
             label, url = match[1], match[2]
             if url == 'CONTENTS.md':
                 pieces.append(r'\hyperlink{book-contents}{' + label.translate(ESCAPES) + '}')
+            elif url == COMMISSION_APPENDIX:
+                pieces.append(r'\hyperref[book:commission-documents]{' + label.translate(ESCAPES) + '}')
             else:
                 if not url.startswith(('https://', 'http://')):
                     url = PUBLIC_REPOSITORY + (source.parent / url).resolve().relative_to(ROOT).as_posix()
@@ -229,7 +246,20 @@ def chapter(source):
                 chunks.append(r'\chapter{' + named_title(numbered[1], source) + '}')
             else:
                 title = named_title(title, source)
-                chunks.append(r'\chapter*{' + title + r'}\label{book:introduction}\zlabel{book:introduction-physical}\addcontentsline{toc}{chapter}{' + title + '}')
+                label = {
+                    'INTRODUCTION.md': r'\label{book:introduction}\zlabel{book:introduction-physical}',
+                    COMMISSION_APPENDIX: r'\label{book:commission-documents}',
+                }[source.name]
+                chunks.append(r'\chapter*{' + title + '}' + label +
+                              r'\addcontentsline{toc}{chapter}{' + title + '}')
+        elif source.name == COMMISSION_APPENDIX and (facsimile := FACSIMILE.fullmatch(block)):
+            caption, file = facsimile.groups()
+            document = (BOOK / file).resolve()
+            if not document.is_relative_to(ROOT / 'laws') or not document.is_file():
+                raise ValueError(f'Invalid appendix facsimile: {file}')
+            chunks.append(r'\begingroup\renewcommand{\facsimilecredit}{' + caption.translate(ESCAPES) + '}'
+                          r'\includepdf[pages=-,scale=0.89,pagecommand={\thispagestyle{sourcefacsimile}}]{'
+                          + file.translate(ESCAPES) + r'}\endgroup')
         elif block.startswith(('## ', '### ')):
             marker, title = block.split(' ', 1)
             numbered = re.fullmatch(r'[IVXLCDM]+\.\d+\. (.+)', title)

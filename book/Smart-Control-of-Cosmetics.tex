@@ -9,6 +9,7 @@
 \usepackage{fancyhdr}
 \usepackage{titlesec}
 \usepackage{zref-user,zref-abspage}
+\usepackage{pdfpages}
 \usepackage[pagebackref,hypertexnames=true]{hyperref}
 \definecolor{ink}{HTML}{243041}
 \definecolor{lawblue}{HTML}{214878}
@@ -44,6 +45,12 @@
   \fancyfoot[C]{\small\thepage}
   \renewcommand{\headrulewidth}{0.3pt}}
 \fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\newcommand{\facsimilecredit}{}
+\fancypagestyle{sourcefacsimile}{%
+  \fancyhf{}
+  \fancyfoot[L]{\small\facsimilecredit}
+  \fancyfoot[R]{\small\thepage}
   \renewcommand{\headrulewidth}{0pt}}
 \newenvironment{lawtext}{%
    \begin{list}{}{\setlength{\leftmargin}{13pt}\setlength{\rightmargin}{13pt}}
@@ -2227,7 +2234,7 @@ Start with the product as sold and actually used. Record its purpose, presentati
 \item \textbf{Preservation and product classification.} Establish the role of the preservative in the formulation, verify the microbiological protection and examine the finished product's purpose and presentation. Chapters XVIII and XIX cover these questions.
 \end{itemize}
 
-Consumer-facing terms can create separate evidence needs. For example, a natural or organic claim belongs in the Article 20 claims assessment and may also engage general consumer law. A private certification may provide evidence for a defined claim. Check what the scheme covers and which version of the formulation was certified. The Commission overview also links historical notes on tooth whitening, professional-use restrictions and period after opening. Trace current obligations to Articles 3 and 19 and the relevant annex entry. Chapter XX explains how to record the current legal basis and its transition dates. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013Claims,WorkingGroupCosmeticClaims2017,CommissionTopicOverviewguides}
+Consumer-facing terms can create separate evidence needs. For example, a natural or organic claim belongs in the Article 20 claims assessment and may also engage general consumer law. A private certification may provide evidence for a defined claim. Check what the scheme covers and which version of the formulation was certified. The Commission overview also links historical notes on tooth whitening, professional-use restrictions and period after opening. Trace current obligations to Articles 3 and 19 and the relevant annex entry. Chapter XX explains how to record the current legal basis and its transition dates. The \hyperref[book:commission-documents]{appendix of European Commission source documents} reproduces the seven items in the portal’s informative documents list. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013Claims,WorkingGroupCosmeticClaims2017,CommissionTopicOverviewguides}
 
 \needspace{5\baselineskip}
 
@@ -2479,13 +2486,139 @@ The Publications Office volume on methods of analysis collects methods developed
 
 If an impurity report shows a result below the reporting limit, verify that the limit is low enough to support the legal and safety decision. Check that the tested matrix and batch match the product, and that extraction and recovery address the substance in that matrix. Retain the original report, the specification and the assessor's reasoning. If the substantiated result applies only to a previous supplier grade, evaluate equivalence or obtain new data. Annex I Part B should state how the evidence supports the residual exposure and safety conclusion. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,SCCS2023}
 
+\chapter*{Appendix — European Commission source documents}\label{book:commission-documents}\addcontentsline{toc}{chapter}{Appendix — European Commission source documents}
+
+This appendix reproduces the seven items listed under “Informative documents” on the European Commission cosmetics portal. PDF sources are reproduced in their original page layout. The consultation appears in a transcription of the historical web page, with its headings, footnotes and document links. The archived originals remain accessible through the bibliography. Historical guidance and the consultation materials should be read in their original regulatory context. \cite{CommissionTopicTopics}
+
+\needspace{5\baselineskip}
+
+\section*{Sources and editions}
+
+\begin{enumerate}
+\item \textbf{Guidelines on the cosmetic product safety report.} European Commission, Implementing Decision 2013/674/EU of 25.11.2013. English Official Journal edition, L 315, 26.11.2013, pp. 82–105. The reproduction includes the decision, Annex, appendix to the Annex and footnotes. \cite{EuropeanCommission2013SafetyReport}
+\item \textbf{Natural and organic cosmetics.} European Commission clarification, 2012. The archived native English file is from DocsRoom document 13179. \cite{EuropeanCommissionNaturalOrganic2012}
+\item \textbf{Tooth whitening products.} European Commission, Directorate-General for Communication, \emph{Midday Express}, 20.09.2011. The capture reproduces the original one-page briefing PDF. \cite{EuropeanCommissionToothWhitening2011}
+\item \textbf{Fragrance allergens consultation.} European Commission, 13.02.2014–14.05.2014. The original consultation page, including the results section and footnotes visible in the capture, was archived on 18.10.2015. The page links accompanying documents. Those links are reproduced with the page. The English summary is separately available in the archive. \cite{EuropeanCommissionFragranceConsultation2014}
+\item \textbf{Preservatives in cosmetics.} ICCR Working Group on Cosmetic Product Preservation, English FAQ as distributed by the Commission, Ares(2016)646265, 05.02.2016, DocsRoom document 15281. Reproduced for non-commercial use. Source: ICCR, \href{http://www.iccr-cosmetics.org}{http://www.iccr-cosmetics.org}. \cite{ICCRPreservativesFAQ2016}
+\item \textbf{Restriction to professional use.} European Commission working group guidance, version 1.0, December 2005. The original English file was recovered from the Commission’s former cosmetics site. The portal identifies the guidance under DocsRoom document 22681. \cite{EuropeanCommissionProfessionalUse2005}
+\item \textbf{Period of time after opening.} European Commission working document 04/ENTR/COS/28, revised text adopted 19.04.2004. The English native file was recovered from DocsRoom document 22682. \cite{EuropeanCommissionPeriodAfterOpening2004}
+\end{enumerate}
+
+European Commission material is attributed to the named institution and publication. \href{https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng}{Commission rules on reuse}.
+
+\begingroup\renewcommand{\facsimilecredit}{1. European Commission · Official Journal L 315, 26.11.2013}\includepdf[pages=-,scale=0.89,pagecommand={\thispagestyle{sourcefacsimile}}]{../laws/eu/en/cosmetics/32013D0674.pdf}\endgroup
+
+\begingroup\renewcommand{\facsimilecredit}{2. European Commission · Natural and organic cosmetics, 2012}\includepdf[pages=-,scale=0.89,pagecommand={\thispagestyle{sourcefacsimile}}]{../laws/eu/en/cosmetics/commission-topics/cosmetic-products-specific-topics/EC-natural-organic-harmonised-standard-2012.pdf}\endgroup
+
+\begingroup\renewcommand{\facsimilecredit}{3. European Commission · Midday Express, 20.09.2011}\includepdf[pages=-,scale=0.89,pagecommand={\thispagestyle{sourcefacsimile}}]{../laws/eu/en/cosmetics/commission-topics/cosmetic-products-specific-topics/EC-tooth-whitening-2011.pdf}\endgroup
+
+\needspace{5\baselineskip}
+
+\section*{4. Public consultation on fragrance allergens}
+
+Source: European Commission. English page as captured on 18.10.2015. \cite{EuropeanCommissionFragranceConsultation2014}
+
+\begin{lawtext}
+\textbf{Title}
+
+Public consultation on fragrance allergens in the framework of Regulation (EC) No. 1223/2009 of the European Parliament and of the Council on cosmetic products
+
+\textbf{Target group}
+
+Any interested parties, including authorities of the Member States, manufacturers of cosmetic products, producers of the substances concerned and relevant industry and consumers associations.
+
+\textbf{Period of consultation: From 13.2.2014 to 14.5.2014}
+
+\textbf{Background}
+
+Regulation (EC) No. 1223/2009 on cosmetic products ('Cosmetics Regulation')[1] provides that perfume, aromatic compositions and their raw materials shall be referred to in the list of ingredients on the packaging as 'parfum' or 'aroma'[2] . However, 26 fragrance allergens listed in Annex III of the Cosmetics Regulation shall be mentioned in the list of ingredients in addition to the term 'parfum' or 'aroma', if their concentration exceeds 0.001\% in leave-on products and 0.01\% in rinse-off products[3] . Moreover, Annex II lists substances which are prohibited in cosmetic products, including some fragrance allergens.
+
+In June 2012, the Scientific Committee on Consumer Safety ('SCCS') adopted a new opinion on fragrance allergens in cosmetic products[4] . The opinion covered contact allergens (respiratory allergens were excluded).
+
+In that opinion the SCCS:
+
+1) Updated the list of fragrance allergens that the consumer should be made aware of when they are present in cosmetic products, while confirming that the 26 fragrance allergens currently regulated for individual labelling are still of concern.
+
+The SCCS also indicated that substances known to be transformed, through air oxidation (prehaptens) or/and bioactivation (prohaptens), into allergens which are more potent than the parent substance should be treated as equivalent to those allergens.
+
+2) Identified, among fragrance allergens established in humans, 12 chemicals and 8 natural extracts of special concern as each of them gave rise to at least 100 reported cases of contact sensitisation. For these substances, a maximum limit of concentration in the cosmetic product should be fixed. In addition, the consumer should be informed of their presence in the cosmetic product.
+
+3) Indicated that three fragrance allergens: 3 and 4-(4-Hydroxy-4-methylpentyl) cyclohex-3-ene-1-carbaldehyde (HICC), atranol and chloroatranol (the two latter being components of oak moss and tree moss extracts) should not be present in cosmetics.
+
+Following the 2012 opinion of the SCCS, the Member States and other stakeholders were consulted at the meetings of the Standing Committee on Cosmetic Products and of the Working Group organised throughout 2013. The Commission's services took their views into account in drafting the present document.
+
+In view of the SCCS opinion, there are several areas in which further scientific work is needed. One of them is the refinement of the dermal sensitization Quantitative Risk Assessment ('QRA'), which would allow for more precise determination of concentration limits for fragrance allergens and thus better protection of non-sensitised consumers against allergies. The industry is currently working on the issue in the framework of the IDEA project and the Commission is regularly informed on the progress of this scientific work.
+
+In addition, in the areas where the SCCS opinion already provides sufficient basis, the Commission's services propose to amend the Cosmetics Regulation in order to ensure adequate consumer information and to protect the consumer against the strongest allergens.
+
+\textbf{Proposed modifications to the Cosmetics Regulation}
+
+The services of the European Commission propose to:1) Amend Annex III to the Cosmetics Regulation ('List of substances which cosmetic products must not contain except subject to the restrictions laid down') to submit additional contact allergens to the obligation of individual labelling, in addition to the 26 allergens already listed in Annex III. The allergens concerned, some of them derivatives of the same substance, would be those with the strongest scientific evidence, i.e. contact allergens established in humans as well as pre-haptens/pro-haptens which may be activated into them. For each of them, a requirement would be included in the column 'Other' of Annex III to indicate the presence of the substance in the list of ingredients, in addition to the terms 'parfum' or 'aroma', when its concentration exceeds 0.001\% in leave-on products and 0.01\% in rinse-off products.
+
+The proposed transitional period for listing these fragrance allergens on the packaging of the cosmetic products placed on the market is three years after the entry into force of the measure[5] .
+
+2) Amend Annex II to the Cosmetics Regulation ('List of substances prohibited in cosmetic products') to include HICC, atranol and chloroatranol.
+
+The proposed transitional period for making available on the market[6] products containing atranol and chloroatranol is two years, which means that two years after the entry into force of the amendment such products shall no longer be placed on the market and shall be withdrawn[7] .
+
+For HICC, the proposed transitional period is two years after the entry into force of the measure for placing products containing this substance on the market [8] and five years for their withdrawal[9] .
+
+The proposed changes to Annex II and Annex III of the Cosmetics Regulation may be found in the \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_annex\_en.pdf}{Annex of this document(122 KB)}.
+
+\textbf{Request}
+
+The Commission's services would like to invite any interested parties, including authorities of the Member States, manufacturers of cosmetic products, producers of the substances concerned and relevant industry and consumers associations, to submit their comments on the proposed measures and on their possible economic impact.
+
+With relation to the economic impact, the information/comments should refer, inter alia, to the following topics:
+
+feasibility of the proposed changes,
+
+competitiveness, markets and trade,
+
+direct and indirect costs imposed on business, including SMEs,
+
+innovation and research,
+
+specific regions, sectors or workers,
+
+third countries and international relations,
+
+macroeconomic environment.
+
+\href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_privacy\_en.pdf}{Privacy statement(76 KB)}
+
+\textbf{Languages}
+
+A \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_en.pdf}{summary of this public consultation(28 KB)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_bg.pdf}{български (bg)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_cs.pdf}{čeština (cs)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_da.pdf}{dansk (da)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_de.pdf}{Deutsch (de)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_et.pdf}{eesti keel (et)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_el.pdf}{ελληνικά (el)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_en.pdf}{English (en)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_es.pdf}{español (es)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_fr.pdf}{français (fr)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_hr.pdf}{hrvatski (hr)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_it.pdf}{italiano (it)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_lv.pdf}{latviešu valoda (lv)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_lt.pdf}{lietuvių kalba (lt)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_hu.pdf}{magyar (hu)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_mt.pdf}{Malti (mt)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_nl.pdf}{Nederlands (nl)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_pl.pdf}{polski (pl)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_pt.pdf}{português (pt)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_ro.pdf}{română (ro)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_sk.pdf}{slovenčina (sk)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_sl.pdf}{slovenščina (sl)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_fi.pdf}{suomi (fi)} \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_sv.pdf}{svenska (sv)} is available, in all EU languages.
+
+\textbf{Results of the consultation}
+
+A total of 214 responses were received from industry, citizens' organisations, medical community, national authorities and consumers.
+
+This \href{http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_report.pdf}{summary report(63 KB)} provides a collection of the views and contributions of stakeholders to the public consultation on fragrance allergens in cosmetic products. It does not intend in any way to reflect the views and position of the European Commission and therefore does not bind the Commission in acting accordingly.
+
+\textbf{Next steps}
+
+From the feedback received, the Commission services will decide on the follow-up, which may take form of a proposal of an amendment to the Cosmetics Regulation.
+
+\textbf{References}
+
+[1] OJ L 342, 22.12.2009, p. 59. [2] Article 19 (1) (g), indent 2 of the Cosmetics Regulation. [3] See Column 'Other' of Annex III. [4] SCCS/1459/11; \href{http://ec.europa.eu/health/scientific\_committees/consumer\_safety/docs/sccs\_o\_102.pdf}{click here}. [5] The amendments will enter into force on the twentieth day following that of their publication in the Official Journal of the European Union. [6] '”Making available on the market” means any supply of a cosmetic product for distribution, consumption or use on the Community market in the course of a commercial activity, whether in return for payment or free of charge' (Article 2(1) (g) of the Cosmetics Regulation). [7] The rule from Article 17 of the Cosmetics Regulation according to which the non-intended presence of small quantities of prohibited substances stemming from impurities of natural ingredients which are technically unavoidable is permitted, if the product is safe, shall apply. [8] '”Placing on the market” means the first making available of a cosmetic product on the Community market' (Article 2(1) (h) of the Cosmetics Regulation). The concept of placing on the market refers to each individual product, not a type of product, and whether it was manufactured as an individual unit or in series ('Guide on the implementation of the Directives Based on the New Approach and the Global Approach', p. 18,) \href{http://ec.europa.eu/enterprise/policies/single-market-goods/files/blue-guide/guidepublic\_en.pdf}{click here} [9] '”Withdrawal” means any measure aimed at preventing the making available on the market of a cosmetic product in the supply chain' (Article 2(1) (q) of the Cosmetics Regulation).
+\end{lawtext}
+
+\begingroup\renewcommand{\facsimilecredit}{5. ICCR · Preservatives in cosmetics, Ares(2016)646265}\includepdf[pages=-,scale=0.89,pagecommand={\thispagestyle{sourcefacsimile}}]{../laws/eu/en/cosmetics/commission-topics/cosmetic-products-specific-topics/ICCR-preservatives-faq.pdf}\endgroup
+
+\begingroup\renewcommand{\facsimilecredit}{6. European Commission working group · Professional use, December 2005}\includepdf[pages=-,scale=0.89,pagecommand={\thispagestyle{sourcefacsimile}}]{../laws/eu/en/cosmetics/commission-topics/cosmetic-products-specific-topics/EC-professional-use-restriction-2005.pdf}\endgroup
+
+\begingroup\renewcommand{\facsimilecredit}{7. European Commission · Period after opening, 19.04.2004}\includepdf[pages=-,scale=0.89,pagecommand={\thispagestyle{sourcefacsimile}}]{../laws/eu/en/cosmetics/commission-topics/cosmetic-products-specific-topics/EC-period-after-opening-2004.pdf}\endgroup
+
 \clearpage\phantomsection\addcontentsline{toc}{chapter}{Bibliography}
 \begingroup\interlinepenalty=10000
-\begin{thebibliography}{137}
+\begin{thebibliography}{143}
 \small\setlength{\itemsep}{4pt plus 1pt}
 \bibitem{EuropeanParliamentCouncil2009} European Parliament and Council. Regulation (EC) No 1223/2009 of 30 November 2009 on cosmetic products (recast). \emph{Off J Eur Union}. L 342, 22 December 2009. \href{https://eur-lex.europa.eu/eli/reg/2009/1223/oj/eng}{Official Journal text} · \href{https://eur-lex.europa.eu/eli/reg/2009/1223/2026-05-18/eng}{Consolidated text of 18.05.2026}
 
-\bibitem{EuropeanCommission2013SafetyReport} European Commission. Commission Implementing Decision 2013/674/EU of 25 November 2013 on guidelines for Annex I to Regulation (EC) No 1223/2009. \emph{Off J Eur Union}. L 315, 26.11.2013, pp. 82–104. \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX\%3A32013D0674}{Official Journal text, English edition} · \href{https://publications.europa.eu/resource/cellar/c4084f81-fd50-11e8-a96d-01aa75ed71a1/rdf/object/full}{Consolidation record, Swedish text only, accessed 28.11.2026}
+\bibitem{EuropeanCommission2013SafetyReport} European Commission. Commission Implementing Decision 2013/674/EU of 25 November 2013 on guidelines for Annex I to Regulation (EC) No 1223/2009. \emph{Off J Eur Union}. L 315, 26.11.2013, pp. 82–105. \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX\%3A32013D0674}{Official Journal text, English edition} · \href{https://publications.europa.eu/resource/cellar/82ff9107-5686-11e3-a8cb-01aa75ed71a1.0006.01/DOC\_1}{Official Journal PDF, pp. 82–105} · \href{https://publications.europa.eu/resource/cellar/c4084f81-fd50-11e8-a96d-01aa75ed71a1/rdf/object/full}{Consolidation record, Swedish text only, accessed 28.11.2026}
 
 \bibitem{OPSS2026} Office for Product Safety and Standards. \emph{Cosmetic Products Enforcement Regulations 2013}. [Internet]. GOV.UK. [updated 29.06.2026, accessed 28.11.2026]. \href{https://www.gov.uk/government/publications/cosmetic-products-enforcement-regulations-2013}{Publication page} · \href{https://www.gov.uk/government/publications/cosmetic-products-enforcement-regulations-2013/regulation-20091223-and-the-cosmetic-products-enforcement-regulations-2013-great-britain}{Great Britain guide} · \href{https://www.gov.uk/government/publications/cosmetic-products-enforcement-regulations-2013/regulation-20091223-and-the-cosmetic-products-enforcement-regulations-2013-northern-ireland}{Northern Ireland guide}
 
@@ -2756,6 +2889,18 @@ If an impurity report shows a result below the reporting limit, verify that the 
 \bibitem{CommissionTopicOecdtest} Organisation for Economic Co-operation and Development. \emph{Guidelines for the Testing of Chemicals} [Internet]. \href{https://www.oecd.org/en/topics/sub-issues/testing-of-chemicals/test-guidelines.html}{OECD programme and guidelines, accessed 29.11.2026}.
 
 \bibitem{CommissionTopicMethodvolume} European Commission. \emph{The rules governing cosmetic products in the European Union. Volume 2, Cosmetics legislation. Cosmetic products: methods of analysis}. 2000 ed. Luxembourg: Office for Official Publications of the European Communities; 2000. ISBN 92-828-8546-1. \href{https://op.europa.eu/en/publication-detail/-/publication/17655e26-e423-4179-adcc-0bac7d666ebb}{Publication and PDF, accessed 29.11.2026}.
+
+\bibitem{EuropeanCommissionNaturalOrganic2012} European Commission, DG Health and Consumers. \emph{Clarification of the absence of European harmonised standard for natural and organic cosmetics}. 2012. DocsRoom 13179. \href{https://ec.europa.eu/docsroom/documents/13179}{Publisher record} · \href{https://web.archive.org/web/20190625231349id\_/https://ec.europa.eu/docsroom/documents/13179/attachments/1/translations/en/renditions/native}{Archived native English PDF, captured 25.06.2019}. Accessed 29.11.2026.
+
+\bibitem{EuropeanCommissionToothWhitening2011} European Commission, Directorate-General for Communication. \emph{Consumers/Health: the EU strengthens consumer protection with respect to tooth whitening products}. \emph{Midday Express}. 20.09.2011. \href{https://web.archive.org/web/20190602172325id\_/http://ec.europa.eu/consumers/archive/docs/expresso20092011\_whitening\_products\_en.pdf}{Archived English briefing, captured 02.06.2019}. Accessed 29.11.2026.
+
+\bibitem{EuropeanCommissionFragranceConsultation2014} European Commission. \emph{Public consultation on fragrance allergens in the framework of Regulation (EC) No 1223/2009}. 13.02.2014–14.05.2014. \href{https://web.archive.org/web/20151018045020id\_/http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/consultation\_cosmetic-products\_fragrance-allergens\_201402\_en.htm}{Archived consultation page, captured 18.10.2015} · \href{https://web.archive.org/web/20150322042302id\_/http://ec.europa.eu/dgs/health\_food-safety/dgs\_consultations/ca/docs/pc\_fragrance-allergens\_20140213-0514\_sum\_en.pdf}{Archived English summary of the consultation notice}. Accessed 29.11.2026.
+
+\bibitem{ICCRPreservativesFAQ2016} ICCR Working Group on Cosmetic Product Preservation. \emph{General and Technical Frequently Asked Questions (FAQs) on Preservatives in Cosmetics}. European Commission copy, Ares(2016)646265, 05.02.2016. \href{https://web.archive.org/web/20190625231318id\_/https://ec.europa.eu/docsroom/documents/15281/attachments/1/translations/en/renditions/pdf}{Archived Commission copy, captured 25.06.2019} · \href{https://www.iccr-cosmetics.org/3-allergens}{ICCR reuse conditions}. Accessed 29.11.2026.
+
+\bibitem{EuropeanCommissionProfessionalUse2005} European Commission, Working Group on Cosmetic Products. \emph{Guidance note: the restriction to “professional use” in the Cosmetics Directive 76/768/EEC}. Version 1.0, December 2005. \href{https://ec.europa.eu/docsroom/documents/22681}{DocsRoom 22681} · \href{https://web.archive.org/web/20120523150755id\_/http://ec.europa.eu:80/consumers/sectors/cosmetics/files/doc/guidelines\_prof\_use\_en.pdf}{Archived Commission PDF, captured 23.05.2012}. Accessed 29.11.2026.
+
+\bibitem{EuropeanCommissionPeriodAfterOpening2004} European Commission. \emph{Practical implementation of Article 6(1)(c) of the Cosmetics Directive: labelling of product durability, “period of time after opening”}. 04/ENTR/COS/28, revised text adopted 19.04.2004. \href{https://ec.europa.eu/docsroom/documents/22682}{DocsRoom 22682} · \href{https://web.archive.org/web/20251228150202id\_/https://ec.europa.eu/docsroom/documents/22682/attachments/1/translations/en/renditions/native}{Archived native PDF, captured 28.12.2025}. Accessed 29.11.2026.
 
 \end{thebibliography}
 \endgroup

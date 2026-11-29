@@ -6,7 +6,7 @@ The inventory covers direct content links. Entries labelled “Collection link�
 
 ## XI. Cosmetic products – specific topics
 
-[Book chapter](../book/CHAPTER-XI.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/cosmetic-products-specific-topics/EC-cosmetic-products-specific-topics.html) · Bibliography [107](../book/BIBLIOGRAPHY.md#ref-107)
+[Book chapter](../book/CHAPTER-XI.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/cosmetic-products-specific-topics/EC-cosmetic-products-specific-topics.html) · Bibliography [107](../book/BIBLIOGRAPHY.md#ref-107) · [Full documents in the book](../book/APPENDIX-COMMISSION-DOCUMENTS.md)
 
 | Document or collection | Publisher link | Repository record |
 | --- | --- | --- |
@@ -18,13 +18,13 @@ The inventory covers direct content links. Entries labelled “Collection link�
 | CMR substances | [Open source](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/cmr-substances_en) | [EN](eu/en/cosmetics/commission-topics/cmr-substances/EC-cmr-substances.html) |
 | borderline products | [Open source](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/borderline-products_en) | [EN](eu/en/cosmetics/commission-topics/borderline-products/EC-borderline-products.html) |
 | preservatives | [Open source](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/preservatives_en) | [EN](eu/en/cosmetics/commission-topics/preservatives/EC-preservatives.html) |
-| Guidelines on cosmetic products safety report, 2013 | [Open source](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013D0674&locale=en) | [EN](eu/en/cosmetics/32013D0674.xhtml) · [ES](es/es/union-europea/cosmetics/32013D0674.xhtml) · [NL](nl/nl/europese-unie/cosmetics/32013D0674.xhtml) |
-| Clarification of absence of European harmonised standard for natural and organic cosmetics, 2012 | [Open source](https://ec.europa.eu/docsroom/documents/13179/attachments/1/translations/) | Publisher link retained. Archive copy pending. |
-| EU strengthens consumer protection with respect to tooth whitening products, 2011 | [Open source](http://ec.europa.eu/consumers/archive/docs/expresso20092011_whitening_products_en.pdf) | Publisher link retained. Archive copy pending. |
-| Public consultation on fragrance allergens, February 2014 | [Open source](https://web-beta.archive.org/web/20151018045020/http://ec.europa.eu/dgs/health_food-safety/dgs_consultations/ca/consultation_cosmetic-products_fragrance-allergens_201402_en.htm) | Publisher link retained. Archive copy pending. |
-| General and technical frequently asked questions (FAQs) on preservatives in cosmetics | [Open source](https://ec.europa.eu/docsroom/documents/15281/attachments/1/translations/) | Publisher link retained. Archive copy pending. |
-| Restriction on professional use | [Open source](https://ec.europa.eu/docsroom/documents/22681) | Publisher link retained. Archive copy pending. |
-| Product durability labelling: 'period of time after opening' | [Open source](https://ec.europa.eu/docsroom/documents/22682) | Publisher link retained. Archive copy pending. |
+| Guidelines on cosmetic products safety report, 2013 | [Open source](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013D0674&locale=en) | [EN PDF](eu/en/cosmetics/32013D0674.pdf) · [EN XHTML](eu/en/cosmetics/32013D0674.xhtml) · [ES](es/es/union-europea/cosmetics/32013D0674.xhtml) · [NL](nl/nl/europese-unie/cosmetics/32013D0674.xhtml) |
+| Clarification of absence of European harmonised standard for natural and organic cosmetics, 2012 | [Open source](https://ec.europa.eu/docsroom/documents/13179/attachments/1/translations/) | [EN archived original](eu/en/cosmetics/commission-topics/cosmetic-products-specific-topics/EC-natural-organic-harmonised-standard-2012.pdf) |
+| EU strengthens consumer protection with respect to tooth whitening products, 2011 | [Open source](http://ec.europa.eu/consumers/archive/docs/expresso20092011_whitening_products_en.pdf) | [EN archived original](eu/en/cosmetics/commission-topics/cosmetic-products-specific-topics/EC-tooth-whitening-2011.pdf) |
+| Public consultation on fragrance allergens, February 2014 | [Open source](https://web-beta.archive.org/web/20151018045020/http://ec.europa.eu/dgs/health_food-safety/dgs_consultations/ca/consultation_cosmetic-products_fragrance-allergens_201402_en.htm) | [EN archived original](eu/en/cosmetics/commission-topics/cosmetic-products-specific-topics/EC-fragrance-allergens-consultation-2014.html) |
+| General and technical frequently asked questions (FAQs) on preservatives in cosmetics | [Open source](https://ec.europa.eu/docsroom/documents/15281/attachments/1/translations/) | [EN archived original](eu/en/cosmetics/commission-topics/cosmetic-products-specific-topics/ICCR-preservatives-faq.pdf) |
+| Restriction on professional use | [Open source](https://ec.europa.eu/docsroom/documents/22681) | [EN archived original](eu/en/cosmetics/commission-topics/cosmetic-products-specific-topics/EC-professional-use-restriction-2005.pdf) |
+| Product durability labelling: 'period of time after opening' | [Open source](https://ec.europa.eu/docsroom/documents/22682) | [EN archived original](eu/en/cosmetics/commission-topics/cosmetic-products-specific-topics/EC-period-after-opening-2004.pdf) |
 
 Additional sources used by the chapter or included in the archive collection.
 

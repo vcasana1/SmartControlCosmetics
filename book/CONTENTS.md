@@ -31,6 +31,7 @@
 | XIX | [Preservatives](CHAPTER-XIX.md) | European Commission cosmetics portal |
 | XX | [Legislation](CHAPTER-XX.md) | European Commission cosmetics portal |
 | XXI | [Scientific and technical assessment](CHAPTER-XXI.md) | European Commission cosmetics portal |
+|  | [Appendix · European Commission source documents](APPENDIX-COMMISSION-DOCUMENTS.md) | Seven documents linked by the European Commission’s overview |
 |  | [Bibliography](BIBLIOGRAPHY.md) | References and cited-page links |
 
 Chapter I–X titles and article ranges follow the EU Cosmetics Regulation [[1]](BIBLIOGRAPHY.md#ref-1). [Product types and exposure categories](CHAPTER-I.md#i3-types-of-cosmetic-products) are listed in Chapter I.
