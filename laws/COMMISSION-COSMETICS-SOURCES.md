@@ -255,6 +255,8 @@ Additional sources used by the chapter or included in the archive collection.
 | Legal metrology and pre-packaging website of the European Commission | [Open source](https://single-market-economy.ec.europa.eu/single-market/goods/building-blocks/legal-metrology_en) | Collection link |
 | Environment website of the European Commission | [Open source](http://ec.europa.eu/environment/waste/packaging_index.htm) | Collection link |
 
+The Publications Office published two companion volumes in 2000. [Volume 1, Cosmetics legislation](eu/en/cosmetics/commission-topics/legislation/EC-cosmetics-legislation-2000.pdf) contains the legislation compiled for that edition, and [Volume 2, Methods of analysis](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/EC-cosmetics-analytical-methods-2000.pdf) collects the seven analytical methods directives. [Publications Office record for Volume 1](https://op.europa.eu/en/publication-detail/-/publication/9a0b83ed-8432-4354-8448-4d11c881ecf0).
+
 ## XXI. Scientific and technical assessment
 
 [Book chapter](../book/CHAPTER-XXI.md) · [Analytical methods chapter](../book/CHAPTER-XXII.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/scientific-and-technical-assessment_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/EC-scientific-and-technical-assessment.html) · Bibliography [134](../book/BIBLIOGRAPHY.md#ref-134)
