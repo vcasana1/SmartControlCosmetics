@@ -17,7 +17,7 @@
 | X | [Implementing measures, final provisions](CHAPTER-X.md) | Articles 31–40 |
 |  | [Bibliography](BIBLIOGRAPHY.md) | References and cited-page links |
 
-Chapter titles and article ranges follow the EU Cosmetics Regulation [[1]](BIBLIOGRAPHY.md#ref-1).
+Chapter titles and article ranges follow the EU Cosmetics Regulation [[1]](BIBLIOGRAPHY.md#ref-1). [Product types and exposure categories](CHAPTER-I.md#i3-types-of-cosmetic-products) are listed in Chapter I.
 
 ### Chapter III sections on the Product Information File
 
