@@ -289,3 +289,10 @@ The analytical methods chapter also uses the following sources.
 - Commission Directive 87/143/EEC of 10.02.1987 amending Directive 80/1335/EEC as regards the determination of zinc. [EN](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/31987L0143.pdf) · [ES](es/es/union-europea/cosmetics/commission-topics/scientific-and-technical-assessment/31987L0143.pdf) · [NL](nl/nl/europese-unie/cosmetics/commission-topics/scientific-and-technical-assessment/31987L0143.pdf)
 - Commission Directive 90/207/EEC of 04.04.1990 amending Directive 82/434/EEC as regards free formaldehyde. [EN](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/31990L0207.pdf) · [ES](es/es/union-europea/cosmetics/commission-topics/scientific-and-technical-assessment/31990L0207.pdf) · [NL](nl/nl/europese-unie/cosmetics/commission-topics/scientific-and-technical-assessment/31990L0207.pdf)
 - European Commission harmonised standards list for cosmetic products. [EN](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/EC-harmonised-cosmetics-standards.html)
+
+### Current analytical methods
+
+- [Chapter XXII, current tests by product and decision](../book/CHAPTER-XXII.md#xxii2-current-tests-by-product-and-decision).
+- EDQM lists validated OCCL methods for free formaldehyde, hydrogen peroxide in tooth whiteners and polar N-nitrosamines. [EDQM methods and guidance](https://www.edqm.eu/en-US/occls-analytical-methods-guidance-documents-and-studies) · [EDQM FreePub](https://freepub.edqm.eu/publications/).
+- The ISO catalogue records published standards, revisions in preparation and withdrawn versions. [ISO/TC 217, Cosmetics](https://www.iso.org/committee/54974/x/catalogue/).
+- SCCS/1678/25, final advice on DHHB and DnHexP, 26.06.2025. [Archived EU PDF](eu/en/cosmetics/guidance/SCCS-1678-25-DHHB.pdf) · [Northern Ireland copy](uk/en-GB/northern-ireland/eu-law/cosmetics/guidance/SCCS-1678-25-DHHB.pdf).

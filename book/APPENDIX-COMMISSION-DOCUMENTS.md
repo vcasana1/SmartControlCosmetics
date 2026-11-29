@@ -5,12 +5,12 @@ This appendix reproduces the seven items listed under “Informative documents�
 ## Sources and editions
 
 1. **Guidelines on the cosmetic product safety report.** European Commission, Implementing Decision 2013/674/EU of 25.11.2013. English Official Journal edition, L 315, 26.11.2013, pp. 82–105. The reproduction includes the decision, Annex, appendix to the Annex and footnotes. [[2]](BIBLIOGRAPHY.md#ref-2)
-2. **Natural and organic cosmetics.** European Commission clarification, 2012. The archived native English file is from DocsRoom document 13179. [[155]](BIBLIOGRAPHY.md#ref-155)
-3. **Tooth whitening products.** European Commission, Directorate-General for Communication, *Midday Express*, 20.09.2011. The capture reproduces the original one-page briefing PDF. [[156]](BIBLIOGRAPHY.md#ref-156)
-4. **Fragrance allergens consultation.** European Commission, 13.02.2014–14.05.2014. The original consultation page, including the results section and footnotes visible in the capture, was archived on 18.10.2015. The page links accompanying documents. Those links are reproduced with the page. The English summary is separately available in the archive. [[157]](BIBLIOGRAPHY.md#ref-157)
-5. **Preservatives in cosmetics.** ICCR Working Group on Cosmetic Product Preservation, English FAQ as distributed by the Commission, Ares(2016)646265, 05.02.2016, DocsRoom document 15281. Reproduced for non-commercial use. Source: ICCR, [http://www.iccr-cosmetics.org](http://www.iccr-cosmetics.org). [[158]](BIBLIOGRAPHY.md#ref-158)
-6. **Restriction to professional use.** European Commission working group guidance, version 1.0, December 2005. The original English file was recovered from the Commission’s former cosmetics site. The portal identifies the guidance under DocsRoom document 22681. [[159]](BIBLIOGRAPHY.md#ref-159)
-7. **Period of time after opening.** European Commission working document 04/ENTR/COS/28, revised text adopted 19.04.2004. The English native file was recovered from DocsRoom document 22682. [[160]](BIBLIOGRAPHY.md#ref-160)
+2. **Natural and organic cosmetics.** European Commission clarification, 2012. The archived native English file is from DocsRoom document 13179. [[165]](BIBLIOGRAPHY.md#ref-165)
+3. **Tooth whitening products.** European Commission, Directorate-General for Communication, *Midday Express*, 20.09.2011. The capture reproduces the original one-page briefing PDF. [[166]](BIBLIOGRAPHY.md#ref-166)
+4. **Fragrance allergens consultation.** European Commission, 13.02.2014–14.05.2014. The original consultation page, including the results section and footnotes visible in the capture, was archived on 18.10.2015. The page links accompanying documents. Those links are reproduced with the page. The English summary is separately available in the archive. [[167]](BIBLIOGRAPHY.md#ref-167)
+5. **Preservatives in cosmetics.** ICCR Working Group on Cosmetic Product Preservation, English FAQ as distributed by the Commission, Ares(2016)646265, 05.02.2016, DocsRoom document 15281. Reproduced for non-commercial use. Source: ICCR, [http://www.iccr-cosmetics.org](http://www.iccr-cosmetics.org). [[168]](BIBLIOGRAPHY.md#ref-168)
+6. **Restriction to professional use.** European Commission working group guidance, version 1.0, December 2005. The original English file was recovered from the Commission’s former cosmetics site. The portal identifies the guidance under DocsRoom document 22681. [[169]](BIBLIOGRAPHY.md#ref-169)
+7. **Period of time after opening.** European Commission working document 04/ENTR/COS/28, revised text adopted 19.04.2004. The English native file was recovered from DocsRoom document 22682. [[170]](BIBLIOGRAPHY.md#ref-170)
 
 European Commission material is attributed to the named institution and publication. [Commission rules on reuse](https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng).
 
@@ -22,7 +22,7 @@ European Commission material is attributed to the named institution and publicat
 
 ## 4. Public consultation on fragrance allergens
 
-Source: European Commission. English page as captured on 18.10.2015. [[157]](BIBLIOGRAPHY.md#ref-157)
+Source: European Commission. English page as captured on 18.10.2015. [[167]](BIBLIOGRAPHY.md#ref-167)
 
 > **Title**
 >
