@@ -2,7 +2,7 @@
 
 ## XXIII.1. Scope and sources
 
-The register covers decisions available by 29.11.2026 from the Court of Justice of the European Union and the European Chemicals Agency. Sections XXIII.7–XXIII.9 add a company search with national courts, competition authorities, the UK Advertising Standards Authority, EUIPO and the European Patent Office. It includes the Court of Justice and the General Court, formerly the Court of First Instance. It uses the document relationships maintained by the EU Publications Office in CELLAR for Regulation (EC) No 1223/2009 and Directive 76/768/EEC, and supplementary searches in EUR-Lex, CURIA and ECHA. The search followed linked appeals and interim orders and used the case number, ingredient, product and relevant provision to recover decisions. Full-text searches also covered cosmetics terms in English, Spanish, Dutch, French and Italian, including historical spelling variants, and followed substance names, EC identifiers and dockets to the published decisions. The archived document and the publisher's record are linked where available. [[1]](BIBLIOGRAPHY.md#ref-1) [[106]](BIBLIOGRAPHY.md#ref-106) [[165]](BIBLIOGRAPHY.md#ref-165) [[166]](BIBLIOGRAPHY.md#ref-166) [[167]](BIBLIOGRAPHY.md#ref-167) [[168]](BIBLIOGRAPHY.md#ref-168)
+The register covers decisions available by 29.11.2026 from the Court of Justice of the European Union and the European Chemicals Agency. Sections XXIII.7–XXIII.10 add a company search with national courts, competition authorities, the UK Advertising Standards Authority, EUIPO and the European Patent Office. It includes the Court of Justice and the General Court, formerly the Court of First Instance. It uses the document relationships maintained by the EU Publications Office in CELLAR for Regulation (EC) No 1223/2009 and Directive 76/768/EEC, and supplementary searches in EUR-Lex, CURIA and ECHA. The search followed linked appeals and interim orders and used the case number, ingredient, product and relevant provision to recover decisions. Full-text searches also covered cosmetics terms in English, Spanish, Dutch, French and Italian, including historical spelling variants, and followed substance names, EC identifiers and dockets to the published decisions. The archived document and the publisher's record are linked where available. [[1]](BIBLIOGRAPHY.md#ref-1) [[106]](BIBLIOGRAPHY.md#ref-106) [[165]](BIBLIOGRAPHY.md#ref-165) [[166]](BIBLIOGRAPHY.md#ref-166) [[167]](BIBLIOGRAPHY.md#ref-167) [[168]](BIBLIOGRAPHY.md#ref-168)
 
 The court register covers the cases indexed as interpreting or finding an infringement of either cosmetics act. It also covers linked cases on borderline status, testing, claims, labelling, trade and other rules that determined an issue specific to cosmetics or a cosmetic ingredient. It omits routine trade mark registration or opposition disputes in which cosmetics appeared only as goods in a class, and decisions that merely cite the legislation by analogy for an unrelated product. A downloaded file is labelled as an extract when only an official operative extract was located. Full texts are linked in the available publication language.
 
@@ -1126,5 +1126,75 @@ European Patent Office Technical Board of Appeal, decision of 24.07.2012.
 ### Lucta and Quintessence Fragrances
 
 The search included Lucta S.A., Lucta UK and Quintessence Fragrances. Lucta’s annual sustainability report identifies the UK acquisition of Quintessence Fragrances at the end of 2024 and provides a corporate-name lead for tracing later proceedings. This search identified no published EU or UK cosmetics decision naming those entities. The corporate report evidences the transaction. [Lucta’s published report](https://www.lucta.com/wp-content/uploads/2025/07/Lucta_Sustainability_Report_2024_EN.pdf) [[286]](BIBLIOGRAPHY.md#ref-286)
+
+## XXIII.10. Further national decisions on perfumes and cosmetics
+
+### Spain · 181/2015 and 3115/2015 · Puig and Others v Saphir and Others
+
+Audiencia Provincial de Alicante, judgment of 14.09.2015, ECLI:ES:APA:2015:1536. Tribunal Supremo, order of 16.11.2016, ECLI:ES:TS:2016:10323A.
+
+**Facts.** Companies holding or using the Carolina Herrera, Paco Rabanne and other perfume marks challenged the marketing of equivalence perfumes. The defendants included Industria Aragonesa del Perfume, Caravan Fragancias and Laboratorios Saphir. The dispute concerned the way original marks were used to identify matching fragrances.
+
+**Decision.** The Alicante appeal concerned findings of trade mark infringement and unfair competition arising from the use of those marks in marketing. The Tribunal Supremo declared the Saphir group’s cassation and procedural appeals inadmissible. The order left the appellate judgment in force for those appellants. Its disposition concerns admissibility. The two court references below identify the texts consulted.
+
+[Court text reproduced by vLex](https://vlex.es/vid/584596162) [[287]](BIBLIOGRAPHY.md#ref-287) · [Court text reproduced by vLex](https://vlex.es/vid/654346009) [[288]](BIBLIOGRAPHY.md#ref-288)
+
+### Spain · 275/2017 · Carolina Herrera, Puig and Others v Yodeyma
+
+Audiencia Provincial de Alicante, judgment of 02.06.2017, ECLI:ES:APA:2017:1063.
+
+**Facts.** A different perfume supplier used renowned trade marks in lists and communications identifying equivalence perfumes. The claimants included Carolina Herrera Limited, Puig France, Gaulme and Antonio Puig. The trial court examined trade mark infringement and unfair competition.
+
+**Decision.** The appellate court dismissed Yodeyma’s appeal and confirmed the first-instance judgment as rectified. It assessed the existing marks and the way they were used in commercial promotion. The disposition reviewed here is the appellate judgment.
+
+[CENDOJ facsimile](https://www.uaipit.com/uploads/jurisprudencia/files/darts-033-841-E-es_yodeyma_41312.pdf) · [Download full published decision (cendoj facsimile from the university of alicante) (Spanish, PDF)](../laws/es/es/espana/cosmetics/decisions/ECLI-ES-APA-2017-1063.pdf) [[289]](BIBLIOGRAPHY.md#ref-289)
+
+### Spain · C/1456/24 · CASP-MCH / Druni / Arenal
+
+Comisión Nacional de los Mercados y la Competencia, decision of 05.06.2024.
+
+**Facts.** The proposed joint venture combined the parties’ interests in Druni and Arenal, which sell mass-market and prestige perfumes and cosmetics, among other products. The CNMC assessed competition in perfumery and cosmetics retailing, including local market overlaps.
+
+**Decision.** The CNMC cleared the concentration in phase I under Article 57(2)(b) of Law 15/2007 subject to commitments. The authority’s notice identifies the divestment of the Druni store in Ponferrada as the principal remedy. The decision also specifies geographic or temporal limits beyond which certain contractual restraints did not qualify as ancillary.
+
+[Official record](https://www.cnmc.es/ca/node/406359) · [Download full decision (Spanish, PDF)](../laws/es/es/espana/cosmetics/decisions/C-1456-24.pdf) [[290]](BIBLIOGRAPHY.md#ref-290) · [Official record](https://www.cnmc.es/novedad/compromisos-arenal-druni-20240628) · [Download published announcement (Spanish, PDF)](../laws/es/es/espana/cosmetics/decisions/C-1456-24-2024-06-28.pdf) [[291]](BIBLIOGRAPHY.md#ref-291)
+
+### Netherlands · Coty Beauty Germany v Easycosmetic, shipping boxes
+
+Rechtbank Den Haag, 25.03.2020, ECLI:NL:RBDHA:2020:2735. Gerechtshof Den Haag, 17.08.2021, ECLI:NL:GHDHA:2021:1949. Hoge Raad, 24.02.2023, ECLI:NL:HR:2023:285.
+
+**Facts.** Easycosmetic placed multiple brand names, including Coty marks, on the shipping boxes it used for retail orders. The parties proceeded on the basis that the relevant perfumes had been put on the EEA market by or with Coty’s consent. The dispute concerned whether the brand presentation on the box supplied grounds for opposing use of the marks.
+
+**Decision.** The District Court granted much of Coty’s claim. The Court of Appeal set that judgment aside and dismissed the claims. It found that the particular box design did not suggest a commercial connection with the brand owners and there was no legitimate reason established to oppose that use for the exhausted goods. The Hoge Raad dismissed Coty’s cassation appeal under Article 81(1) of the Judiciary Organisation Act. The appellate judgment contains the detailed reasoning.
+
+[Official record](https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBDHA%3A2020%3A2735) · [Download full decision (Dutch, XML)](../laws/nl/nl/cosmetics/decisions/court/ECLI-NL-RBDHA-2020-2735.xml) [[292]](BIBLIOGRAPHY.md#ref-292) · [Official record](https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3AGHDHA%3A2021%3A1949) · [Download full decision (Dutch, XML)](../laws/nl/nl/cosmetics/decisions/court/ECLI-NL-GHDHA-2021-1949.xml) [[293]](BIBLIOGRAPHY.md#ref-293) · [Official record](https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3AHR%3A2023%3A285) · [Download full decision (Dutch, XML)](../laws/nl/nl/cosmetics/decisions/court/ECLI-NL-HR-2023-285.xml) [[294]](BIBLIOGRAPHY.md#ref-294)
+
+### Netherlands · ECLI:NL:RBDHA:2025:6145 · Coty Beauty Germany v Easycosmetic, parallel perfume import
+
+Rechtbank Den Haag, judgment of 16.04.2025, C/09/646700 / HA ZA 23-379.
+
+**Facts.** In a separate case between the same parties, Coty identified a branded perfume bottle sold in the EU and argued that it had originally marketed the bottle outside the EEA. The court examined the documentation for that bottle and burden-of-proof issues in the context of a selective distribution network.
+
+**Decision.** The District Court found that the perfume bottle had been placed on the market outside the EEA and upheld Coty’s trade mark claim. It ordered cessation of the infringing conduct, disclosure concerning the product’s provenance and damages measured by the net profit on the identified sale.
+
+[Official record](https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBDHA%3A2025%3A6145) · [Download full decision (Dutch, XML)](../laws/nl/nl/cosmetics/decisions/court/ECLI-NL-RBDHA-2025-6145.xml) [[295]](BIBLIOGRAPHY.md#ref-295)
+
+### Netherlands · Reclame Code Commissie decisions on cosmetics claims
+
+**2011/00318, 24.06.2011.** A Gliss Kur Oil Nutritive television advertisement claimed to repair split ends and severely damaged hair in one week. The evidence concerned an ingredient and did not establish the efficacy of the advertised formulations or products of the same composition. The Commission found the advertisement misleading under Article 7 of the Dutch Advertising Code and recommended that the advertiser cease using the claim in that form. [Official record](https://www.reclamecode.nl/uitspraak/?uitspraakId=54862) · [Download full decision (Dutch, HTML)](../laws/nl/nl/cosmetics/decisions/advertising/2011-00318.html) [[296]](BIBLIOGRAPHY.md#ref-296)
+
+**2015/01138, 21.12.2015.** Unilever challenged advertisements for Colgate’s Sanex Advanced AtopiCare range, including body lotion, shower gel, hand cream and deodorant. The Commission found that the overall presentation conveyed prevention or treatment of atopic skin, bringing the advertisements within the Dutch Medicines Act’s prohibition on advertising an unauthorised medicinal product. It found a breach of Article 2 of the Dutch Advertising Code and recommended discontinuing the advertisements in that form. [Official record](https://www.reclamecode.nl/uitspraak/?uitspraakId=147923) · [Download full decision (Dutch, HTML)](../laws/nl/nl/cosmetics/decisions/advertising/2015-01138.html) [[297]](BIBLIOGRAPHY.md#ref-297)
+
+**2026/00539, 12.10.2026.** The Chair dismissed a complaint that an Alpecin DMG Shampoo advertisement falsely suggested an official bar on sale in stores. The Chair read the commercial’s framing and the line about the product being too strong for the shelf as advertising exaggeration in context. [Official record](https://www.reclamecode.nl/uitspraak/?uitspraakId=638218) · [Download full decision (Dutch, HTML)](../laws/nl/nl/cosmetics/decisions/advertising/2026-00539.html) [[298]](BIBLIOGRAPHY.md#ref-298)
+
+### France · 19-D-20 · Import exclusivity for perfumery and cosmetics
+
+Autorité de la concurrence, decision of 08.10.2019.
+
+**Facts.** The authority considered exclusive import rights in the French overseas departments. It traced specific P&G and Coty brands distributed in Guadeloupe, Martinique and French Guiana, and Bourjois products distributed in Réunion. Separate findings attach to suppliers, importers and the parent companies identified for the relevant periods.
+
+**Decision.** The authority imposed penalties under Article L. 420-2-1 of the Commercial Code. These included €40,000 for the identified P&G entities and €32,000 for the identified Coty and HFC entities in the Guadeloupe, Martinique and French Guiana branch. The €13,000 penalty in the Bourjois supplier branch applied to the specific Coty and Chanel entities identified in the operative part. The authority’s case record states that the decision became final without an appeal filed within the time limit.
+
+[Official record](https://www.autoritedelaconcurrence.fr/fr/decision/relative-des-pratiques-mises-en-oeuvre-dans-le-secteur-de-la-distribution-de-produits-de) · [Download full decision (French, PDF)](../laws/fr/fr/cosmetics/decisions/19-D-20.pdf) [[299]](BIBLIOGRAPHY.md#ref-299)
 
 [Back to the table of contents](CONTENTS.md)

@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBDHA:2020:2735</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2021-10-19T15:07:34</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2020-03-26</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Den_Haag" scheme="overheid.RechterlijkeMacht">Rechtbank Den Haag</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2020-03-25</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">C/09/566263 / HA ZA 19-37</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#bodemzaak">Bodemzaak</psi:procedure>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Den Haag</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_intellectueeleigendomsrecht">Civiel recht; Intellectueel-eigendomsrecht</dcterms:subject>
+      <dcterms:relation rdfs:label="Formele relatie" ecli:resourceIdentifier="ECLI:NL:GHDHA:2021:1949" psi:type="http://psi.rechtspraak.nl/hogerBeroep" psi:aanleg="http://psi.rechtspraak.nl/latereAanleg" psi:gevolg="http://psi.rechtspraak.nl/gevolg#(Gedeeltelijke) vernietiging en zelf afgedaan">Hoger beroep: ECLI:NL:GHDHA:2021:1949, (Gedeeltelijke) vernietiging en zelf afgedaan</dcterms:relation>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBDHA:2020:2735">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBDHA:2020:2735</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2020-03-31T09:32:13</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2020-03-31</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBDHA:2020:2735 Rechtbank Den Haag , 25-03-2020 / C/09/566263 / HA ZA 19-37</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBDHA:2020:2735:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Intellectuele eigendom. Merkgebruik op verpakkingsdozen voor internetaankopen. Geen beroep op uitputting. Gegronde reden. Suggestie van economische band met merkhouder.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBDHA:2020:2735:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>
+      <inlinemediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="20a8c6f8-3ee4-4ca0-a442-146867795fa1" depth="2" width="13" format="image/png" />
+        </imageobject>
+      </inlinemediaobject>
+      <inlinemediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="b54fc2ab-0772-4e54-a859-5f130783a377" depth="2" width="523" format="image/png" />
+        </imageobject>
+      </inlinemediaobject>vonnis</para>
+    <bridgehead role="bold">RECHTBANK DEN HAAG</bridgehead>
+    <para />
+    <parablock>
+      <para>Team handel</para>
+      <para>Zittingsplaats Den Haag</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>zaaknummer / rolnummer: C/09/566263 / HA ZA 19-37</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Vonnis van 25 maart 2020</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>de rechtspersoon naar vreemd recht </para>
+      <para>
+        <emphasis role="bold">COTY BEAUTY GERMANY GMBH</emphasis>,</para>
+      <para>te Darmstadt (Duitsland),</para>
+      <para>eiseres,</para>
+      <para>advocaat mr. A.I.P. Martens te Rotterdam,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">EASYCOSMETIC BENELUX B.V.</emphasis>,</para>
+      <para>te Heerlen,</para>
+      <para>gedaagde,</para>
+      <para>advocaat mr. J.F.A. de Voldere te Amsterdam.</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>Partijen zullen hierna Coty en Easycosmetic genoemd worden. De zaak is voor Coty ter zitting bepleit door de advocaat voornoemd en mr. W.J.H. Leppink, advocaat te Rotterdam. Voor Easycosmetic zijn opgetreden de advocaat voornoemd en mr. T.S. Kriense, advocaat te Amsterdam. </para>
+    </parablock>
+    <para />
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Het verloop van de procedure blijkt uit:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>de dagvaarding van 27 december 2018, met producties 1 tot en met 25; </para>
+        </listitem>
+        <listitem>
+          <para>de conclusie van antwoord van 20 februari 2019 met producties 1 tot en met 6; </para>
+        </listitem>
+        <listitem>
+          <para>het tussenvonnis van 13 maart 2019, waarbij een comparitie van partijen is gelast;</para>
+        </listitem>
+        <listitem>
+          <para>de brief van 1 april 2019 van de zijde van Coty, met daarbij een als productie 26 overlegde aanvullende proceskostenopgave; </para>
+        </listitem>
+        <listitem>
+          <para>de brief van 5 april 2019 van de zijde van Coty waarbij zij mededeelt dat de rechtspersoon Coty Germany GmbH, op wiens naam de dagvaarding is uitgebracht, per 3 januari 2019 is gefuseerd en opgegaan in de rechtspersoon Coty Beauty Germany GmbH; </para>
+        </listitem>
+        <listitem>
+          <para>het e-mailbericht van 15 april 2019 van de zijde van Coty, met daarbij een als productie 26a overgelegde aanvullende proceskostenopgave en een vervangende productie 5, van welke stukken tevens exemplaren zijn overgelegd ter zitting van 16 april 2019; </para>
+        </listitem>
+        <listitem>
+          <para>de brief van 15 april 2019 van de zijde van Easycosmetic, met daarbij een als productie 7 overgelegde aanvullende proceskostenopgave;</para>
+        </listitem>
+        <listitem>
+          <para>het proces-verbaal van de op 16 april 2019 gehouden comparitie van partijen, met daaraan gehecht de door partijen ter zitting overgelegde pleitaantekeningen; </para>
+        </listitem>
+        <listitem>
+          <para>de brieven van 29 juli 2019 en 12 augustus 2019 van de zijde van Coty en van 5 augustus 2019 van de zijde van Easycosmetic, waarin zij opmerkingen hebben geplaatst bij het met toestemming van partijen buiten hun aanwezigheid opgemaakte proces-verbaal van de comparitie van partijen. </para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>Ten slotte is vonnis nader bepaald op heden.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>Coty maakt deel uit van de internationaal opererende Coty-groep. De Coty-groep is kort gezegd actief in de markt van parfumproducten, cosmetica en huidverzorging. Coty is binnen de Coty-groep verantwoordelijk voor de handhaving van intellectuele eigendomsrechten. Coty vervaardigt en verhandelt - al dan niet via dochtervennootschappen - parfumproducten onder verschillende merken. Zij heeft hiertoe van de houders van deze merken licenties verkregen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>Jil Sander GmbH (hierna: Jil Sander) is houdster van de volgende merkregistraties:</para>
+      <para />
+      <orderedlist numeration="loweralpha">
+        <listitem>
+          <para>het Uniewoordmerk JIL SANDER met registratienummer 004233003, aangevraagd op 11 januari 2005 en op 17 januari 2006 ingeschreven voor waren in klasse 3; </para>
+        </listitem>
+        <listitem>
+          <para>het Uniewoordmerk JIL SANDER met registratienummer 012754611, aangevraagd op 2 april 2014 en op 27 augustus 2014 ingeschreven voor waren en diensten in klassen 3, 6, 9, 14, 18, 24, 25, 26 en 42; </para>
+        </listitem>
+        <listitem>
+          <para>het hieronder afgebeelde Uniewoord/beeldmerk met registratienummer 012574364, aangevraagd op 7 februari 2014 en op 21 juli 2014 ingeschreven voor waren en diensten in klassen 3, 6, 9, 14, 16, 18, 20, 24, 25, 26, 28 en 42: </para>
+        </listitem>
+      </orderedlist>
+      <para />
+      <mediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="a4c30b54-03e3-44e3-82bf-55650c27b198" depth="36" width="144" format="image/png" />
+        </imageobject>
+      </mediaobject>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>De merken van Jil Sander onder a. en b. zullen hierna als de Jil Sander-woordmerken worden aangeduid en het merk onder c. als het Jil Sander-woord/beeldmerk. Gezamenlijk zullen zij ook worden aangeduid als de Jil Sander-merken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>De Jil Sander-merken zijn (onder meer) ingeschreven voor parfumproducten (in klasse 3). Coty heeft van Jil Sander een exclusieve licentie verkregen voor gebruik van de Jil Sander-merken voor parfumproducten. Daarnaast heeft zij van Jil Sander een (proces)volmacht verkregen om de Jil Sander-merken met betrekking tot waren in klasse 3 op eigen naam te handhaven.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>Zino Davidoff S.A. (hierna: Davidoff) is houdster van de volgende merkregistraties:</para>
+      <para />
+      <orderedlist numeration="loweralpha">
+        <listitem>
+          <para>het internationale woordmerk DAVIDOFF met gelding in onder meer de Europese Unie met registratienummer 467510, ingeschreven op 27 januari 1982 voor waren in klassen 3, 14, 15, 16, 18, 20, 21, 25, 33 en 34; </para>
+        </listitem>
+        <listitem>
+          <para>het hieronder afgebeelde internationale woord/beeldmerk met gelding in onder meer de Europese Unie met registratienummer 876874, ingeschreven op 7 november 2005 voor waren en diensten in klassen 3, 9, 11, 14, 16, 18, 25, 30, 33, 35, 39, 41, 42, 43, en 44:</para>
+        </listitem>
+      </orderedlist>
+      <para />
+      <mediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="f8a37a6c-003b-4a66-b567-35fc49d6737d" depth="23" width="130" format="image/png" />
+        </imageobject>
+      </mediaobject>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>Het merk van Davidoff onder a. zal hierna als het Davidoff-woordmerk worden aangeduid en het merk onder b. als het Davidoff-woord/beeldmerk. Gezamenlijk zullen zij ook worden aangeduid als de Davidoff-merken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>De Davidoff-merken zijn onder meer ingeschreven voor parfumproducten (in klasse 3). Lancaster B.V. (hierna: Lancaster), een onderneming behorende tot de Coty-groep, heeft van Davidoff een exclusieve licentie verkregen voor gebruik van de Davidoff-merken voor parfumproducten. Lancaster en Coty hebben van Davidoff tevens een (proces)volmacht verkregen om de Davidoff-merken met betrekking tot waren in klasse 3 op eigen naam te handhaven. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>De Jil Sander-woordmerken en het Davidoff-woordmerk zullen hierna gezamenlijk worden aangeduid als de Woordmerken. Het Jil Sander-woord/beeldmerk en het Davidoff-woord/beeldmerk zullen hierna gezamenlijk worden aangeduid als de Woord/beeldmerken. De Jil Sander-merken en de Davidoff-merken zullen hierna gezamenlijk ook worden aangeduid als de Merken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>Coty maakt voor de verhandeling van haar producten gebruik van een selectief distributiestelsel. Binnen een dergelijk stelsel mogen alleen distributeurs die aan bepaalde criteria voldoen en daartoe zijn aangewezen, onder zekere voorwaarden een bepaald product verkopen, waarbij het niet is toegestaan dat product aan anderen dan eindgebruikers of andere aangewezen distributeurs te verkopen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>Easycosmetic verkoopt via haar website www.easycosmetic.nl parfum- en cosmeticaproducten van ruim 250 verschillende merken. Zij maakt geen deel uit van het selectieve distributiestelsel van Coty. Voor de verzending van via internet verkochte producten aan haar klanten maakt Easycosmetic gebruik van verpakkingsdozen (hierna: de Verpakkingsdozen), waarvan hieronder afbeeldingen zijn weergegeven. </para>
+      <para />
+      <mediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="7f7a562f-222e-408c-bcaa-45216711568d" depth="208" width="545" format="image/png" />
+        </imageobject>
+      </mediaobject>
+      <para />
+      <mediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="2f422a67-672c-45e1-96d6-52520dc600ca" depth="208" width="547" format="image/png" />
+        </imageobject>
+      </mediaobject>
+      <para />
+      <mediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="2edb6b0f-8c87-41bb-9775-89cd6953076d" depth="263" width="545" format="image/png" />
+        </imageobject>
+      </mediaobject>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>Op de Verpakkingsdozen zijn in totaal 80 tekens gelijk aan verschillende merken, waaronder de Woordmerken, afgebeeld. Deze 80 tekens betreffen merken waaronder producten worden verkocht die Easycosmetic is haar assortiment heeft (gehad). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <para>De advocaat van Coty heeft Easycosmetic bij brief van 21 november 2018 onder meer - kort gezegd - gesommeerd het gebruik van de Merken op de Verpakkingsdozen te staken. Easycosmetic heeft hierop niet gereageerd.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <para>Coty heeft ten aanzien van de Verpakkingsdozen (dan wel vergelijkbare dozen) in Duitsland, Oostenrijk en Italië gerechtelijke procedures tegen aan Easycosmetic gelieerde ondernemingen aanhangig gemaakt. Op 28 juni 2018 heeft het Bundesgerichtshof het cassatieberoep tegen de afwijzing van de vorderingen van Coty (gegrond op het Davidoff-woord/beeldmerk en het merk JOOP!) afgewezen. Op 26 november 2018 is een door Coty gevraagde voorlopige voorziening (gegrond op de merken BOSS en JOOP!) door het Handelsgericht Wien toegewezen. Hiertegen is hoger beroep ingesteld. In Oostenrijk is tevens een bodemprocedure aanhangig, evenals in Italië. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het geschil</title>
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>Coty vordert, na vermindering van eis<footnote-ref linkend="_3f652440-4ef0-4fe1-854e-72eda57633c7" />, dat de rechtbank, bij vonnis uitvoerbaar bij voorraad:</para>
+      <para />
+      <parablock>
+        <para>A.	voor recht verklaart dat Easycosmetic door gebruik van de Verpakkingsdozen inbreuk heeft gemaakt op de exclusieve rechten van Coty op de Merken;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>B.	Easycosmetic beveelt iedere inbreuk op de merken van Coty, althans waarvan Coty (daaronder ook vallende een zusteronderneming van Coty) licentienemer is, met onmiddellijke ingang na betekening van dit vonnis te staken en gestaakt te houden, meer in het bijzonder door te staken en gestaakt te houden iedere inbreuk op de Jil Sander-merken en de Davidoff-merken, meer in het bijzonder door te staken en gestaakt te houden ieder gebruik van dozen zoals de Verpakkingsdozen, daaronder in ieder geval begrepen het gebruik ter versturing van producten naar consumenten en het op voorraad houden van de Verpakkingsdozen;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>C.	Easycosmetic beveelt om binnen veertien dagen na betekening van dit vonnis<footnote-ref linkend="_b21df169-3a32-4526-ad72-291512e73305" /> te doen toekomen een schriftelijke, door een gediplomeerde, onafhankelijke administrateur gecontroleerde en gewaarmerkte opgave van de volgende informatie:</para>
+      </parablock>
+      <para>a.	het aantal Verpakkingsdozen dat Easycosmetic tot aan dit vonnis heeft gebruikt;</para>
+      <para>b.	de bij Easycosmetic aanwezige voorraad van Verpakkingsdozen onder vermelding van de locatie(s) waar de Verpakkingsdozen zich bevinden en welke hoeveelheden zich op welke locatie bevinden;</para>
+      <para>c.	het aantal Verpakkingsdozen dat Easycosmetic mogelijkerwijs reeds besteld heeft en zij nog zal ontvangen;</para>
+      <para />
+      <parablock>
+        <para>D.	Easycosmetic beveelt binnen zeven dagen na het verstrekken van de onder C. bedoelde opgave de gehele voorraad van de Verpakkingsdozen op kosten van Easycosmetic en onder toezicht van een door Easycosmetic te betalen deurwaarder te vernietigen en binnen twee dagen na deze vernietiging een op kosten van Easycosmetic opgesteld proces-verbaal van constatering van de vernietiging toe te zenden aan de advocaten van Coty, mr. W.J.H. Leppink en mr. A.I.P. Martens;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>E.	Easycosmetic veroordeelt tot betaling aan Coty van een dwangsom van € 20.000 ineens voor iedere overtreding van de onder B. en/of C. en/of D. opgelegde bevelen, alsmede een dwangsom van € 10.000 voor iedere dag, een gedeelte van een dag daaronder begrepen, dat een overtreding voortduurt, dan wel - zulks ter keuze van Coty - een dwangsom van € 500 voor iedere Verpakkingsdoos waarmee in strijd met een opgelegd bevel wordt gehandeld;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>F.	Easycosmetic veroordeelt in de kosten van het geding ex artikel 1019h Rv<footnote-ref linkend="_5a7619a2-ce41-4c72-8a5f-6d5a32dc2100" />, te begroten conform de door Coty overgelegde specificatie(s), althans op een door de rechtbank in goede justitie vast te stellen bedrag, een en ander te vermeerderen met de wettelijke rente vanaf zeven dagen na betekening van dit vonnis tot de dag der algehele voldoening.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>Ter onderbouwing van haar vorderingen stelt Coty - samengevat - dat zij Easycosmetic het gebruik van de Merken op de Verpakkingsdozen kan verbieden op grond van artikel 9 lid 2 sub a tot en met c UMVo<footnote-ref linkend="_1bdbac07-5757-4784-8d95-dd41dad5c273" />. Zij voert daartoe onder meer aan dat op de Verpakkingsdozen tekens staan die gelijk zijn aan de Merken en dat Easycosmetic deze tekens gebruikt voor dezelfde waren als die waarvoor de Merken zijn ingeschreven, namelijk parfumproducten.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>Easycosmetic voert verweer en concludeert tot niet-ontvankelijkverklaring in, dan wel afwijzing van de vorderingen, met veroordeling van Coty in de proceskosten op grond van artikel 1019h Rv. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <para>Op de stellingen van partijen wordt hierna, voor zover van belang, nader ingegaan.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling</title>
+    <bridgehead role="italic">Bevoegdheid </bridgehead>
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>De rechtbank is internationaal (en relatief) bevoegd kennis te nemen van de vorderingen van Coty op grond van artikel 123 lid 1, 124 aanhef en onder a en 125 lid 1 UMVo en artikel 3 van de Uitvoeringswet EG-verordening inzake het Gemeenschapsmerk, nu Easycosmetic gevestigd is in Nederland.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Fusie</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>De rechtbank begrijpt de bij brief van 5 april 2019 gedane mededeling van Coty aldus dat Coty Beauty Germany GmbH door fusie het vermogen van Coty Germany GmbH onder algemene titel heeft verkregen en dat de procedure op naam van Coty Beauty Germany GmbH dient te worden voortgezet. Easycosmetic heeft hiertegen geen bezwaar gemaakt en is hierdoor niet in haar belangen geschaad, zodat Coty Beauty Germany GmbH in deze procedure als eisende partij wordt aangemerkt.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Merkinbreuk</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>Tussen partijen is niet in geschil dat Easycosmetic op de Verpakkingsdozen gebruik maakt van tekens die gelijk zijn aan de Merken. Dit geldt zowel ten aanzien van de Woordmerken als de Woord/beeldmerken<footnote-ref linkend="_f1763f52-be83-4bd0-8fe3-ac77e20e8ab9" />. Evenmin is in geschil dat Easycosmetic de tekens in het economisch verkeer gebruikt voor waren gelijk aan die waarvoor de Merken zijn ingeschreven, te weten parfumproducten. Aldus staat vast dat voldaan wordt aan de voorwaarden van artikel 9 lid 2 sub a UMVo, op grond waarvan Coty Easycosmetic in beginsel het gebruik van de tekens op de Verpakkingsdozen kan verbieden. </para>
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <para>De vraag die partijen vervolgens verdeeld houdt, is of Easycosmetic zich kan beroepen op de uitzondering van artikel 15 lid 1 UMVo. Op grond van dat artikelonderdeel verleent een Uniemerk de houder niet het recht het gebruik daarvan te verbieden voor waren die onder dit merk door de houder of met diens toestemming in de EER<footnote-ref linkend="_c0b67fdd-2b27-4486-80b4-2e5f7a8af01f" /> in de handel zijn gebracht. Artikel 15 lid 2 UMVo bepaalt vervolgens dat lid 1 niet van toepassing is wanneer er voor de houder gegronde redenen zijn om zich te verzetten tegen verdere verhandeling van de waren, met name wanneer de toestand van de waren, nadat zij in de handel zijn gebracht, gewijzigd of verslechterd is. Partijen gaan er in deze zaak vanuit dat de parfumproducten die Easycosmetic verhandelt, door Coty of met haar toestemming in de EER in de handel zijn gebracht. Daarmee is sprake van zogenoemde uitgeputte waar, waarop de regeling van artikel 15 UMVo betrekking heeft. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <para>De regeling betreffende uitputting moet, zo volgt uit jurisprudentie van het Hof van Justitie van de Europese Unie, worden uitgelegd in het licht van de verdragsbepalingen inzake het vrije verkeer van goederen en heeft tot doel te voorkomen dat de merkhouders in staat worden gesteld de nationale markten af te schermen, en aldus het voortbestaan van eventueel tussen de Lidstaten bestaande prijsverschillen te bevorderen. Indien het recht om een merk voor de aankondiging van de verdere verhandeling te gebruiken niet op dezelfde wijze werd uitgeput als het recht van wederverkoop, zou wederverkoop aanzienlijk moeilijker worden en zou de doelstelling van de uitputtingsregel in gevaar worden gebracht. De artikelen 9 en 15 UMVo moeten daarom aldus worden uitgelegd, dat wanneer van een merk voorziene producten door de houder van dat merk of met zijn toestemming in de EER in de handel zijn gebracht, het een wederverkoper niet alleen vrijstaat deze producten door te verkopen, doch eveneens het merk te gebruiken om de verdere verhandeling van deze producten bij het publiek aan te kondigen<footnote-ref linkend="_b72c573d-b717-4e03-aa71-241395e8ac7d" />. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6.</nr>
+      <para>De uitputtingsregel is niet van toepassing als de merkhouder zich kan beroepen op een gegronde reden als bedoeld in artikel 15 lid 2 UMVo. Een dergelijke reden bestaat in het kader van de aankondiging van de verdere verhandeling van uitgeputte producten onder meer wanneer wordt aangetoond dat het gebruik van het merk in het reclamemateriaal van de wederverkoper de reputatie van het merk ernstig schaadt<footnote-ref linkend="_30181a5e-bb39-441b-ad74-b1e403845ba6" />. Coty beroept zich in deze procedure (anders dan in de procedure in Duitsland) uitdrukkelijk niet op deze grond. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <para>Van een gegronde reden is tevens sprake wanneer de wederverkoper, door zijn advertentie waarin hij gebruik maakt van een teken dat gelijk is aan of overeenstemt met een merk, de indruk wekt dat er een economische band bestaat tussen hem en de merkhouder, meer in het bijzonder dat de onderneming van de wederverkoper tot het distributienet van de merkhouder behoort of dat er een bijzondere band tussen de twee ondernemingen bestaat. Een advertentie die een dergelijke indruk kan wekken is immers niet noodzakelijk om de verdere verhandeling van waren die door of met toestemming van de merkhouder onder het merk op de markt zijn gebracht, en dus de bereiking van het doel van de uitputtingsregel, te verzekeren<footnote-ref linkend="_e7252fc6-08f7-498d-87be-dd43a4525482" />. Het enkele feit dat een wederverkoper voordeel haalt uit het gebruik van het merk van een ander doordat de, overigens correcte en loyale, reclame voor de wederverkoop van de waren van dat merk zijn eigen activiteit een kwaliteitsuitstraling geeft, vormt geen gegronde reden in de zin van artikel 15 lid 2 UMVo<footnote-ref linkend="_cfef5624-08de-4d79-9ae0-4e8214912601" />.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8.</nr>
+      <para>Coty beroept zich er op dat het gebruik van de Merken op de Verpakkingsdozen de suggestie wekt dat een commerciële band bestaat tussen de merkhouder en Easycosmetic. De vraag of reclame voor uitgeputte waar de indruk kan wekken dat een economische band tussen de wederverkoper en de merkhouder bestaat, is een feitelijke vraag, die op grond van de omstandigheden van elk concreet geval moet worden beoordeeld<footnote-ref linkend="_1d2863a9-14ff-42f1-aefc-1f5d9a0a3a84" />. Gelet daarop ziet de rechtbank geen aanleiding voor het stellen van prejudiciële vragen aan het Hof van Justitie van de Europese Unie, zoals Coty heeft voorgesteld voor het geval de rechtbank het niet eens zou zijn met haar uitleg van de jurisprudentie op dit punt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9.</nr>
+      <para>Coty stelt dat het gebruik van de Merken op de Verpakkingsdozen de suggestie van een commerciële band wekt op grond van de volgende omstandigheden: </para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>het gebruik is niet gekoppeld aan een reclame-uiting voor een concreet product; </para>
+        </listitem>
+        <listitem>
+          <para>het betreft reclame in algemene zin voor de onderneming van Easycosmetic; </para>
+        </listitem>
+        <listitem>
+          <para>het gebruik heeft tot doel de consument ervan te overtuigen dat hij er goed aan heeft gedaan een aankoop te doen bij Easycosmetic; </para>
+        </listitem>
+        <listitem>
+          <para>de tekens zijn niet neutraal afgebeeld, maar haken aan bij de beeldmerken, waardoor Easycosmetic de <emphasis role="italic">look&amp;feel</emphasis> van de Merken tracht over te nemen; </para>
+        </listitem>
+        <listitem>
+          <para>het gebruik volgt op overdadig gebruik van de merken op de website van Easycosmetic; </para>
+        </listitem>
+        <listitem>
+          <para>de Verpakkingsdozen worden ook gebruikt bij de verzending van producten van andere merken. </para>
+        </listitem>
+      </itemizedlist>
+      <para>Daarnaast wijst Coty erop dat de Verpakkingsdozen afwijken van (neutrale) dozen die andere <emphasis role="italic">parfumdiscounters</emphasis> gebruiken voor de verzending van hun producten, zodat Easycosmetic, die als enige aan merken gelijke tekens op haar dozen gebruikt, de indruk wekt van een commerciële band met de merkhouders. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.10.</nr>
+      <para>Easycosmetic voert aan dat haar gebruik van de Merken op de Verpakkingsdozen een informatieve en aankondigende functie heeft. Zij stelt dat het in de parfum- en cosmeticabranche gebruikelijk is om de consument te informeren over welke merken er in het gehele assortiment verkrijgbaar zijn, waarbij (producten van) al deze merken naast elkaar worden getoond. Easycosmetic stelt dat het haar is toegestaan aan te kondigen welke (uitgeputte) merkproducten zij in haar assortiment heeft, waarbij het niet vereist is dat die reclame direct betrekking heeft op een specifiek product. De Verpakkingsdozen vormen voor haar als webwinkel, die geen fysieke winkel heeft en daarmee minder mogelijkheden om klanten te informeren over het assortiment, een extra contactmoment om haar klanten te wijzen op haar (overige) assortiment, met het oog op aankopen in de toekomst, aldus Easycosmetic.   </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.11.</nr>
+      <para>Het is onmiskenbaar zo, en in zoverre volgt de rechtbank het betoog van Easycosmetic, dat met het vermelden van de Merken op de Verpakkingsdozen  Easycosmetic informatie verschaft over de (merk)producten in haar assortiment. Dat neemt echter niet weg dat de wijze waarop Easycosmetic dit doet ook - en ten onrechte - de indruk kan wekken dat sprake is van een economische band tussen haar en de merkhouder. Daartoe is het volgende redengevend. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.12.</nr>
+      <para>De Merken zijn aangebracht op zowel de binnen- als de buitenzijde van de Verpakkingsdozen, te midden van vele (80 van de ruim 250 verschillende merken waarvan Easycosmetic producten in haar assortiment heeft) andere tekens die gelijk zijn aan over het algemeen luxe cosmetica- en parfummerken, waarmee de dozen zijn bezaaid. De dikte en grootte van de gebruikte letters varieert per teken en sluit steeds aan bij (de dikte en grootte van de letters in) de beeldmerken van de verschillende gebruikte merken (waaronder de Woord/beeldmerken), zoals volgt uit de volgende door Coty overgelegde vergelijking:</para>
+      <para />
+      <mediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="c0c72dc3-00be-49f0-a950-2377c68a3cc3" depth="177" width="456" format="image/png" />
+        </imageobject>
+      </mediaobject>
+      <para />
+      <mediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="071ffd16-1641-4e00-b99d-22e9c934918c" depth="296" width="219" format="image/png" />
+        </imageobject>
+      </mediaobject>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.13.</nr>
+      <para>Het lettertype van alle op de Verpakkingsdozen gebruikte tekens is hetzelfde als dat waarin de handelsnaam van Easycosmetic - zowel op de Verpakkingsdozen als in andere uitingen, zoals op haar website - en haar <emphasis role="italic">slogan</emphasis> “Beauty for Less” is weergegeven. Op de buitenzijde-zijkanten van de Verpakkingsdozen staan deze handelsnaam en slogan in contrasterende kleuren (zwart en oranje, tegen een witte achtergrond) prominent in een afgescheiden vlak onder de afgebeelde merken vermeld. De verschillende aan merken gelijke tekens zijn daarboven - op de zijkant en bovenkant van de dozen - weergegeven tegen een achtergrond met dezelfde oranje kleur als het woord “easy” in de handelsnaam van Easycosmetic, in een lichtere tint oranje. Op de binnenzijde-zijkanten van de Verpakkingsdozen zijn de aan merken gelijke tekens in een grijstint weergegeven tegen een zwarte achtergrond, waarbij zij het eveneens zwarte bodemvlak met daarop in opvallende witte letters centraal geplaatst de handelsnaam Easycosmetic omsluiten. In de Verpakkingsdozen worden in de webshop van Easycosmetic bestelde (merk)producten geleverd, waarbij geldt dat, zoals Easycosmetic niet heeft betwist, zij de na <emphasis role="italic">parfumdiscounter</emphasis> is die dergelijk merkgebruik op verpakkingen van internetaankopen toepast. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.14.</nr>
+      <para>Aldus wordt door de combinatie van de Merken met een veelheid aan bij elkaar geplaatste tekens die gelijk zijn aan de (over het algemeen) luxe cosmetica- en parfummerken, alle weergegeven met een ‘eigen’ dikte en grootte van letters vergelijkbaar met de daarbij horende beeldmerken, nadrukkelijk aansluiting gezocht bij de herkomst van de verschillende merken, oftewel bij de verschillende merkhouders en de door die merkhouders opgebouwde reputatie, waaronder die van de Merken. Tegelijkertijd wordt die reputatie, door het voor wat betreft lettertype en kleur integreren van de Merken en de verschillende aan merken gelijke tekens met de huisstijl van Easycosmetic en de prominente plaats van haar handelsnaam en slogan naast en omringd door al die aan merken gelijke tekens, toegetrokken naar (de onderneming van) Easycosmetic. Het hiervoor omschreven gebruik van de Merken door Easycosmetic op de Verpakkingsdozen levert op die manier het overhevelen van de aantrekkingskracht en de reputatie van de Merken naar Easycosmetic op, zodanig dat daarmee bij het publiek - dat niet gewend is aan deze wijze van adverteren - de suggestie kan worden gewekt van een economische band met de merkhouder. Dit wordt versterkt doordat het merkgebruik plaatsvindt na een specifieke aankoop en ook los staat van de aanbieding van een specifiek product. Dit merkgebruik door Easycosmetic op de Verpakkingsdozen gaat op deze manier verder dan het aankondigen van de verdere verhandeling van uitgeputte waar en daarmee verder dan het bereiken van het doel van de uitputtingsregel. Easycosmetic kan zich voor het gebruik van de Merken op de Verpakkingsdozen dan ook niet op die regel beroepen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.15.</nr>
+      <para>Dat Easycosmetic hetzelfde gebruik toepast voor veel aan merken gelijke tekens en dus niet de nadruk wordt gelegd op slechts één of een beperkt aantal merken, maakt het voorgaande niet anders, integendeel. Easycosmetic geeft immers ook zelf aan dat het in de parfumerie- en cosmeticabranche als normaal geldt om het gehele assortiment ‘uit te stallen’ en aangenomen kan worden dat het in die branche niet ongebruikelijk is om met (houders van) meerdere merken banden aan te gaan. Dat het, zoals Easycosmetic aanvoert, voor haar (internet)klanten niet uitmaakt of zij al dan niet een economische band met de merkhouder heeft, doet voorts niet af aan het gerechtvaardigde belang van Coty, die heeft gekozen voor een selectief distributiestelsel en de onterechte indruk van een dergelijke band met Easycosmetic wil vermijden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.16.</nr>
+      <parablock>
+        <para>Gelet op het voorgaande komt de rechtbank niet toe aan de overige door Coty (subsidiair) aangevoerde gegronde redenen en evenmin aan haar subsidiaire grondslagen, zodat al om die reden de ook in dat kader door Coty opgeworpen (prejudicieel te stellen) vragen buiten beschouwing kunnen blijven. </para>
+        <para>
+          <emphasis role="italic">Vorderingen </emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Verbod</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.17.</nr>
+      <para>Nu uit het voorgaande volgt dat zich een gegronde reden als bedoeld in artikel <?linebreak?>15 lid 2 UMVo voordoet, komt Easycosmetic geen beroep toe op de uitputtingsregel van artikel 15 lid 1 UMVo. Dit betekent dat Coty Easycosmetic het gebruik van de Merken op de Verpakkingsdozen kan verbieden op grond van artikel 9 lid 2 sub a UMVo. Het door Coty gevorderde inbreukverbod (vordering B.) komt dan ook voor toewijzing in aanmerking, doch uitsluitend voor zover het betreft de merken waarop Coty zich in deze procedure heeft beroepen, te weten de onder 2.2 en 2.5 weergegeven merken (de Merken). Omdat de Merken zich op de Verpakkingsdozen bevinden als gedefinieerd onder 2.10, strekt het verbod zich uit tot het gebruik van die Verpakkingsdozen. Voor zover Coty tevens heeft bedoeld een verbod te vorderen ten aanzien van andere, niet in de dagvaarding omschreven, merken waarvan zij licentieneemster of anderszins vorderingsgerechtigd is, is deze vordering te onbepaald en onvoldoende onderbouwd zodat de vordering in zoverre wordt afgewezen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.18.</nr>
+      <para>Om Easycosmetic voldoende tijd te geven om haar verplichtingen na te komen en executieproblemen te voorkomen, zal de termijn waarbinnen zij aan het verbod moet voldoen worden bepaald op zeven dagen na betekening van dit vonnis. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.19.</nr>
+      <para>Coty heeft niets gesteld ten aanzien van de territoriale reikwijdte van het gevorderde verbod en Easycosmetic heeft op dit punt geen verweer gevoerd. Nu een verbod op grond van een Uniemerk<footnote-ref linkend="_1eb72a71-898e-4428-af0d-9c1eabd6bb8d" /> zich in beginsel uitstrekt tot het gehele grondgebied van de Europese Unie<footnote-ref linkend="_e04e399d-047c-4b17-b5fd-c3e09eb011f0" /> en niet is gesteld of gebleken dat aanleiding bestaat om daarvan in deze zaak af te wijken, zal - ter voorkoning van eventuele executieproblemen - in het dictum uitdrukkelijk worden opgenomen dat het verbod, dat zich richt tegen Easycosmetic, geldt voor de Europese Unie.   </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.20.</nr>
+      <para>Coty vordert te bepalen dat het verbod zich (tevens) uitstrekt tot het op voorraad houden van de dozen. Dit komt, gelet op artikel 9 lid 3 sub b UMVo, in beginsel voor toewijzing in aanmerking. Daarbij wordt opgemerkt dat het in voorraad houden van de dozen in afwachting van de onder vordering C. en D. bedoelde opgave en vernietiging, niet onder de reikwijdte het verbod valt.  </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Verklaring voor recht</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.21.</nr>
+      <para>De onder A. gevorderde verklaring voor recht zal worden afgewezen. Coty heeft onvoldoende aannemelijk gemaakt dat zij bij deze vordering - naast het toe te wijzen inbreukverbod - voldoende belang heeft. Dat zij een duidelijk antwoord wenst op de vraag of het gebruik van de Merken op de Verpakkingsdozen is toegestaan, zoals Coty heeft aangevoerd, is daarvoor onvoldoende. Met de bovenstaande beoordeling in samenhang met het toe te wijzen verbod is dat antwoord immers al gegeven. </para>
+      <para />
+      <para />
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Nevenvorderingen </emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.22.</nr>
+      <para>De vordering tot informatieverstrekking (vordering C.) is door Easycosmetic niet betwist en komt overeenkomstig artikel 129 lid 2 UMVo jo. artikel 2.22 lid 4 BVIE<footnote-ref linkend="_57b1e91a-1552-44a4-8021-8cef3ff0ce16" /> voor toewijzing in aanmerking. De gevorderde controle en waarmerking van de opgave door een gediplomeerde, onafhankelijke administrateur zal worden afgewezen. Ervan uitgaande dat een dergelijke administrateur dient uit te gaan van de administratie van Easycosmetic en niet kan instaan voor de juistheid daarvan, geldt dat niet gesteld of gebleken is dat in het onderhavige geval de beperkte zekerheid van de gevorderde controle en waarmerking de kosten daarvan rechtvaardigt. Toegewezen zal worden dat Easycosmetic zelf een juiste en volledige opgave dient te doen, zo veel mogelijk onderbouwd aan de hand van schriftelijke  bescheiden. Om executieproblemen te voorkomen zal de termijn waarbinnen de opgave moet worden gedaan worden gesteld op vier weken na betekening van dit vonnis. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.23.</nr>
+      <para>De vordering tot vernietiging (vordering D.) zal als evenmin betwist overeenkomstig artikel 129 lid 2 UMVo jo. artikel 2.22 lid 1 BVIE worden toegewezen als hierna in het dictum vermeld. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.24.</nr>
+      <para>Aan de bevelen zullen zoals gevorderd dwangsommen worden verbonden, die zullen worden gematigd en gemaximeerd zoals hierna vermeld. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Proceskosten </emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.25.</nr>
+      <para>Easycosmetic zal als de in het ongelijk gestelde partij worden veroordeeld in de proceskosten. Coty vordert veroordeling van Easycosmetic in de redelijke en evenredige kosten van deze procedure op grond van artikel 1019h Rv. Zij heeft opgave gedaan van de  werkelijk gemaakte kosten van (exclusief verschotten) € 57.371,15. Coty stelt zich evenwel op het standpunt dat het Indicatietarief voor een complexe bodemzaak<footnote-ref linkend="_d5ab4e0f-29f6-4ccc-9f70-f311899e1b90" />, te weten € 35.000,-dient te worden toegepast, gelet op het juridisch complexe onderwerp van de zaak. Ook Easycosmetic heeft zich (uiteindelijk) op het standpunt gesteld dat de zaak complex is (geworden). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.26.</nr>
+      <para>De rechtbank acht in deze procedure het Indicatietarief voor een normale zaak<footnote-ref linkend="_af6a3bf0-72ec-4e9f-b2dd-8b400e2a5fd8" /> van € 17.500,- als redelijke en evenredige proceskosten toewijsbaar. Daarbij is onder meer gelet op het (relatief) beperkte aantal proceshandelingen en producties, het overzichtelijke feitencomplex en het aantal juridische grondslagen. Dat Coty de zaak als een (juridisch) principiële kwestie ziet en de comparitie heeft plaatsgevonden ten overstaan van een meervoudige kamer, maakt op zichzelf bezien niet dat sprake is van een complexe zaak. De omvang van het verweer en het - voor zover thans mogelijk - in te schatten geldelijke belang van de zaak geven daartoe in het onderhavige geval evenmin aanleiding. De proceskosten van Coty worden derhalve begroot op een bedrag van € 17.500,- aan kosten voor werkzaamheden van de advocaten, te vermeerderen met een bedrag van € 81,- aan kosten van de dagvaarding en een bedrag van € 626,- aan griffierecht, derhalve in totaal op <?linebreak?>€ 18.207,-. De gevorderde wettelijke rente over de proceskosten zal worden toegewezen vanaf veertien dagen na de datum van dit vonnis. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para>De rechtbank</para>
+    <para />
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>beveelt Easycosmetic binnen zeven dagen na betekening van dit vonnis in de Europese Unie iedere inbreuk op de (hiervoor onder 2.2 en 2.5 genoemde) Merken te staken en gestaakt te houden, in het bijzonder door zich te onthouden van het gebruik van de Verpakkingsdozen, daaronder in ieder geval begrepen het gebruik daarvan ter versturing van producten naar consumenten en het daartoe op voorraad houden van de Verpakkingsdozen;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>beveelt Easycosmetic een dwangsom te betalen van € 10.000,- voor iedere dag (een gedeelte van een dag als een gehele gerekend) dat zij in strijd handelt met het onder 5.1 geformuleerde bevel, dan wel, ter keuze van Coty, van € 500,- per exemplaar van de Verpakkingsdozen, met een maximum van € 500.000,-;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>beveelt Easycosmetic om binnen vier weken na betekening van dit vonnis juist en volledig, zo veel mogelijk onderbouwd aan de hand van schriftelijke bescheiden, aan de advocaten van Coty, mr. W.J.H. Leppink en mr. A.I.P. Martens, schriftelijk opgave te doen van: </para>
+      <para>a.	het aantal Verpakkingsdozen dat Easycosmetic tot aan de datum van dit vonnis heeft gebruikt voor de verhandeling van haar producten;</para>
+      <para>b.	de bij Easycosmetic aanwezige voorraad van Verpakkingsdozen onder vermelding van de locatie(s) waar de Verpakkingsdozen zich bevinden en welke hoeveelheden zich op welke locatie bevinden;</para>
+      <para>c.	het aantal Verpakkingsdozen dat Easycosmetic reeds besteld heeft en nog zal ontvangen;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.4.</nr>
+      <para>beveelt Easycosmetic om binnen zeven dagen na het verstrekken van de onder 5.3 bedoelde opgave de gehele voorraad van de Verpakkingsdozen op kosten van Easycosmetic en onder toezicht van een door Easycosmetic te betalen deurwaarder te vernietigen en binnen twee dagen na deze vernietiging een op kosten van Easycosmetic opgesteld proces-verbaal van constatering van de vernietiging toe te zenden aan de advocaten van Coty, <?linebreak?>mr. W.J.H. Leppink en mr. A.I.P. Martens;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.5.</nr>
+      <para>beveelt Easycosmetic een dwangsom te betalen van € 1.000,- voor iedere dag <?linebreak?>(een gedeelte van een dag als een gehele gerekend) dat zij in strijd handelt met de onder 5.3 en 5.4 geformuleerde bevelen, met een maximum van € 100.000,-;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.6.</nr>
+      <para>veroordeelt Easycosmetic in de kosten van de procedure, aan de zijde van Coty tot op heden begroot op € 18.207,-, te vermeerderen met de wettelijke rente als bedoeld in artikel 6:119 BW<footnote-ref linkend="_8969fed8-66be-430f-be99-b5c737c5170c" /> over dit bedrag met ingang van de vijftiende dag na dit vonnis tot de dag van volledige betaling;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.7.</nr>
+      <para>verklaart dit vonnis tot zover uitvoerbaar bij voorraad;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.8.</nr>
+      <para>wijst het meer of anders gevorderde af. </para>
+      <para />
+      <para />
+      <parablock>
+        <para>Dit vonnis is gewezen door mr. M.J.J. Visser, mr. J.Th. van Walderveen en mr. M. Knijff en in het openbaar uitgesproken door mr. D. Nobel, rolrechter, op 25 maart 2020. </para>
+      </parablock>
+    </paragroup>
+  </section>
+  <footnote id="_3f652440-4ef0-4fe1-854e-72eda57633c7" label="1">
+    <para>Coty heeft ter gelegenheid van de comparitie van partijen de vordering betreffende veroordeling tot vergoeding van schade op te maken bij staat niet langer gehandhaafd</para>
+  </footnote>
+  <footnote id="_b21df169-3a32-4526-ad72-291512e73305" label="2">
+    <para>De rechtbank begrijpt: aan (de advocaten van) Coty</para>
+  </footnote>
+  <footnote id="_5a7619a2-ce41-4c72-8a5f-6d5a32dc2100" label="3">
+    <para>Wetboek van Burgerlijke Rechtsvordering </para>
+  </footnote>
+  <footnote id="_1bdbac07-5757-4784-8d95-dd41dad5c273" label="4">
+    <para>Verordening (EU) 2017/1001 van het Europees Parlement en de Raad van 14 juni 2017 inzake het Uniemerk (inwerkingtreding 6 juli 2017, van kracht vanaf 1 oktober 2017) </para>
+  </footnote>
+  <footnote id="_f1763f52-be83-4bd0-8fe3-ac77e20e8ab9" label="5">
+    <para>Zie in dit verband HvJ 20 maart 2003, ECLI:EU:C:2003:169 (Arthur &amp; Félicie), r.o. 54: een teken is gelijk aan een merk wanneer het zonder wijziging of toevoeging alle bestanddelen van het merk afbeeldt, of wanneer het in zijn geheel beschouwd verschillen vertoont die dermate onbeduidend zijn dat zij aan de aandacht van de gemiddelde consument kunnen ontsnappen</para>
+  </footnote>
+  <footnote id="_c0b67fdd-2b27-4486-80b4-2e5f7a8af01f" label="6">
+    <para>Europese Economische Ruimte</para>
+  </footnote>
+  <footnote id="_b72c573d-b717-4e03-aa71-241395e8ac7d" label="7">
+    <para>HvJ 4 november 2011, ECLI: EU:C:1997:517 (Dior/Evora), r.o. 37 en 38 </para>
+  </footnote>
+  <footnote id="_30181a5e-bb39-441b-ad74-b1e403845ba6" label="8">
+    <para>HvJ 4 november 2011, ECLI: EU:C:1997:517 (Dior/Evora), r.o. 46 en HvJ 8 juli 2010, ECLI:EU:C:2010:416 (Portakabin/Primakabin), r.o. 79</para>
+  </footnote>
+  <footnote id="_e7252fc6-08f7-498d-87be-dd43a4525482" label="9">
+    <para>HvJ 23 februari 1999, ECLI:EU:C:1999:82 (BMW/Deenik), r.o. 51 en 52 en HvJ 8 juli 2010, ECLI:EU:C:2010:416 (Portakabin/Primakabin), r.o. 80</para>
+  </footnote>
+  <footnote id="_cfef5624-08de-4d79-9ae0-4e8214912601" label="10">
+    <para>HvJ 8 juli 2010, ECLI:EU:C:2010:416 (Portakabin/Primakabin), r.o. 89 en HvJ 23 februari 1999, ECLI:EU:C:1999:82 (BMW/Deenik), r.o. 53</para>
+  </footnote>
+  <footnote id="_1d2863a9-14ff-42f1-aefc-1f5d9a0a3a84" label="11">
+    <para>HvJ 23 februari 1999, ECLI:EU:C:1999:82 (BMW/Deenik), r.o. 55 </para>
+  </footnote>
+  <footnote id="_1eb72a71-898e-4428-af0d-9c1eabd6bb8d" label="12">
+    <para>Waaronder in dit verband ook begrepen een internationaal merk met gelding in de Europese Unie</para>
+  </footnote>
+  <footnote id="_e04e399d-047c-4b17-b5fd-c3e09eb011f0" label="13">
+    <para>HvJ 12 april 2011, ECLI:EU:C:2011:238 (DHL/Chronopost), r.o. 44-50. </para>
+  </footnote>
+  <footnote id="_57b1e91a-1552-44a4-8021-8cef3ff0ce16" label="14">
+    <para>Benelux-verdrag inzake de intellectuele eigendom (merken en tekeningen of modellen)</para>
+  </footnote>
+  <footnote id="_d5ab4e0f-29f6-4ccc-9f70-f311899e1b90" label="15">
+    <para>Indicatietarieven in IE-zaken, versie 1 april 2017, categorie II.a Bodemzaken, onder d. </para>
+  </footnote>
+  <footnote id="_af6a3bf0-72ec-4e9f-b2dd-8b400e2a5fd8" label="16">
+    <para>Indicatietarieven in IE-zaken, versie 1 april 2017, categorie II.a Bodemzaken, onder c. </para>
+    <para />
+  </footnote>
+  <footnote id="_8969fed8-66be-430f-be99-b5c737c5170c" label="17">
+    <para>Burgerlijk Wetboek </para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>
