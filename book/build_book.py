@@ -54,6 +54,10 @@ CITATION_KEYS = [
     'NVWA2024Intervention', 'OPSS2024SUE', 'EuropeanParliamentCouncil2016GDPR',
     'UnitedKingdom2013Enforcement', 'EuropeanCommission2024SafetyGate', 'EuropeanCommission2024RecallTemplate',
     'OPSS2026BusinessNotifications', 'OPSS2026MicellarRecall',
+    'EuropeanCommissionICSMS', 'EuropeanParliamentCouncil2011Comitology',
+    'EuropeanCommissionCosmeticsContacts', 'EuropeanCommission2019AlternativesReport',
+    'EuropeanParliamentCouncil2012Standardisation', 'UnitedKingdom2021DesignatedCosmeticsStandards',
+    'Spain2015CosmeticsPenalties', 'NetherlandsCosmeticsFines', 'Council1976CosmeticsDirective',
 ]
 ESCAPES = str.maketrans({
     '\\': r'\textbackslash{}', '&': r'\&', '%': r'\%', '$': r'\$',
@@ -73,6 +77,7 @@ PREAMBLE = r'''
 \usepackage{microtype}
 \usepackage{enumitem}
 \usepackage{needspace}
+\usepackage{etoolbox}
 \usepackage{xcolor}
 \usepackage{fancyhdr}
 \usepackage{titlesec}
@@ -98,6 +103,10 @@ PREAMBLE = r'''
 \setlength{\parskip}{5pt plus 1pt}
 \setlength{\headheight}{15pt}
 \setcounter{tocdepth}{0}
+\makeatletter
+\patchcmd{\l@chapter}{\setlength\@tempdima{1.5em}}{\setlength\@tempdima{2.7em}}{}%
+  {\PackageError{SmartControlCosmetics}{Cannot set width of chapter numbers in the contents}{}}
+\makeatother
 \setlist{itemsep=3pt,topsep=4pt,leftmargin=*}
 \setlength{\emergencystretch}{1.5em}
 \fancypagestyle{running}{%
@@ -124,7 +133,7 @@ PREAMBLE = r'''
 \vspace{3mm}
 {\large European Union, Spain, the Netherlands and the United Kingdom\par}
 \vfill
-{\small Manuscript draft\par}
+{\small Edition of 29.11.2026\par}
 \clearpage
 \tableofcontents
 \clearpage
@@ -197,8 +206,9 @@ def chapter(source):
             numbered = re.fullmatch(r'[IVXLCDM]+\.\d+\. (.+)', title)
             level = 'section' if len(marker) == 2 else 'subsection'
             star = '' if numbered else '*'
-            if level == 'section' and title.startswith('Annex '):
-                chunks.append(r'\needspace{8\baselineskip}')
+            if level == 'section':
+                reserve = 8 if title.startswith('Annex ') else 5
+                chunks.append(rf'\needspace{{{reserve}\baselineskip}}')
             title = named_title(numbered[1] if numbered else title, source)
             chunks.append('\\' + level + star + '{' + title + '}')
         elif block.startswith('>'):
@@ -231,7 +241,7 @@ def build_tex(paths, references):
     appendix = (r'\clearpage\phantomsection\addcontentsline{toc}{chapter}{Bibliography}'
                 + '\n' + r'\begingroup\interlinepenalty=10000')
     return configured.strip() + '\n\n' + written + '\n\n' + appendix + '\n' + (
-        r'\begin{thebibliography}{99}' + '\n' + r'\small\setlength{\itemsep}{4pt plus 1pt}' + '\n' + definition + '\n\n' +
+        rf'\begin{{thebibliography}}{{{len(references)}}}' + '\n' + r'\small\setlength{\itemsep}{4pt plus 1pt}' + '\n' + definition + '\n\n' +
         r'\end{thebibliography}' + '\n' + r'\endgroup' + '\n' + r'\end{document}' + '\n'
     )
 

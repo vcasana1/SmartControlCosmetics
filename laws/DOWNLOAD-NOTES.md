@@ -15,4 +15,6 @@ The REACH collection includes the full Official Journal republication correcting
 
 The [Commission cosmetovigilance collection](https://single-market-economy.ec.europa.eu/sectors/cosmetics/market-surveillance_en) is archived, together with the Commission reporting guidelines, Forms A and C, and the instructions for Forms A and C from official national authorities. The downloadable national SUE contact list, Form B and the Form B instructions remained unavailable on 29.11.2026. The collection links to those documents.
 
+The [Commission cosmetics overview](https://single-market-economy.ec.europa.eu/sectors/cosmetics_en#contacts) is archived. Its separate download for the Article 34 directory of competent authorities and poison centres did not resolve on 29.11.2026. The book links to the overview and to the relevant national authorities.
+
 GitHub's secret scanner rejected two UK legislative XML files containing publisher-generated reference identifiers. The archive contains the official printer PDFs for S.I. 2019/758 and S.I. 2009/2824, with the revised text available from the publisher links in the index. Other affected UK XML snapshots have repository-local technical identifiers. The legislative and editorial text nodes were checked against the original XML and are unchanged. The index retains the original download link and checksum for each adapted file.

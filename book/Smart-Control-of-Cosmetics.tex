@@ -4,6 +4,7 @@
 \usepackage{microtype}
 \usepackage{enumitem}
 \usepackage{needspace}
+\usepackage{etoolbox}
 \usepackage{xcolor}
 \usepackage{fancyhdr}
 \usepackage{titlesec}
@@ -29,6 +30,10 @@
 \setlength{\parskip}{5pt plus 1pt}
 \setlength{\headheight}{15pt}
 \setcounter{tocdepth}{0}
+\makeatletter
+\patchcmd{\l@chapter}{\setlength\@tempdima{1.5em}}{\setlength\@tempdima{2.7em}}{}%
+  {\PackageError{SmartControlCosmetics}{Cannot set width of chapter numbers in the contents}{}}
+\makeatother
 \setlist{itemsep=3pt,topsep=4pt,leftmargin=*}
 \setlength{\emergencystretch}{1.5em}
 \fancypagestyle{running}{%
@@ -55,7 +60,7 @@
 \vspace{3mm}
 {\large European Union, Spain, the Netherlands and the United Kingdom\par}
 \vfill
-{\small Manuscript draft\par}
+{\small Edition of 29.11.2026\par}
 \clearpage
 \hypertarget{book-contents}{}\tableofcontents
 \clearpage
@@ -65,6 +70,8 @@
 \chapter*{Introduction}\label{book:introduction}\zlabel{book:introduction-physical}\addcontentsline{toc}{chapter}{Introduction}
 
 When a cosmetic product reaches the consumer, its label tells them what it contains, how to use it and what they can expect from it. The responsible person must be able to account for the decisions behind that label. Which formulation was assessed? How was it manufactured? What supports the safety conclusion and the effects claimed for the product? The Product Information File (PIF) brings together the evidence needed to answer those questions for the product actually placed on the market \cite{EuropeanParliamentCouncil2009}.
+
+\needspace{5\baselineskip}
 
 \section*{What the file contains}
 
@@ -82,11 +89,15 @@ Article 11(2) identifies five parts of the file \cite{EuropeanParliamentCouncil2
 
 Annex I divides the CPSR into Part A, which records the safety information, and Part B, which records the safety assessment and its reasoning. The PIF holds that report alongside the other evidence listed above. Article 13 sets out a separate duty to notify prescribed information before placing the product on the market \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport}.
 
+\needspace{5\baselineskip}
+
 \section*{The markets covered}
 
 The book uses the EU Cosmetics Regulation as its starting point. It then examines the rules that apply when a business supplies a product in Spain, the Netherlands or the United Kingdom. The UK discussion covers Great Britain and Northern Ireland separately. Great Britain applies its assimilated and amended version of the cosmetics regulation. In Northern Ireland, the EU Cosmetics Regulation applies under the Windsor Framework. The two UK routes can therefore differ in matters such as product notification and ingredient restrictions \cite{OPSS2026}.
 
 Language illustrates why the place of supply and the place where the file is held both matter. Spain requires Spanish for the PIF information held in its territory and for specified label particulars on products supplied to end users in Spain. The authority may accept specialised scientific documentation in French or English and can require Spanish where it has doubts about how to assess that information. The Netherlands accepts Dutch or English for the PIF and requires Dutch for specified label particulars. In Great Britain, the PIF must be in English \cite{Spain2018,Netherlands2011,GreatBritain2026}.
+
+\needspace{5\baselineskip}
 
 \section*{How the rules meet in one product}
 
@@ -96,6 +107,8 @@ The claims review extends to how buyers encounter the product. A website or adve
 
 Supplier records bring in another set of questions. The scope of chemical regulation depends on the substance or mixture and the activity. For example, EU CLP exempts finished cosmetic products intended for the final user, while ingredients and mixtures supplied for manufacture can fall within CLP. Relevant REACH restrictions must be checked for the intended use. ECHA provides guidance and access to chemical information. An International Fragrance Association (IFRA) conformity certificate records a supplier's declaration for a specified use of a fragrance mixture. The finished product still requires its own cosmetic safety assessment under the applicable law \cite{EuropeanParliamentCouncil2008,EuropeanParliamentCouncil2006,ECHA2026,IFRA2026}.
 
+\needspace{5\baselineskip}
+
 \section*{How to use this book}
 
 The chapters that follow use the ten chapters of the EU Cosmetics Regulation in their published order. Chapter III explains how to build and maintain the PIF. The other chapters explain the decisions that supply its evidence, from establishing the product's legal classification and identifying the responsible person to checking ingredients, substantiating claims and responding to market surveillance. The book is written for the people who make those decisions or supply information for them, including manufacturers, importers, responsible persons, safety assessors, regulatory teams and distributors. \hyperlink{book-contents}{Table of contents}
@@ -103,6 +116,8 @@ The chapters that follow use the ten chapters of the EU Cosmetics Regulation in 
 When reading a provision, identify the market, the product and the relevant date together. An amending act can specify one date for first placing a product on the market and a later date until which existing stock may continue to be supplied. The source collection gives the publication and version for each archived text and identifies regulator guidance and industry standards by their status. That record allows readers to trace a requirement back to its legal source and check which version applies to their product \cite{SmartControlCosmetics2026Archive,SmartControlCosmetics2026Guidance}.
 
 \chapter{Scope, definitions}
+
+\needspace{5\baselineskip}
 
 \section*{The text of the Regulation}
 
@@ -172,11 +187,15 @@ This Regulation establishes rules to be complied with by any cosmetic product ma
 
 Source for the reproduced provisions \cite{EuropeanParliamentCouncil2009}.
 
+\needspace{5\baselineskip}
+
 \section{Article 1 and the scope of the Regulation}
 
 Start with the product as it will be supplied. Article 1 connects two questions. Does the product satisfy the definition in Article 2, and is it made available on the market? The first determines whether the cosmetics rules are the right product regime. The second defines the commercial setting in which those rules operate. A cosmetic product may be supplied to the public or reserved for professionals. Article 2 includes both kinds of users. Article 1 identifies the two purposes of the Regulation as the functioning of the internal market and a high level of protection of human health \cite{EuropeanParliamentCouncil2009}.
 
 Classification precedes the Product Information File. An operator needs a documented basis for reaching it before investing in the safety assessment, designing the label or notifying a product as a cosmetic. A working classification record should identify the formulation or article, the use intended by the supplier, the exact site and method of application, what the label and advertising say, and the market in which the product will be supplied. The Regulation calls for a product-by-product assessment that takes account of all its characteristics. The Working Group on Cosmetic Products illustrates that assessment in its borderline manual. The manual is a collection of regulatory practice and expressly describes its views as non-binding \cite{EuropeanParliamentCouncil2009,WorkingGroupCosmeticProducts2025}.
+
+\needspace{5\baselineskip}
 
 \section{Article 2(1)(a) and (2) — Is the product a cosmetic?}
 
@@ -189,6 +208,8 @@ The Court of Justice has identified three cumulative criteria. Examine them sepa
 \end{enumerate}
 
 Article 2(2) excludes substances and mixtures intended to be ingested, inhaled, injected or implanted. Intended administration is the point to establish. A mouth rinse used on the teeth or oral mucosa and then spat out may meet the contact criterion. A preparation intended to be swallowed cannot qualify on the strength of an oral-care claim. For a skin spray, document external application as directed and examine foreseeable inhalation as a safety question. Take account of the delivery system and the way the product is presented. A preparation presented for inhalation falls within Article 2(2), and a vial or ampoule alone does not determine the route \cite{EuropeanParliamentCouncil2009,WorkingGroupCosmeticProducts2025}.
+
+\needspace{5\baselineskip}
 
 \section{Boundaries with other product regimes}
 
@@ -208,6 +229,8 @@ A product described as a facial filler illustrates the importance of the route. 
 
 For a hand gel, compare the purpose of cleaning skin with that of disinfecting it. A preparation whose principal purpose is ordinary skin cleansing can qualify as a cosmetic. A product predominantly presented to disinfect skin or control harmful organisms calls for assessment under the Biocidal Products Regulation. Check the claims as consumers will see them, including images and emphasis, alongside presentation, composition and instructions. The Commission's hand-product guidance addresses this distinction. Under the Biocidal Products Regulation, disinfectants applied to skin or scalp for human hygiene are covered by product type 1. A preservative used to control growth within a cosmetic formulation serves a different purpose from a claim to disinfect the user's skin \cite{EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2012Biocides,EuropeanCommission2020}.
 
+\needspace{5\baselineskip}
+
 \section{Article 2(1)(b)–(i) — Materials, operators and market events}
 
 The distinction between a substance and a mixture supplies the first element of the cosmetic-product definition. Article 2(1)(b) includes certain stabilising additives and process impurities in the description of a substance. A mixture contains two or more substances. These definitions address product classification and materials. Ingredient labelling has its own provision in Article 19(1)(g), which Chapter VI examines \cite{EuropeanParliamentCouncil2009}.
@@ -217,6 +240,8 @@ The manufacturer definition covers a person who makes the cosmetic or has it des
 Making a product available covers commercial supply for distribution, consumption or use, including supply free of charge. Placing on the market is the first making available. A cosmetic sample supplied as part of a commercial promotion can therefore fall within scope even when the recipient pays nothing. Later supply of the same unit remains making available. The European Commission's \emph{Blue Guide} explains why placing on the market is assessed for the individual product and when a supply can occur without physical handover. For an offer online or by other distance sales, Article 6 of Regulation (EU) 2019/1020 also addresses offers targeted at end users in the Union \cite{EuropeanParliamentCouncil2009,EuropeanCommission2022BlueGuide,EuropeanParliamentCouncil2019}.
 
 For example, a non-EU brand may sell a moisturiser to an EU importer, who then supplies a wholesaler and retailers. Identify the event that first makes the relevant units available on the EU market and which later transfers constitute distribution. Record the batches and dates with the transaction evidence. The distinction matters when recording the date of last placement for the ten-year PIF retention period under Article 11, and when checking placing-on-the-market and sell-through dates in ingredient amendments \cite{EuropeanParliamentCouncil2009,EuropeanCommission2022BlueGuide}.
+
+\needspace{5\baselineskip}
 
 \section{Article 2(1)(j)–(s) — Terms used in later chapters}
 
@@ -234,6 +259,8 @@ For example, a non-EU brand may sell a moisturiser to an EU importer, who then s
 
 \textbf{Commission determination under Article 2(4).} The Commission may adopt measures determining whether a specified product or group meets the definition, either on its own initiative or following a Member State request. When a borderline question affects a formulation or launch decision, check for an applicable measure as well as any interpretive guidance. A working-group example and a measure adopted under Article 2(4) have different legal status \cite{EuropeanParliamentCouncil2009,WorkingGroupCosmeticProducts2025}.
 
+\needspace{5\baselineskip}
+
 \section{Applying the scope test in Spain, the Netherlands and the UK}
 
 \textbf{Spain.} Apply the EU cosmetics definition and then check the national provisions affecting classification or supply. Spain also recognises a national category of \emph{productos de cuidado personal} under Real Decreto Legislativo 1/2015. It covers qualifying substances or mixtures intended for hygiene, aesthetics or control of ectoparasites, outside the legal categories of medicines, medical devices, cosmetics and biocides. Whether a particular product qualifies requires an assessment of its intended purpose and characteristics. AEMPS sets out the national category and authorisation pathway in its guidance \cite{EuropeanParliamentCouncil2009,Spain2018,Spain2015,AEMPS2026}.
@@ -244,11 +271,15 @@ For example, a non-EU brand may sell a moisturiser to an EU importer, who then s
 
 \textbf{Northern Ireland.} Apply the EU Cosmetics Regulation under the Windsor Framework and check the OPSS guide for the route into or within Northern Ireland. Where the borderline analysis points to another sector, check the legislation applicable to that sector in Northern Ireland. Applicability of the cosmetics regime does not determine the territorial operation of every other product regime \cite{EuropeanParliamentCouncil2009,OPSS2026,JointCommittee2023}.
 
+\needspace{5\baselineskip}
+
 \section{Recording the conclusion}
 
 A useful classification note identifies the product version and market, states how each of the three criteria is met, records the intended application and checks the exclusions in Article 2(2). It cites the instruments, judgments or guidance that resolve any competing classification. For a borderline case, preserve the actual wording of claims, the instructions and the evidence used to assess the ingredients' intended functions. Record the date and the person responsible for the decision. Changes in formulation, presentation, application or distribution can alter the analysis. Once the product is classified as a cosmetic, Chapter II takes up the corresponding safety and responsibility obligations \cite{EuropeanParliamentCouncil2009,WorkingGroupCosmeticProducts2025,Colena2015}.
 
 \chapter{Safety, responsibility, free movement}
+
+\needspace{5\baselineskip}
 
 \section*{The text of the Regulation}
 
@@ -367,6 +398,8 @@ Member States shall not, for reasons related to the requirements laid down in th
 
 Source for the reproduced provisions \cite{EuropeanParliamentCouncil2009}.
 
+\needspace{5\baselineskip}
+
 \section{Article 3 — Safety under normal and reasonably foreseeable use}
 
 Article 3 concerns the finished cosmetic as made available to the user. The assessment starts with the formulation and the intended application, then considers how the packaging, instructions, claims and other information shape use. For a face product, that might mean examining how much a user is likely to apply, how often they will use it, whether they are likely to apply it near the eyes, and whether the dispenser controls the amount delivered. Record the evidence used for those decisions. The safety report under Article 10 and Annex I gives that evidence a place in the PIF \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport}.
@@ -383,6 +416,8 @@ For example, review a bath product that resembles a decorated sweet while it is 
 
 The safety assessment and the label should describe the same use. Check that the proposed directions and precautions are consistent with the exposure assumptions in the CPSR and that the formula, finished-product specifications and packaging match the versions assessed. For example, changing a jar to a spray can change the amount dispensed and introduce an exposure route that should be considered. The Scientific Committee on Consumer Safety's notes explain how exposure and toxicological data inform ingredient assessment. Chapter III examines how those inputs are documented for the finished product \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,SCCS2023}.
 
+\needspace{5\baselineskip}
+
 \section{Article 4 — Who is the responsible person?}
 
 Identify the responsible person (RP) for the specific product and market route before first placement. Article 4 makes this a condition of placing the cosmetic on the market. Work from where the product was made, where the manufacturer is established, whether the product was exported and reimported, who imports it, and under whose name or mark it is placed on the market \cite{EuropeanParliamentCouncil2009}.
@@ -396,6 +431,8 @@ Identify the responsible person (RP) for the specific product and market route b
 
 These rules matter in contract manufacture. A Dutch brand owner that has a cream manufactured in Spain and markets it under its name can meet the definition of manufacturer in Article 2(1)(d). If the product remains in the EU supply chain and no other eligible RP has accepted a written mandate, Article 4(3) makes that EU-established manufacturer the RP. The factory and brand owner should agree who supplies batch records, who controls the approved specifications, and how a deviation will reach the RP. Record the legal entity, product and market route alongside any mandate and acceptance \cite{EuropeanParliamentCouncil2009}.
 
+\needspace{5\baselineskip}
+
 \section{Article 5 — What the responsible person must do}
 
 Article 5(1) identifies the obligations the RP must ensure. They cover safety and manufacturing, assessment and the PIF, sampling and notification, substance restrictions, animal testing, and specified duties on labelling, claims and post-market action. Practical work can be assigned to a manufacturer, assessor or other service provider. The RP needs access to the resulting documents and authority to act when the product, evidence or market situation changes \cite{EuropeanParliamentCouncil2009}.
@@ -403,6 +440,8 @@ Article 5(1) identifies the obligations the RP must ensure. They cover safety an
 Two triggers govern the response under Article 5(2). If the RP considers or has reason to believe that the product it placed on the market is non-compliant, it must act immediately to bring it into conformity, withdraw it or recall it, as appropriate. If the product presents a risk to human health, the RP must also immediately inform the competent authorities in the Member States where it made the product available and in the Member State where the PIF is readily accessible. The information includes the non-compliance and corrective measures taken \cite{EuropeanParliamentCouncil2009}.
 
 For a response that can be reconstructed later, retain the initial report, batch identifiers and countries affected, the risk assessment, the action taken, the date and recipients of authority notifications, and how the effectiveness of the action was checked. Article 5(3) also requires cooperation and, on a reasoned request, the evidence needed to show conformity of the aspects in question in a language the authority can readily understand. The risk notification under Article 5 and the serious undesirable effect reporting provision in Article 23 have separate triggers. One incident can require examination under both \cite{EuropeanParliamentCouncil2009}.
+
+\needspace{5\baselineskip}
 
 \section{Article 6 — What a distributor must check}
 
@@ -412,17 +451,23 @@ If a distributor has reason to believe an incoming product is non-compliant, it 
 
 A wholesaler who discovers that cartons were exposed to unsuitable temperatures should identify the affected batches, prevent further supply while the condition is assessed, preserve shipment and temperature records, and report the facts to the RP. If products have already gone to retail outlets, the wholesaler must also examine the corrective and reporting duties in Article 6(3). Its records should support the information a competent authority may request under Article 6(5) \cite{EuropeanParliamentCouncil2009}.
 
+\needspace{5\baselineskip}
+
 \section{Article 7 — Identification within the supply chain}
 
 The RP must identify the distributors it supplied when a competent authority asks. The distributor must identify the distributor or RP from whom it received the product and the distributors it supplied. Keep the records so that they can be retrieved by batch. Article 7 sets a three-year period from the date the batch was made available to the distributor. The PIF has a separate ten-year period under Article 11, measured from the date on which the last batch of the cosmetic product was placed on the market \cite{EuropeanParliamentCouncil2009}.
 
 An invoice for a product line may be insufficient to identify which batch moved if several batches were shipped under the same code. An adaptable record links a product identifier and batch to the date, quantity, sender, recipient and underlying shipping or receiving record. A useful check is to select one batch and reconstruct where it came from and which distributors received it. That exercise also tests whether the records support a targeted withdrawal or recall \cite{EuropeanParliamentCouncil2009}.
 
+\needspace{5\baselineskip}
+
 \section{Article 8 — Good manufacturing practice}
 
 Article 8 requires manufacture in accordance with good manufacturing practice (GMP). It provides a presumption of compliance when manufacture follows the relevant harmonised standards whose references are published in the \emph{Official Journal}. The Commission communication lists EN ISO 22716:2007 for cosmetics. ISO identifies production, control, storage and shipment within that standard's scope and records that the edition was confirmed in 2022. Article 8 establishes the GMP duty and the terms of the presumption. It does not require a third-party certificate \cite{EuropeanParliamentCouncil2009,EuropeanCommission2011GMP,ISO2007}.
 
 The PIF ties the manufacturing method and GMP statement to the product. For a contracted site, the RP should be able to identify where each operation occurred, which specifications and process version applied, how the batches were released, and what happens when a deviation occurs. Evidence might include manufacturing instructions, batch and release records, controls over materials and equipment, change records, and records of investigations. Distributors also retain their own Article 6 duty over storage and transport under their responsibility \cite{EuropeanParliamentCouncil2009,ISO2007}.
+
+\needspace{5\baselineskip}
 
 \section{Article 9 — Free movement and local obligations}
 
@@ -436,6 +481,8 @@ In Spain, Article 18 of \emph{Real Decreto 85/2018} requires the persons or unde
 
 In Great Britain, the revised cosmetics regulation applies. Article 4 generally requires a UK-established RP, Article 3 refers to the \emph{Food Imitations (Safety) Regulations 1989}, and Article 8 uses GB designated standards. The EU Article 9 wording is omitted in the GB text. For Northern Ireland, the EU Cosmetics Regulation applies under the Windsor Framework, and OPSS explains the establishment and supply rules for that market. Where a product moves from Northern Ireland to Great Britain, check the qualifying-goods conditions and GB Article 5A, including the applicable notice to the Secretary of State when submitting product information under Article 13. Ordinary supply into Great Britain should be assessed under the ordinary GB rules \cite{OPSS2026,GreatBritain2026,JointCommittee2023,UnitedKingdom1989}.
 
+\needspace{5\baselineskip}
+
 \section{A release decision across the supply chain}
 
 Suppose an EU manufacturer supplies a fragranced wash to a Spanish wholesaler. The wholesaler plans to add Spanish-language label text and distribute the units to retailers. Before release, the RP confirms that the formulation, presentation and directions match the finished-product safety assessment and that the manufacturing evidence is available for the relevant batches. The wholesaler verifies the required label particulars, the language, and the durability date where applicable. If the wash was already placed on the EU market, Article 18(3)(a) exempts the wholesaler from the Spanish activity declaration for the translation. It still checks whether the translation triggers Article 13(3) and records the distribution by batch. If the wholesaler then intends to market the wash under its own trademark, it reassesses its status under Article 4(6) before placement \cite{EuropeanParliamentCouncil2009,Spain2018,AEMPS2026ActivityDeclaration}.
@@ -443,6 +490,8 @@ Suppose an EU manufacturer supplies a fragranced wash to a Spanish wholesaler. T
 The release record should connect the product and batch to the market, RP, evidence of safety and manufacture, and approved presentation. It should also allow the operators to find affected units and tell each other and the authorities what they have done if a problem is discovered. Chapter III takes up the assessment, PIF and product notification that underpin those decisions \cite{EuropeanParliamentCouncil2009}.
 
 \chapter{Safety assessment, product information file, notification}
+
+\needspace{5\baselineskip}
 
 \section*{The text of the Regulation}
 
@@ -574,6 +623,8 @@ Those measures, designed to amend non-essential elements of this Regulation, sha
 
 Source for the reproduced provisions \cite{EuropeanParliamentCouncil2009}.
 
+\needspace{5\baselineskip}
+
 \section{Article 10 — Who assesses the cosmetic and when?}
 
 Before first placement, the responsible person (RP) must ensure that the finished product has undergone a safety assessment and that a Cosmetic Product Safety Report (CPSR) has been prepared in accordance with Annex I. The assessor evaluates the product as it will be sold and used. That means the final quantitative formulation, its intended and reasonably foreseeable use, the resulting exposure to its ingredients, and the information supplied to the user. The RP must keep the CPSR current when relevant new information becomes available after placement \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport}.
@@ -583,6 +634,8 @@ The CPSR has two parts. \textbf{Part A} assembles the product information, expos
 Article 10(2) calls for evidence of formal qualification from a university course of theoretical and practical study in pharmacy, toxicology, medicine or a similar discipline, or a course recognised as equivalent by a Member State. In \emph{Fédération des entreprises de la beauté}, the Court of Justice held that Member States can determine similar disciplines and levels of qualification within the Regulation's objective of protecting human health. Check the basis of eligibility and retain the qualification documents. If eligibility relies on equivalent training, record the recognition on which the decision rests. A supplier's statement that an assessor is qualified gives the RP less evidence than the credentials and recognition required to verify it \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,FEBEA2018}.
 
 The weight-of-evidence approach requires a reasoned account of the relevant information. Record the sources used for each endpoint, their applicability to the ingredient and use under review, and any conflicting results or missing information. The assessor must be able to explain why the evidence supports the conclusion for the final formulation. Article 10(3) specifically addresses non-clinical safety studies carried out after 30.06.1988 for the purpose of assessing cosmetic safety. It requires compliance with Community rules on good laboratory practice (GLP) applicable at the time of the study, or other international standards recognised by the Commission or ECHA as equivalent. Where an existing study is cited, check its purpose, date, provenance and study conditions before deciding how Article 10(3) and the weight-of-evidence assessment apply \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,SCCS2023,EuropeanParliamentCouncil2004GLP}.
+
+\needspace{5\baselineskip}
 
 \section{Annex I Part A — The ten sets of safety information}
 
@@ -636,6 +689,8 @@ Summarise all available relevant data, including statistical information and rel
 
 Include other evidence relevant to safety, such as existing human-volunteer data or suitably substantiated findings from risk assessments in another field. State why the information applies to the ingredient or product version, the exposure conditions and the endpoint concerned. Identify the underlying study or assessment so its relevance and quality can be revisited when the formula, market or use changes \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,SCCS2023}.
 
+\needspace{5\baselineskip}
+
 \section{Annex I Part B — The assessor's decision}
 
 \subsection*{1. Assessment conclusion}
@@ -653,6 +708,8 @@ Explain how Part A supports the conclusion and precautions. Discuss relevant mar
 \subsection*{4. Credentials, signature and approval}
 
 Record the assessor's name and address, evidence of qualification, date and signature. Approval should identify the formulation, packaging, use and label material considered. When a change or post-market signal requires reassessment, retain the earlier conclusion with its effective dates and a signed record of the new decision. This lets the RP identify the conclusion applicable to batches already on the market \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport}.
+
+\needspace{5\baselineskip}
 
 \section{Article 11 — The five components of the PIF}
 
@@ -682,6 +739,8 @@ Record the animal testing performed by the manufacturer, its agents or suppliers
 
 The dossier disclosure under Article 11 and the legality of placing a product on the market under Article 18 each require a review. In Case C-592/14 the Court held that Article 18(1)(b) may prohibit placement where ingredients underwent animal testing outside the EU to market cosmetics in third countries and the resulting data are used to prove safety for EU placement. Record the purpose of the tests and how the data were used so the review can address those facts. Chapter V treats Article 18 in full \cite{EuropeanParliamentCouncil2009,EuropeanFederationCosmeticIngredients2016}.
 
+\needspace{5\baselineskip}
+
 \section{Maintain, retain and retrieve the file}
 
 Article 11 requires the RP to keep the PIF for ten years following the date on which the last batch was placed on the market. Preserve evidence of that placement and the batches to which each dossier version applies. In the EU, putting a product on the market means making it available on the Union market for the first time. If the last batch was placed on 15.04.2026, the ten-year point is 15.04.2036. A discontinuation announcement or the date a retailer sells through its stock is a different event \cite{EuropeanParliamentCouncil2009}.
@@ -690,6 +749,8 @@ Keep an effective-date record for changes to formula, raw-material specification
 
 The PIF must be readily accessible to the competent authority of the Member State where it is kept, in electronic or other form, at the RP address indicated on the label. Its information must be in a language that authority can easily understand. Test retrieval by using the label address and a batch code to assemble the full dossier, including referenced supplier material. Assign access and a deputy for absence. Keep permissions, backups and exports usable if a contractor, information system or address changes. Article 21 sets separate public-access requirements for specified information \cite{EuropeanParliamentCouncil2009}.
 
+\needspace{5\baselineskip}
+
 \section{Article 12 — Sampling and analysis}
 
 Article 12 requires reliable and reproducible sampling and analysis. Start with the question the test must answer. Document the batch, units sampled and selection procedure, when and where the sample was taken, package condition, storage and transport, and the identity of the material the laboratory analysed. If samples are pooled or split, record the procedure and how it could affect the result. Retain the method version, results, relevant controls, deviations and any limitations. A result is interpretable only when its link to the marketed material and the test conditions is clear \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport}.
@@ -697,6 +758,8 @@ Article 12 requires reliable and reproducible sampling and analysis. Start with 
 Choose a method fit for the product matrix and purpose. Consider specificity, recovery, precision, the relevant detection or quantification limit, and uncertainty where it affects interpretation. For a result close to a restriction, check the sampling plan, sample preparation, method performance and reported uncertainty before concluding that the batch meets the limit. Preserve the original result and the reason for any repeat or confirmatory test. For microbiological work, record how the method accounts for interference from the product, including whether its own antimicrobial activity was neutralised when that is relevant to the method \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,ISO2026MicrobiologicalLimits,ISO2019AntimicrobialProtection}.
 
 Under Article 12(2), where applicable Community legislation is absent, sampling and analysis are presumed reliable and reproducible if the method follows a relevant harmonised standard whose reference has been published in the \emph{Official Journal}. Check the scope of the standard and its publication before relying on the presumption. ISO catalogue entries and the published reference for GMP serve different purposes. Article 12(1) still requires reliable and reproducible work when a presumption is unavailable \cite{EuropeanParliamentCouncil2009,EuropeanCommission2011GMP}.
+
+\needspace{5\baselineskip}
 
 \section{Article 13 — Notification in the European Union}
 
@@ -718,6 +781,8 @@ Article 13(4) is a legacy provision for products placed before 11 July 2013 that
 
 Screen the material against the Cosmetics Regulation's own definition of nanomaterial and document the evidence used to identify it. When Article 16 applies, the RP generally makes a separate notification to the Commission six months before placing the product on the market, alongside its Article 13 duties. Article 16(2) excludes nanomaterials used as colorants, UV filters or preservatives regulated under Article 14 unless expressly specified. Article 16(3) exempts products containing Annex III-compliant nanomaterials from its first two notification subparagraphs. The article also contains a transitional provision for products already placed by the same RP before 11 January 2013. The Article 16 dossier calls for information on identity, specification, estimated quantity, toxicological profile, product-category safety data and reasonably foreseeable exposure conditions. Check the applicable annex restrictions and assess product-specific safety before release \cite{EuropeanParliamentCouncil2009,SCCS2023Nanomaterials,EuropeanCommission2024CPNPArticle16}.
 
+\needspace{5\baselineskip}
+
 \section{Market-specific requirements}
 
 \subsection*{Spain}
@@ -737,6 +802,8 @@ Before placing the cosmetic on the GB market, the RP transmits the required info
 \subsection*{Northern Ireland}
 
 For Northern Ireland placement, follow the EU Cosmetics Regulation as it applies under the Windsor Framework. OPSS directs businesses to prepare a CPSR signed by a qualified safety assessor recognised under the EU regime and to use CPNP. Retain evidence of the applicable RP, PIF access arrangements and notification. Qualifying Northern Ireland goods have a specific route to Great Britain under the unfettered-access arrangements described by OPSS. Establish whether those conditions apply before deciding which GB steps are required \cite{EuropeanParliamentCouncil2009,OPSS2026,GreatBritain2026,JointCommittee2023,EuropeanCommission2026CPNPArticle13}.
+
+\needspace{5\baselineskip}
 
 \section{Worked example — Changing a moisturiser after launch}
 
@@ -890,6 +957,8 @@ Source for the reproduced annex \cite{EuropeanParliamentCouncil2009}.
 
 \chapter{Restrictions for certain substances}
 
+\needspace{5\baselineskip}
+
 \section*{The text of the Regulation}
 
 Articles 14–17 govern prohibited and restricted substances, CMR substances, nanomaterials and technically unavoidable traces. The blue text reproduces the English consolidation of Regulation (EC) No 1223/2009 of 18.05.2026 \cite{EuropeanParliamentCouncil2009}.
@@ -1028,6 +1097,8 @@ The non-intended presence of a small quantity of a prohibited substance, stemmin
 
 Source for the reproduced provisions \cite{EuropeanParliamentCouncil2009}.
 
+\needspace{5\baselineskip}
+
 \section{Article 14 — Applying the annexes to a formula}
 
 Article 14 operates alongside the Article 3 duty of safety. Before releasing a formula, identify each substance, its function and the amount present in the ready-for-use preparation. A raw material can be a mixture of active material, carrier, preservatives, stabilisers and other constituents. Work from its controlled composition and specifications. Record applicable chemical identifiers and qualifiers so the search covers salts, groups of substances, isomers or forms where the legal entry does. A supplier trade name and the consumer-facing ingredient list alone provide too little information for this check \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport}.
@@ -1045,6 +1116,8 @@ Article 14 operates alongside the Article 3 duty of safety. Before releasing a f
 The version date of the consolidated legislation and the application date of an individual restriction can differ. Record the relevant entry, amending act, corrigenda, first-placement date and any final date for making stocks available. Use dated evidence of the first placement of the affected products. A warehouse inventory, manufacturing date or a supplier’s newsletter cannot establish the legal status of every batch \cite{EuropeanParliamentCouncil2009,EuropeanCommission2022BlueGuide}.
 
 For example, Regulation (EU) 2026/909 adds Triphenyl Phosphate (CAS 115-86-6) to Annex II. The 08.05.2026 corrigendum sets the entry number at \textbf{1767}. The footnote gives two dates for cosmetics containing the substance and failing the restriction. From \textbf{01.01.2027} they may no longer be placed on the Union market, and from \textbf{01.07.2028} they may no longer be made available on it. Keep those dates as separate controls in the product record. The same amendment has its own schedules for other entries, which must be read individually \cite{EuropeanParliamentCouncil2009,EuropeanCommission2026Annexes909}.
+
+\needspace{5\baselineskip}
 
 \section{Article 15 — CMR classifications and exceptions}
 
@@ -1068,6 +1141,8 @@ Link each alert to substance identity, CLP classification and applicable dates, 
 
 Article 15(3) addresses guidance for overall exposure estimates. Paragraph 4 sets a review obligation for the Commission concerning substances with endocrine-disrupting properties. For an ingredient screened for such properties, identify the actual legal restriction, applicable classification and evidence considered by the assessor. The review clause itself does not specify an ingredient limit \cite{EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2008,SCCS2023}.
 
+\needspace{5\baselineskip}
+
 \section{Article 16 — Nanomaterials}
 
 \subsection*{Identification and applicable restrictions}
@@ -1086,11 +1161,15 @@ For an Article 16 submission, prepare the substance identification, material spe
 
 Under Article 16(4) and (5) the Commission can seek a public SCCS opinion where safety concerns arise. The committee normally has six months from the request. If data are missing, the Commission gives the RP an expressly stated deadline, and the committee issues its final opinion within six months of submission of those data. Paragraphs 6–9 provide for annex amendments, changes to notification requirements and urgency procedures. Paragraphs 10–11 provide for public information and regular review. A catalogue entry records use, while the applicable annex and assessment establish the conditions for marketing the product \cite{EuropeanParliamentCouncil2009,SCCS2023Nanomaterials}.
 
+\needspace{5\baselineskip}
+
 \section{Article 17 — Traces of prohibited substances}
 
 Article 17 can permit the non-intended presence of a small quantity of a prohibited substance arising from one of the listed sources, where the presence is technically unavoidable in good manufacturing practice and the product meets Article 3. Document the origin, level, method of measurement, evidence of technical unavoidability and product-specific safety conclusion. The article supplies no generic limit in parts per million. If an annex imposes a specific impurity cap or purity requirement, check that provision in its own right \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,EuropeanCommission2026Annexes909}.
 
 For example, suppose an accredited laboratory reports a prohibited-metal trace in a coloured powder. Confirm the identity and the measurement basis, investigate the pigment lot and processing route, and check the method’s quantification limit and uncertainty. Compare evidence from input materials, equipment and packaging. Assess practicable source controls and document their performance across affected lots. The assessor must justify safety for the application site, exposure and relevant population. If the RP cannot establish the origin, technical unavoidability or safety, the file cannot support release under Article 17 \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,EuropeanCommission2011GMP}.
+
+\needspace{5\baselineskip}
 
 \section{REACH, fragrance standards and market-specific dates}
 
@@ -1110,11 +1189,15 @@ For example, S.I. 2026/23 changes the treatment of 4-MBC, the warning threshold 
 
 Separately check the domestic regulations on plastic microbeads in rinse-off personal care products for England, Scotland, Wales and Northern Ireland. Their definitions and territorial extent govern their own application. These checks also help identify where a formulation intended for multiple markets needs different evidence on the same polymer \cite{EuropeanCommission2023Microparticles,UnitedKingdomMicrobeads}.
 
+\needspace{5\baselineskip}
+
 \section{Chemical Omnibus VI — Legislative status at 28.11.2026}
 
 The Council gave final approval to the Omnibus VI instrument on \textbf{19.11.2026}. The European Parliament’s procedure file records signature on \textbf{25.11.2026}. At this chapter’s cut-off, the available text is the adopted pre-publication document PE-CONS 48/26. Article 6 sets entry into force for the twentieth day following publication in the \emph{Official Journal}. The chapter uses the 18.05.2026 consolidation for the current statutory text \cite{EuropeanParliamentCouncil2009,CouncilParliament2026OmnibusVI}.
 
 In the adopted document, Article 2 revises the Article 15 derogation process, including a three-month filing period measured from entry into force of the relevant CLP classification amendments. It adds a provision for qualifying plant-derived substances containing more than one constituent and introduces different stock transitions linked to the reason for prohibition. It also replaces Article 16(3), providing for notification before placement, with no six-month interval in that replacement paragraph. It preserves the Annex III conformity exception. Article 6 links application of the Article 15 and 16 changes to entry into force. Check the \emph{Official Journal} version for the governing dates after publication \cite{CouncilParliament2026OmnibusVI}.
+
+\needspace{5\baselineskip}
 
 \section{Fine fragrance and IFRA Standards}
 
@@ -1149,6 +1232,8 @@ The \textbf{52nd Amendment} consultation ran from \textbf{12.12.2025} to \textbf
 The proposed furocoumarin revision sets skin-contact limits of 1 mg/kg for deliberate sun exposure and 5 mg/kg for other leave-on products, and would replace eight individual Standards. IFRA expects notification in \textbf{January 2027}. Restrictions and specifications are scheduled for \textbf{11 months} after notification for new creations and \textbf{30 months} for existing creations. Purely editorial changes carry no new transition. Set calendar dates from the final notification \cite{IFRA2026ConsultationLetter,IFRA2026ConsultationAnnouncements}.
 
 \chapter{Animal testing}
+
+\needspace{5\baselineskip}
 
 \section*{The text of the Regulation}
 
@@ -1201,6 +1286,8 @@ The measures referred to in the sixth subparagraph, designed to amend non-essent
 
 Source for the reproduced provisions \cite{EuropeanParliamentCouncil2009}.
 
+\needspace{5\baselineskip}
+
 \section{Article 18 — Testing and placing on the market}
 
 Article 18(1) controls two types of conduct. Points (a) and (b) concern placing cosmetic products on the Union market after specified animal tests on a final formulation or on ingredients or combinations of ingredients to meet the requirements of the Cosmetics Regulation. Points (c) and (d) concern performance of tests within the Community. Point (c) concerns finished cosmetic products, and point (d) concerns ingredients and combinations of ingredients. Article 18(3) includes prototypes in its definition of a finished cosmetic product. A first model used to develop the finished batch-produced product can therefore be relevant to the testing review \cite{EuropeanParliamentCouncil2009}.
@@ -1213,11 +1300,15 @@ A Member State may request a derogation where serious concerns arise about the s
 
 The Commission’s reporting duty under Article 35 covers progress on alternatives, regulatory acceptance, testing information and the needs of smaller enterprises. It is distinct from the RP’s PIF and marketing obligations. Scientific progress and the status of a method for a particular regulatory purpose may move at different speeds \cite{EuropeanParliamentCouncil2009,SCCS2023,EuropeanCommission2008TestMethods}.
 
+\needspace{5\baselineskip}
+
 \section{Third-country studies — The C-592/14 judgment}
 
 The Court of Justice considered ingredients tested outside the Union so that cosmetics could be marketed in third countries. It held that Article 18(1)(b) may prohibit placing the cosmetics on the Union market if the resulting data are used to prove the product’s safety for Union placement. The Court focused on the role of the data in satisfying the EU regime. The location of the test and the original purpose alone cannot settle the assessment. Review what the assessor actually relies on for each endpoint and preserve a record of that use \cite{EuropeanParliamentCouncil2009,EuropeanFederationCosmeticIngredients2016}.
 
 Suppose a supplier discloses a study commissioned to satisfy a third-country cosmetics authority. The PIF review first records the study wherever covered by Article 11(2)(e). The safety and marketing review then checks whether any conclusion depends on that study directly or through an assessment that relies on it. If the remaining lawful evidence is insufficient to demonstrate safety, the RP needs to resolve that gap before placement. Article 11 disclosure by itself does not determine whether Article 18 bars marketing \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,EuropeanFederationCosmeticIngredients2016}.
+
+\needspace{5\baselineskip}
 
 \section{REACH and the Cosmetics Regulation}
 
@@ -1235,11 +1326,15 @@ Choose evidence by the endpoint and its relevance to the product and exposure. E
 
 In 2023 the Commission responded to the European Citizens’ Initiative on cruelty-free cosmetics and committed to develop a roadmap for chemical safety assessment. Its June 2026 roadmap describes work to advance the uptake and regulatory acceptance of non-animal approaches. Follow the legal requirements and the accepted method for the endpoint and purpose concerned while roadmap actions progress \cite{EuropeanCommission2023CrueltyFree,EuropeanCommission2026Roadmap}.
 
+\needspace{5\baselineskip}
+
 \section{What to keep in the Product Information File}
 
 Record the product, prototype, substance or substance combination concerned, the exact supplier material and its link to the formulation. For each reported animal study, capture the date, country, commissioner, performer where known, the stated purpose, legal context and the identifiable study or summary. Document the scope of disclosures and any gaps. Where a supplier uses a qualified statement, keep the relevant period and products covered and the evidence behind the statement \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,EuropeanFederationCosmeticIngredients2016}.
 
 The safety evidence should let a reviewer see which source supports each endpoint and how it was used. Record separately the Article 11(2)(e) disclosure decision, the Article 18 assessment and any proposed animal-testing claim. When the supplier or manufacturing site changes, check whether the original statements and safety evidence still cover the material supplied. Preserve the history of these decisions with the formula and relevant batches \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,WorkingGroupCosmeticClaims2017,EuropeanFederationCosmeticIngredients2016}.
+
+\needspace{5\baselineskip}
 
 \section{Spain, the Netherlands and the United Kingdom}
 
@@ -1249,9 +1344,13 @@ The GB version of Article 18 sets its own marketing and testing prohibitions. Pa
 
 The Home Office states that since May 2023 the government has not issued licences for testing on animals of chemicals used exclusively as cosmetics ingredients under the chemicals regime for worker and environmental safety. Treat the licensing policy as a separate control when commissioning or sourcing evidence. GB marketing remains subject to the GB cosmetics legislation \cite{GreatBritain2026,HomeOffice2026ScientificProcedures}.
 
+\needspace{5\baselineskip}
+
 \section{Claims about animal testing}
 
 Check Article 20(3) before saying that no animal tests have been carried out. Its conditions address tests carried out or commissioned by the manufacturer and suppliers on the finished product, its prototype or ingredients, and use of ingredients tested by others for the purpose of developing new cosmetics. Review the product presentation and the exact language of any claim, including implied meaning from a logo or certification. Then apply the general rules for proof, honesty and legal compliance in claims. Document the supplier evidence, product versions and scope relied on when approving the claim \cite{EuropeanParliamentCouncil2009,GreatBritain2026,EuropeanCommission2013Claims,WorkingGroupCosmeticClaims2017}.
+
+\needspace{5\baselineskip}
 
 \section{Worked example — Assessing a new supplier’s evidence}
 
@@ -1262,6 +1361,8 @@ For the EU product, the assessor identifies which endpoint the new study would s
 The claims review is a separate decision. The RP checks the evidence for the proposed no-animal-testing statement, including the new supplier’s role and whether a reported study was commissioned for developing cosmetics. If the available records cannot establish the claim’s conditions, the RP leaves the claim off the artwork. Where the RP and assessor can establish compliant placement, the dossier retains the supporting evidence whether or not the claim appears on the pack \cite{EuropeanParliamentCouncil2009,GreatBritain2026,EuropeanCommission2013Claims,WorkingGroupCosmeticClaims2017}.
 
 \chapter{Consumer information}
+
+\needspace{5\baselineskip}
 
 \section*{The text of the Regulation}
 
@@ -1350,6 +1451,8 @@ The quantitative information regarding composition of the cosmetic product requi
 
 Source for the reproduced provisions \cite{EuropeanParliamentCouncil2009}.
 
+\needspace{5\baselineskip}
+
 \section{Article 19 — Building the label from the product file}
 
 Treat the label as a controlled record for a specific formulation, presentation and market. An artwork file should identify the pack, language, product and version, and point to the formula, safety report and applicable annex entries. Review the printed container and packaging on the manufactured product. Visibility, legibility and permanence depend on placement, contrast, material and production quality as well as the artwork file. Retain the approved master and dated examples of what was supplied \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport}.
@@ -1388,6 +1491,8 @@ In Great Britain, Article 19 points to the Cosmetic Products Enforcement Regulat
 
 For an EU-targeted offer, assess the product identification, operator information and relevant warnings required by Article 19 of the General Product Safety Regulation, read with its scope rules. Ensure that a shopper can identify the cosmetic, understand the purchase and use it safely. Physical label obligations continue to apply. The signed Omnibus VI text separately adds a cosmetics distance-sales provision and revises the ingredient-naming rule. As of 29.11.2026 the chapter treats that text as a forthcoming change and uses the consolidated rules for the current label review \cite{EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2019,EuropeanParliamentCouncil2023GPSR,EuropeanCommission2025GPSR,CouncilParliament2026OmnibusVI}.
 
+\needspace{5\baselineskip}
+
 \section{Article 20 — Claims on packs, websites and advertising}
 
 Record the exact wording, images, marks, endorsements and comparisons the consumer encounters. Article 20 covers the impression created by those elements as well as literal statements. Regulation (EU) No 655/2013 requires legal compliance, truthfulness, evidential support, honesty, fairness and informed decision-making. Its common criteria govern claims across relevant media. Keep the evidence and approved version together, including market translations and qualifiers that materially limit what consumers will understand. The Commission's 2016 report illustrates surveillance of both product presentations and evidence held in the PIF \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013Claims,WorkingGroupCosmeticClaims2017,EuropeanCommission2016ProductClaims}.
@@ -1404,11 +1509,15 @@ Where a claim forms part of a business-to-consumer commercial practice, consider
 
 In the UK, use the applicable cosmetics rules together with the unfair-commercial-practices provisions in Part 4, Chapter 1 of the Digital Markets, Competition and Consumers Act 2024. The CMA guidance identifies \textbf{06.04.2025} as the start date for commercial practices under those provisions. Online reviews, paid endorsements and material disclosures can affect a cosmetics offer even where the pack claim has its own efficacy evidence \cite{OPSS2026,GreatBritain2026,EuropeanCommission2013Claims,CMA2025UnfairPractices}.
 
+\needspace{5\baselineskip}
+
 \section{Article 21 — Information easily accessible to the public}
 
 Make the qualitative composition and the quantitative information required by the article accessible, together with its specified identification of perfume or aromatic compositions and suppliers and existing data on undesirable and serious undesirable effects. The quantitative obligation is limited to hazardous substances within the meaning of CLP Article 3. Apply the protections for commercial secrecy and intellectual property set out in the provision. Keep the publicly accessible information aligned with current and relevant earlier product presentations. A clear access route identifies the correct product and version, explains how to obtain the information and avoids distributing identifiable patient case records publicly \cite{EuropeanParliamentCouncil2009,GreatBritain2026,EuropeanParliamentCouncil2008}.
 
 Article 11 gives authorities access to the PIF, and Article 24 can require a substance-specific submission with concentrations. Article 21 addresses what the public can access. Create a reviewed public response for the exact version and retain the complete regulatory evidence for the authority request routes, including confidential supplier specifications where relevant \cite{EuropeanParliamentCouncil2009,GreatBritain2026}.
+
+\needspace{5\baselineskip}
 
 \section{Worked example — Releasing a fragranced leave-on product}
 
@@ -1417,6 +1526,8 @@ A supplier certificate identifies an Annex III allergen at 0.10\% in a fragrance
 Before release, compare the final bottle, carton and online listing with the approved product identity, claims and instructions. Check that the Spanish and Dutch texts preserve the safety meaning and that the file identifies the artwork in use. If the fragrance is replaced, reassess the declaration, the safety conclusion and any effect on the substantiation of claims before releasing the revised pack \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,Spain2018,Netherlands2011,EuropeanCommission2013Claims}.
 
 \chapter{Market surveillance}
+
+\needspace{5\baselineskip}
 
 \section*{The text of the Regulation}
 
@@ -1469,6 +1580,8 @@ Competent authorities may use the information referred to in this Article for th
 
 Source for the reproduced provisions \cite{EuropeanParliamentCouncil2009}.
 
+\needspace{5\baselineskip}
+
 \section{Article 22 — What authorities can check}
 
 Market surveillance extends to products already made available on the market and to the businesses responsible for them. Article 22 calls for checks on an adequate scale using the PIF and, where appropriate, physical inspections and laboratory analysis of adequate samples. Authorities also monitor good manufacturing practice. A single inspection can therefore connect a product on a shelf or online listing to its artwork, batches, notification, formula, safety assessment and manufacturing controls. The EU cosmetics authorities cooperate through PEMSAC to coordinate activities and exchange expertise \cite{EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2019,EuropeanCommission2011GMP,EuropeanCommission2026CosmeticsSurveillance}.
@@ -1480,6 +1593,8 @@ AEMPS reported 1,957 cases evaluated in its 2025 Spanish market-control work, wi
 When a request identifies a product, capture its market, exact trade name, size, presentation, batch and supply channel. Retrieve the PIF and the precise records that apply to that presentation. For a laboratory issue, retain the method, units, reporting limits, sample handling and link to the batch. For a manufacturing issue, retrieve the site, incoming materials, production and release records, and relevant deviation history. Check that the artwork and notification reflect the product actually sampled. Give the authority usable records and a clear account of any information still being gathered \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,EuropeanParliamentCouncil2019}.
 
 Article 22 also requires Member States to review their surveillance activities at least every four years and make the results public. This is a duty of the Member State. The RP should keep its own surveillance and dossier processes capable of supporting a check whenever one is made. The equivalent GB article puts controls in the hands of enforcement authorities, with the Secretary of State providing the necessary resources and knowledge to other enforcement authorities \cite{EuropeanParliamentCouncil2009,OPSS2026,GreatBritain2026}.
+
+\needspace{5\baselineskip}
 
 \section{Article 23 — Serious undesirable effects}
 
@@ -1503,11 +1618,15 @@ Record the information needed for assessment and lawful reporting, and restrict 
 
 Feed available undesirable and serious undesirable effect data into Annex I Part A, section 9. Review cases by batch, formula, season, use pattern and time. A group of reports may warrant investigation even if individual causality is uncertain or the events are not serious. Record the evidence considered, whether the assessor revises Part B, and any changes to the pack or instructions. Separately evaluate whether Article 5, 6, 25, 26 or 27 calls for safety or corrective action \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,EuropeanCommission2026CosmeticsSurveillance}.
 
+\needspace{5\baselineskip}
+
 \section{Article 24 — Requests about an ingredient}
 
 Where serious doubt arises about the safety of a substance, the competent authority of a Member State where a product containing it is made available may issue a reasoned request to the RP. Supply the list of all products for which the RP is responsible containing the substance and give the concentration in each. Map the requested identity across individual raw materials, mixtures and aliases. Check concentration units and sources, ingredient forms and the formula versions actually marketed. If the scope, date range or formulation unit needs clarification, coordinate with the authority and preserve the request and response. Handle confidential material through the agreed authority route \cite{EuropeanParliamentCouncil2009,GreatBritain2026}.
 
 Build the search from formulation and supplier composition data. A consumer ingredient list can group constituents under parfum or aroma, and may omit raw-material impurities. If an authority specifically asks about a constituent present in a fragrance mixture, the supplier's detailed composition can be needed to confirm the affected products and the calculated concentration in each. Link the submitted list to the retained evidence and update the authority if later findings change the result \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport}.
+
+\needspace{5\baselineskip}
 
 \section{Worked example — An incident away from the RP's home market}
 
@@ -1516,6 +1635,8 @@ A Spanish RP learns through a Dutch retailer that a consumer in the Netherlands 
 The assessor reviews the formulation version, comparable cases and information about use. The RP checks retained samples and distribution records if a batch problem is suspected, documents the Part A update and evaluates product risk independently of the initial report. If evidence indicates that other units may present a health risk, the RP and distributor assess corrective action under Chapter VIII and their duties under Articles 5 and 6 \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,EuropeanCommission2026CosmeticsSurveillance}.
 
 \chapter{Non-compliance, safeguard clause}
+
+\needspace{5\baselineskip}
 
 \section*{The text of the Regulation}
 
@@ -1613,6 +1734,8 @@ Article 12(2), (3) and (4) of Directive 2001/95/EC shall apply.
 
 Source for the reproduced provisions \cite{EuropeanParliamentCouncil2009}.
 
+\needspace{5\baselineskip}
+
 \section{Article 25 — Corrective action by the responsible person}
 
 Article 25(1) identifies the breaches that can lead a competent authority to require corrective action, withdrawal or recall within an expressly stated period proportionate to the risk. It covers GMP, the safety assessment, the PIF, sampling and analysis, notifications, substance restrictions, animal testing, specified label duties, claims, access to public information, serious undesirable effects and substance-information requests. Record the precise provision and facts in the authority's notice. An unsupported claim, a missing PIF and a product that poses a serious health risk require different assessments and action \cite{EuropeanParliamentCouncil2009}.
@@ -1627,11 +1750,15 @@ Article 25(3) requires the RP to ensure that prescribed measures cover all conce
 
 A withdrawal prevents further supply of affected stock in the supply chain. A recall seeks the return of products already made available to end users under the cosmetics definition. A case may require both. For correction to conformity, verify that the action is feasible and prevents continued supply of the non-compliant version. A proposed label correction cannot resolve an unsafe composition or a missing safety basis. Continue to assess obligations to notify when a health risk or serious undesirable effect is present \cite{EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2019,EuropeanParliamentCouncil2023GPSR}.
 
+\needspace{5\baselineskip}
+
 \section{Article 26 — Distributor non-compliance}
 
 Article 26 covers failures of the distributor duties in Article 6. A distributor must exercise due care, perform prescribed pre-supply checks, preserve compliance in storage and transport and cooperate with competent authorities. It must respond to suspected non-compliance and health risks in accordance with Article 6. A distributor that markets a product under its own name or trademark or modifies it in a way that may affect compliance should also check whether Article 4(6) makes it the RP. Translation of information already supplied has its own treatment in that article and may trigger Article 13(3) \cite{EuropeanParliamentCouncil2009}.
 
 In an incident, the distributor can identify its stock, customer or retailer shipments, online offers, storage conditions and actions already taken. The RP may have the safety report and formula but need the distributor's sales evidence to delimit the action. Set out responsibilities, quantities and timing for each operator, and confirm the results by batch and channel. Cooperation between operators helps the authority see how the distributor's Article 26 measure and any RP measure fit together \cite{EuropeanParliamentCouncil2009,EuropeanCommission2022BlueGuide}.
+
+\needspace{5\baselineskip}
 
 \section{Article 27 — Serious risk in a formally compliant product}
 
@@ -1641,11 +1768,15 @@ The case file should identify the credible harm scenario, evidence of exposure, 
 
 In Great Britain, Article 27(2) provides for authorisation from the Secretary of State where an enforcement authority other than the Secretary of State proposes the provisional measures. Regulation 11 of the Cosmetic Products Enforcement Regulations 2013 specifies the written information for the applicable GB procedure. Regulation 9 of those Regulations was omitted for England, Wales and Scotland and remains relevant to the separate EU cosmetics route in Northern Ireland. Use the applicable regime and official OPSS route when dealing with actions across UK territories. These provisions govern the authority's safeguard procedure \cite{OPSS2026,GreatBritain2026,JointCommittee2023,OPSS2024SUE,UnitedKingdom2013Enforcement}.
 
+\needspace{5\baselineskip}
+
 \section{Article 28 — Reasons, notice and review}
 
 A decision under Article 25 or 27 must state its exact grounds. The competent authority must notify the RP without delay and identify the available remedies and applicable time limits. The RP has the opportunity to put forward its viewpoint before the decision, except when immediate action is needed because of serious risk to human health. Where applicable, those protections also apply to distributors in decisions under Articles 26 and 27. The GB text retains materially corresponding requirements for decisions under its rules \cite{EuropeanParliamentCouncil2009,GreatBritain2026}.
 
 Preserve the served decision, date and method of service, exact terms, response deadline and any separate period for seeking review. Address the stated grounds with the evidence for the products and batches concerned. When a point depends on a laboratory result, preserve the sample record, test method and units. Where evidence changes the assessment, explain what has changed and its bearing on the measure. Keep the operational record of the required action current while the company exercises any applicable rights \cite{EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2019,UnitedKingdom2013Enforcement}.
+
+\needspace{5\baselineskip}
 
 \section{Safety Gate, business reporting and consumer notices}
 
@@ -1655,15 +1786,315 @@ For a consumer recall, check the scope of Articles 35–37 of the General Produc
 
 For the Netherlands, the NVWA directs businesses to the Safety Business Gateway for the unsafe-product reporting route and publishes the intervention policy for cosmetics. For Spain, follow the AEMPS and competent regional authority arrangements under Royal Decree 85/2018, including Article 8 where the specified risk notification applies. In the UK, OPSS provides business guidance for notifying unsafe and noncompliant products and an associated form. Check the applicable authority and route for each territory and keep all filing and acknowledgement references with the incident history \cite{OPSS2026,Spain2018,AEMPS2026SurveillanceReport,NVWA2024Intervention,OPSS2026BusinessNotifications}.
 
+\needspace{5\baselineskip}
+
 \section{Worked example — Batch-specific withdrawal and recall}
 
 In the published OPSS case 2608-0103, the notice identified certain batches of three sizes of Simple Kind to Skin Micellar Cleansing Water. It described possible microbiological contamination and the associated risk of eye inflammation. The notice reported both withdrawal from the market and recall from end users, and instructed consumers in possession of affected batches to stop using them. It matched batch codes to pack size so that consumers and distributors could identify affected units \cite{OPSS2026MicellarRecall}.
 
 For a similar investigation, preserve samples and manufacturing records and identify the products potentially exposed to the same source of contamination. Track customer notices and retailer withdrawals separately. Compare all affected identifiers in the authority submission and customer notice against the distributor lists and artwork records. Record the verification used to justify closing the action, the results of any revised controls and whether the assessor updates the CPSR for products remaining on the market \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,GreatBritain2026,EuropeanParliamentCouncil2019,OPSS2026BusinessNotifications,OPSS2026MicellarRecall}.
 
+\chapter{Administrative cooperation}
+
+\needspace{5\baselineskip}
+
+\section*{The text of the Regulation}
+
+The blue text reproduces Articles 29–30 from the English consolidation of Regulation (EC) No 1223/2009 of 18.05.2026 \cite{EuropeanParliamentCouncil2009}.
+
+\begin{lawtext}
+\needspace{4\baselineskip}
+\textbf{Article 29}
+
+\textbf{Cooperation between competent authorities}
+
+1. The competent authorities of the Member States shall cooperate with each other and with the Commission to ensure the proper application and due enforcement of this Regulation and shall transmit to each other all information necessary with a view to applying this Regulation uniformly.
+
+2. The Commission shall provide for the organisation of an exchange of experience between the competent authorities in order to coordinate the uniform application of this Regulation.
+
+3. Cooperation may be part of initiatives developed at international level.
+
+\needspace{4\baselineskip}
+\textbf{Article 30}
+
+\textbf{Cooperation regarding verification of product information files}
+
+The competent authority of any Member State where the cosmetic product is made available may request the competent authority of the Member State where the product information file is made readily accessible to verify whether the product information file satisfies the requirements referred to in Article 11(2) and whether the information set out therein provides evidence of the safety of the cosmetic product.
+
+The requesting competent authority shall provide a motivation for the request.
+
+Upon that request, the competent authority requested shall, without undue delay and taking into account the degree of urgency, carry out the verification and shall inform the requesting competent authority of its findings.
+\end{lawtext}
+
+Source for the reproduced provisions \cite{EuropeanParliamentCouncil2009}.
+
+\needspace{5\baselineskip}
+
+\section{Article 29 — Cooperation between authorities}
+
+\subsection*{Identify the authority, the market and the question}
+
+A cosmetic can be sampled in one country even though the responsible person (RP) makes its product information file (PIF) available in another. Article 29 gives competent authorities a standing duty to cooperate, share the information needed for enforcement and exchange experience through the Commission. The Platform of European Market Surveillance Authorities for Cosmetics (PEMSAC) supports coordination, joint projects and exchanges on market surveillance and analytical methods. The legal basis for a specific notification or request depends on the facts of the case \cite{EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2019,EuropeanCommission2026CosmeticsSurveillance}.
+
+Identify the product by exact marketed name, presentation, lot, relevant countries, RP and address where the PIF can be accessed. Distinguish a document request under Article 5(3), a PIF verification under Article 30, a serious undesirable effect (SUE) notification under Article 23 and a corrective action or safeguard measure under Articles 25–27. Several of these routes may operate in the same case. An immediate risk measure and the Article 30 verification can run in parallel. Record which evidence was delivered under each request and notify the authorities of material corrections to that evidence \cite{EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2019,EuropeanCommission2026CosmeticsSurveillance,UnitedKingdom2013Enforcement}.
+
+\subsection*{Communications systems and protected information}
+
+The Cosmetic Products Notification Portal (CPNP) provides information submitted under the notification rules to the bodies entitled to access it. The Article 34 information and communication system under Regulation (EU) 2019/1020, known as ICSMS, provides a separate channel for market-surveillance authorities. Its procedures under Articles 22–24 concern cross-border information and enforcement assistance. Safety Gate serves the rapid alert and information-sharing functions described in Chapter VIII. The legal basis and the authority's instructions determine which system is used in a particular case. The RP should retain the notifications, correspondence and receipts that relate to its own obligations \cite{EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2019,EuropeanParliamentCouncil2023GPSR,EuropeanCommission2026CPNPArticle13,EuropeanCommission2024SafetyGate,EuropeanCommissionICSMS}.
+
+Provide controlled access to commercially sensitive material and limit the transfer of personal data to the information needed for the case. Use a verified official address or channel, identify any document with restricted access and record what was sent. A confidentiality arrangement with a fragrance house can arrange disclosure directly to the assessor or a competent authority. The RP still needs arrangements that allow it to fulfil its duty to make the PIF readily accessible. Prepare any public information under Article 21 separately from the regulatory response \cite{EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2019,EuropeanParliamentCouncil2016GDPR,EuropeanCommissionICSMS}.
+
+\needspace{5\baselineskip}
+
+\section{Article 30 — Verification of a PIF across borders}
+
+\subsection*{Request, verification and findings}
+
+The authority in the Member State where the cosmetic is made available may ask the authority in the Member State where its PIF is readily accessible to verify the dossier. The request must give reasons. The requested authority verifies without undue delay, taking account of the urgency, and informs the requesting authority of its findings. Article 30 sets an urgency-sensitive duty. Any reply date imposed on the RP comes from the relevant request or applicable enforcement provision. Chapter III explains the accessibility, language and retention rules under Article 11 \cite{EuropeanParliamentCouncil2009,Spain2018,Netherlands2011}.
+
+The two questions in Article 30 concern both the required contents under Article 11(2) and whether the information provides evidence of safety. A useful response identifies the dossier revision and maps each of the five PIF components to the version actually supplied. Attach an explanation when the batch under enquiry predates the current formulation, artwork or signed safety report. Where one PIF covers multiple presentations, show how the assessor addressed the variants relevant to the enquiry. Link each finding to a specific record, and distinguish any later corrective evidence from the records in place when the batch was released \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport}.
+
+For a targeted request, first check whether the authority is examining PIF completeness, safety evidence for a formulation, compliance with a substance restriction, or another issue. Provide the requested data with enough context for the authority to relate them to the actual batch. For example, send the supplier specification, the finished-product calculation and the signed safety conclusion together when the question concerns exposure to a restricted ingredient. A complete catalogue of documents helps the authority identify what is available. A product-specific justification explains why the evidence supports the conclusion \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,EuropeanCommission2026Annexes909}.
+
+\subsection*{Spain, the Netherlands and the United Kingdom}
+
+In Spain, Royal Decree 85/2018 assigns roles to AEMPS and the health authorities of the autonomous communities, and sets out information transmission in Article 8. Use NVWA's current cosmetics and enforcement channels for the Netherlands. Check where the dossier is accessible and the applicable language at that location. For the Netherlands the national decree allows Dutch or English for PIF information under Article 11(3). For a PIF available to Spanish authorities through a responsible person established in Spain, apply the language provisions in Article 6 of Royal Decree 85/2018. The placement and labelling language obligations still apply in each market independently of the PIF language \cite{EuropeanParliamentCouncil2009,Spain2018,Netherlands2011,NVWA2026,NVWA2024Intervention}.
+
+In Northern Ireland, follow the applicable EU cosmetics rules under the Windsor Framework and the UK arrangements for enforcement. Confirm the local authority and OPSS role using current official guidance. Great Britain's assimilated Article 29 is omitted and its Article 30 concerns domestic regulation-making powers. For a GB request, use the GB duties on the RP and distributor, the GB PIF rules and the domestic enforcement instrument. Where a company supplies both markets, locate the files and entity responsible for each market and identify the version relevant to the authority's enquiry \cite{EuropeanParliamentCouncil2009,OPSS2026,GreatBritain2026,JointCommittee2023,OPSS2024SUE,UnitedKingdom2013Enforcement}.
+
+\needspace{5\baselineskip}
+
+\section{Worked example — A Dutch sample and a Spanish dossier}
+
+A Dutch inspector finds that a facial serum on the Dutch market carries the same name as two formula revisions. The PIF is readily accessible in Spain. The batch marking and Dutch pack images establish which product is involved. The Dutch authority may send a reasoned request under Article 30 asking the Spanish authority to verify both the required PIF contents and evidence of safety for the sampled version. The RP can respond by showing that the lot was made under the earlier master formula and by identifying the signed report, artwork version, supplier specification and proof of the claimed effect applicable to that lot. If evidence for an active ingredient came from the later revision, the RP should state that and explain what evidence actually supports the earlier product \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,Spain2018,Netherlands2011}.
+
+If verification reveals a change that could affect safety, reassess the affected products and identify the lots and markets implicated. Determine whether corrective measures, withdrawal, recall or any separate notification are required. Preserve contemporaneous samples and records, document the scope of the investigation and provide each authority the information requested through its designated route. Where the same name is sold in Great Britain, establish from traceability records whether the GB product contains the affected formulation before taking or communicating market-specific action \cite{EuropeanParliamentCouncil2009,OPSS2026,GreatBritain2026,EuropeanParliamentCouncil2019,UnitedKingdom2013Enforcement}.
+
+\chapter{Implementing measures, final provisions}
+
+\needspace{5\baselineskip}
+
+\section*{The text of the Regulation}
+
+The blue text reproduces Articles 31–40 from the English consolidation of Regulation (EC) No 1223/2009 of 18.05.2026 \cite{EuropeanParliamentCouncil2009}.
+
+\begin{lawtext}
+\needspace{4\baselineskip}
+\textbf{Article 31}
+
+\textbf{Amendment of the Annexes}
+
+1. Where there is a potential risk to human health, arising from the use of substances in cosmetic products, which needs to be addressed on a Community-wide basis, the Commission may, after consulting the SCCS, amend Annexes II to VI accordingly.
+
+Those measures, designed to amend non-essential elements of this Regulation, shall be adopted in accordance with the regulatory procedure with scrutiny referred to in Article 32(3).
+
+On imperative grounds of urgency, the Commission may use the urgency procedure referred to in Article 32(4).
+
+2. The Commission may, after consulting the SCCS, amend Annexes III to VI and VIII for the purposes of adapting them to technical and scientific progress.
+
+Those measures, designed to amend non-essential elements of this Regulation, shall be adopted in accordance with the regulatory procedure with scrutiny referred to in Article 32(3).
+
+3. Where it appears necessary, in order to ensure the safety of cosmetic products placed on the market, the Commission may, after consulting the SCCS, amend Annex I.
+
+Those measures, designed to amend non-essential elements of this Regulation, shall be adopted in accordance with the regulatory procedure with scrutiny referred to in Article 32(3).
+
+\needspace{4\baselineskip}
+\textbf{Article 32}
+
+\textbf{Committee procedure}
+
+1. The Commission shall be assisted by the Standing Committee on Cosmetic Products.
+
+2. Where reference is made to this paragraph, Articles 5 and 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
+
+The period laid down in Article 5(6) of Decision 1999/468/EC shall be set at three months.
+
+3. Where reference is made to this paragraph, Article 5a(1) to (4) and Article 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
+
+4. Where reference is made to this paragraph, Article 5a(1), (2), (4) and (6) and Article 7 of Decision 1999/468/EC shall apply having regard to the provisions of Article 8 thereof.
+
+\needspace{4\baselineskip}
+\textbf{Article 33}
+
+\textbf{Glossary of common ingredient names}
+
+The Commission shall compile and update a glossary of common ingredient names. To this end, the Commission shall take account of internationally recognised nomenclatures including the International Nomenclature of Cosmetic Ingredients (INCI). That glossary shall not constitute a list of the substances authorised for use in cosmetic products.
+
+The common ingredient name shall be applied for the purpose of labelling cosmetic products placed on the market at the latest twelve months after publication of the glossary in the Official Journal of the European Union.
+
+\needspace{4\baselineskip}
+\textbf{Article 34}
+
+\textbf{Competent authorities, poison control centres or assimilated entities}
+
+1. Member States shall designate their national competent authorities.
+
+2. Member States shall communicate the details of authorities referred to in paragraph 1 and of the poison centres and similar bodies referred to in Article 13(6) to the Commission. They shall communicate an update of these details as necessary.
+
+3. The Commission shall compile and update a list of the authorities and bodies referred to in paragraph 2 and make it available to the public.
+
+\needspace{4\baselineskip}
+\textbf{Article 35}
+
+\textbf{Annual report on animal testing}
+
+Every year the Commission shall present a report to the European Parliament and the Council on:
+
+(1) progress made in the development, validation and legal acceptance of alternative methods. The report shall contain precise data on the number and type of experiments relating to cosmetic products carried out on animals. The Member States shall be obliged to collect that information in addition to collecting statistics as laid down by Directive 86/609/EEC. The Commission shall in particular ensure the development, validation and legal acceptance of alternative test methods which do not use live animals;
+
+(2) progress made by the Commission in its efforts to obtain acceptance by the OECD of alternative methods validated at Community level and recognition by third countries of the results of the safety tests carried out in the Community using alternative methods, in particular within the framework of cooperation agreements between the Community and these countries;
+
+(3) the manner in which the specific needs of small and medium-sized enterprises have been taken into account.
+
+\needspace{4\baselineskip}
+\textbf{Article 36}
+
+\textbf{Formal objection against harmonised standards}
+
+1. When a Member State or the Commission considers that a harmonised standard does not entirely satisfy the requirements set out in the relevant provisions of this Regulation, the Commission or the Member State concerned shall bring the matter before the Committee set up by Article 5 of Directive 98/34/EC, giving its arguments. The Committee shall deliver its opinion without delay.
+
+2. In the light of the Committee's opinion, the Commission shall decide to publish, not to publish, to publish with restriction, to maintain, to maintain with restriction or to withdraw the references to the harmonised standard concerned in the Official Journal of the European Union.
+
+3. The Commission shall inform the Member States and the European standardisation body concerned. It shall, if necessary, request the revision of the harmonised standards concerned.
+
+\needspace{4\baselineskip}
+\textbf{Article 37}
+
+\textbf{Penalties}
+
+Member States shall lay down the provisions on penalties applicable for infringement of the provisions of this Regulation and shall take all measures necessary to ensure that they are implemented. The penalties provided for must be effective, proportionate and dissuasive. The Member States shall notify those provisions to the Commission by 11 July 2013 and shall notify it without delay of any subsequent amendment affecting them.
+
+\needspace{4\baselineskip}
+\textbf{Article 38}
+
+\textbf{Repeal}
+
+Directive 76/768/EEC is repealed with effect from 11 July 2013, with the exception of Article 4b which is repealed with effect from 1 December 2010.
+
+References to the repealed Directive shall be understood as references to this Regulation.
+
+This Regulation shall be without prejudice to the obligations of the Member States relating to the time-limits for transposition into national law of the Directives set out in Part B of Annex IX.
+
+However, the competent authorities shall continue to keep available the information received pursuant to Article 7(3) and Article 7a(4) of Directive 76/768/EEC and responsible persons shall continue to keep readily accessible the information collected pursuant to Article 7a of that Directive until 11 July 2020.
+
+\needspace{4\baselineskip}
+\textbf{Article 39}
+
+\textbf{Transitional provisions}
+
+By way of derogation from Directive 76/768/EEC, cosmetic products which comply with this Regulation may be placed on the market before 11 July 2013.
+
+As from 11 January 2012, by way of derogation from Directive 76/768/EEC, notification carried out in accordance with Article 13 of this Regulation shall be considered to comply with Article 7(3) and Article 7a(4) of that Directive.
+
+\needspace{4\baselineskip}
+\textbf{Article 40}
+
+\textbf{Entry into force and date of application}
+
+1. This Regulation shall enter into force on the [twentieth day after its publication in the Official Journal of the European Union
+
+2. It shall apply from 11 July 2013, with the exception of:
+
+— Article 15(1) and (2) which shall apply from 1 December 2010, as well as Articles 14, 31 and 32 to the extent that they are necessary to apply Article 15(1) and (2); and
+
+— Article 16(3) second subparagraph, which shall apply from 11 January 2013.
+
+This Regulation shall be binding in its entirety and directly applicable in all Member States.
+\end{lawtext}
+
+Source for the reproduced provisions \cite{EuropeanParliamentCouncil2009}.
+
+\needspace{5\baselineskip}
+
+\section{Articles 31 and 32 — How the Regulation changes}
+
+\subsection*{Identify the type of amendment}
+
+Article 31 supplies three powers with different scopes. An EU-wide health risk from substances in cosmetics can lead to changes to Annexes II–VI under paragraph 1. The Commission consults the Scientific Committee on Consumer Safety (SCCS), and can use the specified urgency procedure on imperative grounds. Paragraph 2 concerns adaptation of Annexes III–VI and VIII to technical and scientific progress. Paragraph 3 concerns Annex I, where amendment appears necessary to ensure the safety of cosmetic products placed on the market. The SCCS is also consulted under paragraphs 2 and 3. A scientific opinion can inform the safety assessment and regulatory surveillance. The adopted act and its dates govern changes to the legal text \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,SCCS2023,EuropeanCommission2026Annexes909}.
+
+The Commission is assisted by the Standing Committee on Cosmetic Products. Article 32 refers to Decision 1999/468/EC. Regulation (EU) No 182/2011 repealed that Decision and preserves the effects of its Article 5a for existing basic acts that refer to it. Under Article 13(1)(c) of Regulation 182/2011, a reference in a pre-existing basic act to Article 5 of the old Decision is read under the examination procedure described there. The regulatory procedure with scrutiny in Article 32(3) and its urgency variant in Article 32(4) follow the respective Article 5a references. Confirm which legal basis is cited in the amending act. Amendments adopted by the European Parliament and the Council can also change the basic Regulation, as illustrated by the signed Chemical Omnibus VI text discussed in Chapter IV \cite{EuropeanParliamentCouncil2009,CouncilParliament2026OmnibusVI,EuropeanParliamentCouncil2011Comitology}.
+
+\subsection*{From publication to a product decision}
+
+For each affected substance, identify its CAS or EC numbers, the annex entry, function, product type, maximum concentration in the ready-for-use product, purity or formulation specifications and any warning. Check all material sources in the actual formula. Read the amending instrument and its corrigenda with the consolidation, including the entry-into-force date, applicable date, any separate placement and availability deadlines and transitional eligibility. File the decision with the affected markets, formula versions, lot records and artwork. Update the CPSR when the evidence, conditions of use or safety conclusion changes and record any consequential changes in the PIF and notification \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,EuropeanCommission2022BlueGuide,EuropeanCommission2026Annexes909}.
+
+For example, Regulation (EU) 2026/909 amended several cosmetics annexes and contains different transition dates for individual entries. The acetylated vetiver oil example in Section IV.7 shows how to follow one entry through supplier specifications, a concentration limit and two market dates. If an earlier assessment or artwork uses a different specification, link it to its release batches and determine which stocks satisfy the transition. Keep evidence of that assessment alongside the approval for newly manufactured or newly placed products \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,EuropeanCommission2026Annexes909}.
+
+Great Britain uses domestic statutory instruments. Articles 30–32 of the GB Cosmetics Regulation cover specific amendment powers, powers over annexes and the procedure for making the instruments. Read the applicable statutory instrument and its own transitional provisions. Do the same for EU measures applicable in Northern Ireland under the Windsor Framework. A single substance record can store both decisions and their sources, with separate release criteria where the restrictions or dates differ \cite{OPSS2026,GreatBritain2026,JointCommittee2023,UnitedKingdom2026SI23,UnitedKingdom2026SI109}.
+
+\needspace{5\baselineskip}
+
+\section{Article 33 — Ingredient naming}
+
+The glossary translates formula identities into common ingredient names for labelling. Article 19(6) supplies the rule for the absence of a common ingredient name. For a formulation change or renewed label, confirm the material identity, exact name and any declaration required by the relevant annex entry. Record the glossary version and keep this naming check alongside the separate check of authorised uses, restrictions and safety. At this edition's cut-off, Implementing Decision (EU) 2025/1175 is the applicable EU glossary measure, with application from \textbf{30.07.2026} \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance,EuropeanCommission2025IngredientGlossary}.
+
+The signed Chemical Omnibus VI text provides for deletion of Article 33 and a revised Article 19(6) based on internationally recognised nomenclature. The adopted dossier was signed on \textbf{25.11.2026}. At the \textbf{29.11.2026} cut-off, the Official Journal publication had yet to be identified. Check the published act and its final application provisions before changing the basis for artwork. GB Article 33 assigns domestic functions to the Secretary of State, including a database and Annex I guidance. Its Article 19 governs GB naming and labelling \cite{EuropeanParliamentCouncil2009,OPSS2026,GreatBritain2026,CouncilParliament2026OmnibusVI,EuropeanCommission2025IngredientGlossary}.
+
+\needspace{5\baselineskip}
+
+\section{Article 34 — Competent authorities and poison centres}
+
+Member States designate national competent authorities and communicate their details and those of poison centres or equivalent bodies to the Commission. The Commission is to maintain a public list. Use national authority guidance to confirm current points of contact, especially when an official page links to an older directory or when a national authority and regional inspectorate share responsibilities. Under Article 13(6), competent authorities access the notified information for their regulatory functions and poison centres or equivalent bodies use the information for medical treatment. Keep product and formula identifiers current so a relevant record can be retrieved promptly \cite{EuropeanParliamentCouncil2009,Spain2018,Netherlands2011,EuropeanCommission2026CPNPArticle13,EuropeanCommissionCosmeticsContacts}.
+
+Keep current contact routes for the PIF, market surveillance, SUE notifications and urgent product safety measures. The Commission cosmetics contact page, Spain's AEMPS, the Netherlands' NVWA and the relevant UK guidance provide the starting points. Follow the distinct notification rules for hazardous supply-chain mixtures under CLP where applicable. Under Article 1(5)(c) of EU CLP, cosmetics in the finished state intended for the final user are excluded from CLP's scope. The UK routes depend on the market and purpose of the submission, including CPNP for Northern Ireland and SCPN for Great Britain as explained in Chapter III \cite{EuropeanParliamentCouncil2009,OPSS2026,GreatBritain2026,EuropeanParliamentCouncil2008,EuropeanCommission2026CPNPArticle13,OPSS2020SCPN,AEMPS2025Cosmetovigilance,NVWA2024Intervention,EuropeanCommissionCosmeticsContacts}.
+
+\needspace{5\baselineskip}
+
+\section{Article 35 — Reporting on alternatives to animal testing}
+
+Article 35 directs the Commission to report annually to the European Parliament and the Council. It also refers to data collection by Member States. The subjects are the development, validation and legal acceptance of alternative methods, OECD acceptance and recognition by third countries, and how the specific needs of small and medium-sized enterprises have been addressed. The Commission's report for 2018, issued on \textbf{15.10.2019}, illustrates that reporting, and the roadmap published in 2026 addresses progress and policy for chemical safety assessments. The report, roadmap and Article 18 have different functions. Read Chapter V for testing and marketing bans, the relationship with chemicals legislation and the evidence needed in the PIF \cite{EuropeanParliamentCouncil2009,EuropeanCommission2008TestMethods,EuropeanCommission2026Roadmap,EuropeanCommission2019AlternativesReport}.
+
+When relying on an alternative method in a safety assessment, record the endpoint, method identifier and version, applicability to the substance or mixture and the assessor's interpretation of the result. Keep the evidential basis of a read-across, defined approach or other assessment strategy. The RP's Article 11(2)(e) obligation concerns the relevant animal-testing data held for the product or ingredients within the scope of that provision. The validation or scientific development of a method and its regulatory acceptance for an endpoint should each be checked with the relevant source \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,SCCS2023,EuropeanCommission2008TestMethods,EuropeanCommission2019AlternativesReport}.
+
+\needspace{5\baselineskip}
+
+\section{Article 36 — Formal objections and the effect of standards}
+
+Article 36 sets out a sectoral route for objecting to a harmonised standard. The Commission can decide whether to publish, limit, maintain or withdraw the reference in the Official Journal. Article 28 of the European Standardisation Regulation addresses references to Directive 98/34/EC and provides that its general Article 11 objection procedure does not apply where a Union act already provides an objection procedure. Consult the sectoral rule and the relevant publication for the exact legal effect of a reference \cite{EuropeanParliamentCouncil2009,EuropeanCommission2011GMP,EuropeanParliamentCouncil2012Standardisation}.
+
+For manufacture, Article 8 presumes compliance with good manufacturing practice where manufacture is in accordance with the relevant published harmonised standards. The Commission published the reference to \textbf{EN ISO 22716:2007} in \textbf{2011/C 123/04}. For sampling and analysis, Article 12 requires reliability and reproducibility, and its presumption has its own conditions. Record the standard, edition, relevant process or method, and the official reference applicable to the market. An ISO publication, a laboratory method and a harmonised or designated reference each establish different things. Keep the manufacturing and method records supporting the scope actually claimed \cite{EuropeanParliamentCouncil2009,EuropeanCommission2011GMP,ISO2007,EuropeanParliamentCouncil2012Standardisation}.
+
+In Great Britain, the domestic designation of EN ISO 22716:2007 appears in notice \textbf{0003/21}, dated \textbf{01.01.2021}. GOV.UK provides the notice and consolidated list. Northern Ireland follows the applicable EU route. If a product is supplied in both markets, cite the applicable publication for each and link both to the evidence at the relevant manufacturing sites \cite{OPSS2026,GreatBritain2026,JointCommittee2023,EuropeanCommission2011GMP,UnitedKingdom2021DesignatedCosmeticsStandards}.
+
+\needspace{5\baselineskip}
+
+\section{Article 37 — Penalties and national enforcement}
+
+Article 37 requires effective, proportionate and dissuasive penalties. National law determines the offence or administrative infringement, available sanctions, which authority or court acts and the applicable procedure. Corrective measures under Articles 25–28 address non-compliance and risk. A penalty proceeding may also examine the facts that gave rise to the corrective action. Keep the relevant evidence, the authority's notice, proof of receipt, deadlines and any outcome or further instructions \cite{EuropeanParliamentCouncil2009,Spain2018,Netherlands2011,UnitedKingdom2013Enforcement}.
+
+\textbf{Spain.} Article 113 of Royal Legislative Decree 1/2015 sets out administrative infringements for cosmetic and personal care products, classified as minor, serious or very serious. Article 114 governs sanctions. Article 113 covers conduct such as attributing characteristics or functions the product lacks through its labelling, marketing or advertising and making claims that breach the common criteria. Royal Decree 85/2018 addresses responsibilities and protective measures in addition to the general statutory framework. Identify the precise allegation and competent authority from the notice before deciding how the findings, correction and supporting evidence should be recorded \cite{Spain2018,EuropeanCommission2013Claims,Spain2015CosmeticsPenalties}.
+
+\textbf{Netherlands.} Article 2 of the \emph{Warenwetbesluit cosmetische producten 2011} identifies contraventions of the EU Cosmetics Regulation prohibited under national law. Article 32a of the \emph{Warenwet} provides for administrative fines and the \emph{Warenwetbesluit bestuurlijke boeten} sets out the corresponding schedule. Its section C-24 includes cosmetic products. The NVWA cosmetics intervention policy identifies infringement classifications and possible responses, including corrective intervention or an administrative fine in relevant cases. Match the finding to the provision, schedule entry and intervention policy version applicable to the conduct \cite{Netherlands2011,NVWA2024Intervention,NetherlandsCosmeticsFines}.
+
+\textbf{Great Britain and Northern Ireland.} The Cosmetic Products Enforcement Regulations 2013 establish enforcement functions, offences and penalties. Read the governing version and territorial extent of Regulations 12 and 13 and Schedule 1. Regulation 12 and the schedule identify breaches that can constitute offences, including specified PIF obligations, alongside offences relating to authority requirements. Regulation 13 distinguishes sanctions by offence and mode of trial. Check the applicable domestic criminal procedure and any applicable time limits in the actual jurisdiction. The substantive cosmetics rules applied to the facts can differ between GB and NI \cite{OPSS2026,GreatBritain2026,JointCommittee2023,UnitedKingdom2013Enforcement}.
+
+\needspace{5\baselineskip}
+
+\section{Articles 38–40 — Repeal, transitions and application}
+
+The Regulation was published on \textbf{22.12.2009}, entered into force on \textbf{11.01.2010} and generally applied from \textbf{11.07.2013}. The exceptions in Article 40(2) applied from \textbf{01.12.2010} for the specified CMR provisions and the necessary related articles, and from \textbf{11.01.2013} for the specified nanomaterial notice rule. Article 38 repealed Directive 76/768/EEC on \textbf{11.07.2013}, except for Article 4b, which was repealed from \textbf{01.12.2010}. Article 39 allowed early placement under the Regulation and, from \textbf{11.01.2012}, accepted Article 13 notification for the specified notification purposes under the Directive. Article 38 retained access to specified legacy information until \textbf{11.07.2020}. That historical retention date is distinct from the ten-year rule in Article 11(1) for the PIF of a cosmetic product \cite{EuropeanParliamentCouncil2009,Council1976CosmeticsDirective}.
+
+Use Annex IX for the record of the repealed Directive and successive amendments and transposition dates. Use Annex X to trace provisions of the repealed Directive to provisions in the Regulation. For a present-day case, check the actual amendment and its dates before relying on any historical document. The opening bracket in the English text of Article 40(1) appears in both the official original and the consolidation and is retained in the reproduction. EUR-Lex's entry-into-force record confirms the date above \cite{EuropeanParliamentCouncil2009,Council1976CosmeticsDirective}.
+
+\needspace{5\baselineskip}
+
+\section{Use the annexes and close the PIF review}
+
+Annex I defines the structure of the cosmetic product safety report and is reproduced in Chapter III. The full annexes are in the consolidated texts linked in the bibliography and archived with the book. The following map identifies where a rule belongs \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,SmartControlCosmetics2026Archive}.
+
+\begin{itemize}
+\item \textbf{Annexes II and III} list prohibited substances and substances permitted only under restrictions, respectively. The relevant entry can require particular precautions, specifications or ingredient declarations.
+\item \textbf{Annexes IV, V and VI} list colourants, preservatives and UV filters, respectively, and set their permitted conditions of use.
+\item \textbf{Annex VII} gives the symbols used on packaging or containers, including the reference to enclosed or attached information, the period after opening and the date of minimum durability.
+\item \textbf{Annex VIII} is the list of validated alternative methods to animal testing referred to by the Regulation. The 18.05.2026 text contains a template table with no named methods. Read it with Article 18 and the relevant legal test-method texts. Consider the endpoint and regulatory use of any specific method.
+\item \textbf{Annexes IX and X} record the Directive's legislative history, transposition time limits and the correlation between the Directive and Regulation.
+\end{itemize}
+
+A complete PIF can be traced from each marketed presentation and batch to its formula, signed safety assessment, manufacturing method and GMP statement, claims evidence where required, and relevant animal-testing data. Verify that its controlling legal provisions match the market and the date of first placement. Keep the released artwork, notifications and post-market records connected to the PIF so that a change in law, supplier, product or presentation can be assessed against the version actually supplied. Confirm access, language and retention with the responsible person. These records also allow the RP to answer a cross-border request and identify affected lots if a safety issue arises \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,OPSS2026,GreatBritain2026,SmartControlCosmetics2026Archive,EuropeanCommission2026CPNPArticle13}.
+
 \clearpage\phantomsection\addcontentsline{toc}{chapter}{Bibliography}
 \begingroup\interlinepenalty=10000
-\begin{thebibliography}{99}
+\begin{thebibliography}{104}
 \small\setlength{\itemsep}{4pt plus 1pt}
 \bibitem{EuropeanParliamentCouncil2009} European Parliament and Council. Regulation (EC) No 1223/2009 of 30 November 2009 on cosmetic products (recast). \emph{Off J Eur Union}. L 342, 22 December 2009. \href{https://eur-lex.europa.eu/eli/reg/2009/1223/oj/eng}{Official Journal text} · \href{https://eur-lex.europa.eu/eli/reg/2009/1223/2026-05-18/eng}{Consolidated text of 18.05.2026}
 
@@ -1839,7 +2270,7 @@ For a similar investigation, preserve samples and manufacturing records and iden
 
 \bibitem{AEMPS2025Cosmetovigilance} Agencia Española de Medicamentos y Productos Sanitarios. \emph{Cosmetovigilancia}. Published 14.05.2025. NotificaCS instructions for responsible persons and distributors. \href{https://www.aemps.gob.es/cosmeticos/cosmetovigilancia/}{AEMPS, accessed 29.11.2026}
 
-\bibitem{NVWA2024Intervention} Nederlandse Voedsel- en Warenautoriteit. \emph{Cosmetica} and \emph{Specifiek interventiebeleid NVWA Cosmetische producten}, IB03-SPEC 52, version 02, applicable from 13.01.2024. \href{https://www.nvwa.nl/onderwerpen/productveiligheid/cosmetica}{Reporting routes, accessed 29.11.2026} · \href{https://www.nvwa.nl/documenten/organisatie/hoe-de-nvwa-werkt/specifiek-interventiebeleid/cosmetische-producten-ib03-spec-52-versie-02}{Intervention policy and annex, accessed 29.11.2026}
+\bibitem{NVWA2024Intervention} Nederlandse Voedsel- en Warenautoriteit. \emph{Cosmetica} and \emph{Specifiek interventiebeleid NVWA Cosmetische producten}, IB03-SPEC 52, version 02, applicable from 13.01.2024. \href{https://www.nvwa.nl/onderwerpen/productveiligheid/cosmetica}{Reporting routes, accessed 29.11.2026} · \href{https://www.nvwa.nl/documenten/organisatie/hoe-de-nvwa-werkt/specifiek-interventiebeleid/cosmetische-producten-ib03-spec-52-versie-02}{Intervention policy and annex, accessed 29.11.2026} · \href{https://zoek.officielebekendmakingen.nl/stcrt-2024-215.html}{Staatscourant 2024, 215}
 
 \bibitem{OPSS2024SUE} Office for Product Safety and Standards. \emph{Cosmetic products: reporting SUEs} and \emph{SUE and safeguarding notifications for cosmetics}. Published 01.01.2021. GB forms updated 22.04.2024. \href{https://www.gov.uk/government/publications/cosmetic-products-reporting-sues}{GB forms, accessed 29.11.2026} · \href{https://www.gov.uk/guidance/sue-and-safeguarding-notifications-for-cosmetics}{SUE and safeguarding guidance, accessed 29.11.2026}
 
@@ -1854,6 +2285,24 @@ For a similar investigation, preserve samples and manufacturing records and iden
 \bibitem{OPSS2026BusinessNotifications} Office for Product Safety and Standards. \emph{Business notifications of unsafe and noncompliant products}. Guidance and notification form. Published 07.03.2022, updated 13.02.2026. \href{https://www.gov.uk/government/publications/business-notifications-of-unsafe-and-noncompliant-products}{GOV.UK, accessed 29.11.2026}
 
 \bibitem{OPSS2026MicellarRecall} Office for Product Safety and Standards. \emph{Product Recall: Simple Kind to Skin Micellar Cleansing Water 200ml, 400ml and 730ml}. PSD case 2608-0103. Published 14.08.2026, updated 25.08.2026. \href{https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-simple-730ml-kind-to-skin-micellar-cleansing-water-2608-0103}{Recall notice and report, accessed 29.11.2026}
+
+\bibitem{EuropeanCommissionICSMS} European Commission. \emph{Information and Communication System on Market Surveillance (ICSMS)} [Internet]. \href{https://single-market-economy.ec.europa.eu/single-market/goods/building-blocks/information-and-communication-system-market-surveillance\_en}{Commission overview, accessed 29.11.2026}
+
+\bibitem{EuropeanParliamentCouncil2011Comitology} European Parliament and Council. Regulation (EU) No 182/2011 of 16.02.2011 on control by Member States of the Commission's exercise of implementing powers. \emph{Off J Eur Union}. L 55, 28.02.2011, pp. 13–18. Articles 12–13. See also Council Decision 1999/468/EC, Article 5a. \href{https://eur-lex.europa.eu/eli/reg/2011/182/oj/eng}{Regulation} · \href{https://eur-lex.europa.eu/eli/dec/1999/468/2006-07-23/eng}{Decision, consolidation of 23.07.2006}
+
+\bibitem{EuropeanCommissionCosmeticsContacts} European Commission. \emph{Cosmetics. Contacts for national competent authorities, poison centres and other relevant authorities} [Internet]. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics\_en\#contacts}{Commission contacts page, accessed 29.11.2026}
+
+\bibitem{EuropeanCommission2019AlternativesReport} European Commission. \emph{Report on the development, validation and legal acceptance of methods alternative to animal testing in the field of cosmetics (2018)}. COM(2019) 479 final, 15.10.2019. \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX\%3A52019DC0479}{Commission report}
+
+\bibitem{EuropeanParliamentCouncil2012Standardisation} European Parliament and Council. Regulation (EU) No 1025/2012 of 25.10.2012 on European standardisation. \emph{Off J Eur Union}. L 316, 14.11.2012, pp. 12–33. Articles 11 and 28. \href{https://eur-lex.europa.eu/eli/reg/2012/1025/2024-12-13/eng}{Consolidated text of 13.12.2024}
+
+\bibitem{UnitedKingdom2021DesignatedCosmeticsStandards} Department for Business, Energy \& Industrial Strategy. \emph{Designated standards for cosmetic products}. Notice 0003/21, 01.01.2021, and consolidated list, version 1 [Internet]. \href{https://www.gov.uk/government/publications/designated-standards-cosmetic-products}{GOV.UK, updated 27.10.2026, accessed 29.11.2026}
+
+\bibitem{Spain2015CosmeticsPenalties} Spain. \emph{Real Decreto Legislativo 1/2015, de 24 de julio}. \emph{Boletín Oficial del Estado}. No. 177, 25.07.2015, BOE-A-2015-8343. Articles 109 and 113–114. \href{https://www.boe.es/buscar/act.php?id=BOE-A-2015-8343\&p=20260731\&tn=0}{Consolidated text, update published 31.07.2026}
+
+\bibitem{NetherlandsCosmeticsFines} Netherlands. \emph{Warenwet}, Article 32a, and \emph{Warenwetbesluit bestuurlijke boeten}, 27.11.2000, Annex C-24. \href{https://wetten.overheid.nl/BWBR0001969/2025-07-12}{Warenwet, version of 12.07.2025} · \href{https://wetten.overheid.nl/BWBR0011841/2026-08-07}{Fine schedule, version of 07.08.2026}
+
+\bibitem{Council1976CosmeticsDirective} Council of the European Communities. Council Directive 76/768/EEC of 27.07.1976 relating to cosmetic products. \emph{Off J Eur Communities}. L 262, 27.09.1976, pp. 169–200. \href{https://eur-lex.europa.eu/eli/dir/1976/768/2012-08-23/eng}{Last full pre-repeal text of 23.08.2012} · \href{https://eur-lex.europa.eu/eli/dir/1976/768/2013-07-11/eng}{Repeal record of 11.07.2013}
 
 \end{thebibliography}
 \endgroup

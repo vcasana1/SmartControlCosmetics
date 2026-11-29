@@ -13,8 +13,8 @@
 | VI | [Consumer information](CHAPTER-VI.md) | Articles 19–21 |
 | VII | [Market surveillance](CHAPTER-VII.md) | Articles 22–24 |
 | VIII | [Non-compliance, safeguard clause](CHAPTER-VIII.md) | Articles 25–28 |
-| IX | Administrative cooperation | Articles 29–30 |
-| X | Implementing measures, final provisions | Articles 31–40 |
+| IX | [Administrative cooperation](CHAPTER-IX.md) | Articles 29–30 |
+| X | [Implementing measures, final provisions](CHAPTER-X.md) | Articles 31–40 |
 |  | [Bibliography](BIBLIOGRAPHY.md) | References and cited-page links |
 
 Chapter titles and article ranges follow the EU Cosmetics Regulation [[1]](BIBLIOGRAPHY.md#ref-1).
@@ -29,4 +29,4 @@ Chapter titles and article ranges follow the EU Cosmetics Regulation [[1]](BIBLI
 | (d) | Evidence supporting the claimed effects where warranted |
 | (e) | Animal testing data covered by the article |
 
-Chapter III also covers the duty to maintain and update the dossier, retention, access by competent authorities, language requirements, and the relationship between the PIF and product notification. Each chapter will identify the provisions and guidance relevant to EU law, Spain, the Netherlands, Great Britain and Northern Ireland.
+Chapter III also covers the duty to maintain and update the dossier, retention, access by competent authorities, language requirements, and the relationship between the PIF and product notification. The chapters identify the provisions and guidance relevant to EU law, Spain, the Netherlands, Great Britain and Northern Ireland.

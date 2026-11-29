@@ -26,6 +26,8 @@ The Omnibus VI dossier includes the adopted text before Official Journal publica
 
 The Chapters VI–VIII update adds the cosmetic labelling judgment in Case C-667/19, the Commission report on cosmetics claims, cosmetovigilance documents, the Safety Gate delegated regulation and its Dutch corrigendum, the EU recall notice template, and national material on claims and market surveillance.
 
+The Chapters IX and X update adds material on cross-border market surveillance, EU committee procedures, European standardisation, the historical Cosmetics Directive, Commission reporting on alternatives to animal testing, Dutch administrative fines, and designated cosmetic standards in Great Britain.
+
 The indexed files retain their publisher bytes except for UK XML copies marked as adapted. Those copies use repository-local identifiers for markup and commentary cross-references. Their text nodes are identical to those in the downloaded XML. Both the archived-file and publisher SHA-256 values are in the index. Publications Office XHTML may reference separate publisher stylesheets or images. Use the linked official publication to see the publisher's rendered document. SHA-256 values in the [index](INDEX.tsv) identify the downloaded files and their byte-for-byte copies. Files missing from an older original edition are tracked in [download notes](DOWNLOAD-NOTES.md).
 
 ## Source terms
