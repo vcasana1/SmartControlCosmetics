@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-| Chapter | Title | Regulation (EC) No 1223/2009 |
+| Chapter | Title | Basis |
 | --- | --- | --- |
 |  | [Introduction](INTRODUCTION.md) | The PIF and the markets covered |
 | I | [Scope, definitions](CHAPTER-I.md) | Articles 1–2 |
@@ -15,9 +15,25 @@
 | VIII | [Non-compliance, safeguard clause](CHAPTER-VIII.md) | Articles 25–28 |
 | IX | [Administrative cooperation](CHAPTER-IX.md) | Articles 29–30 |
 | X | [Implementing measures, final provisions](CHAPTER-X.md) | Articles 31–40 |
+
+### European Commission topics
+
+| Chapter | Title | Basis |
+| --- | --- | --- |
+| XI | [Cosmetic products – specific topics](CHAPTER-XI.md) | European Commission cosmetics portal |
+| XII | [Endocrine disruptors](CHAPTER-XII.md) | European Commission cosmetics portal |
+| XIII | [Hair dye products](CHAPTER-XIII.md) | European Commission cosmetics portal |
+| XIV | [Sunscreen products](CHAPTER-XIV.md) | European Commission cosmetics portal |
+| XV | [Nanomaterials](CHAPTER-XV.md) | European Commission cosmetics portal |
+| XVI | [CMR substances](CHAPTER-XVI.md) | European Commission cosmetics portal |
+| XVII | [Fragrance allergens labelling](CHAPTER-XVII.md) | European Commission cosmetics portal |
+| XVIII | [Borderline products](CHAPTER-XVIII.md) | European Commission cosmetics portal |
+| XIX | [Preservatives](CHAPTER-XIX.md) | European Commission cosmetics portal |
+| XX | [Legislation](CHAPTER-XX.md) | European Commission cosmetics portal |
+| XXI | [Scientific and technical assessment](CHAPTER-XXI.md) | European Commission cosmetics portal |
 |  | [Bibliography](BIBLIOGRAPHY.md) | References and cited-page links |
 
-Chapter titles and article ranges follow the EU Cosmetics Regulation [[1]](BIBLIOGRAPHY.md#ref-1). [Product types and exposure categories](CHAPTER-I.md#i3-types-of-cosmetic-products) are listed in Chapter I.
+Chapter I–X titles and article ranges follow the EU Cosmetics Regulation [[1]](BIBLIOGRAPHY.md#ref-1). [Product types and exposure categories](CHAPTER-I.md#i3-types-of-cosmetic-products) are listed in Chapter I.
 
 ### Chapter III sections on the Product Information File
 

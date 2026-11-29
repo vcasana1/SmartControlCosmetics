@@ -31,8 +31,10 @@
 \setlength{\headheight}{15pt}
 \setcounter{tocdepth}{0}
 \makeatletter
-\patchcmd{\l@chapter}{\setlength\@tempdima{1.5em}}{\setlength\@tempdima{2.7em}}{}%
+\patchcmd{\l@chapter}{\setlength\@tempdima{1.5em}}{\setlength\@tempdima{3.7em}}{}%
   {\PackageError{SmartControlCosmetics}{Cannot set width of chapter numbers in the contents}{}}
+\patchcmd{\l@chapter}{\vskip 1.0em \@plus\p@}{\vskip 0.55em \@plus\p@}{}%
+  {\PackageError{SmartControlCosmetics}{Cannot set chapter spacing in the contents}{}}
 \makeatother
 \setlist{itemsep=3pt,topsep=4pt,leftmargin=*}
 \setlength{\emergencystretch}{1.5em}
@@ -2203,9 +2205,283 @@ Annex I defines the structure of the cosmetic product safety report and is repro
 
 A complete PIF can be traced from each marketed presentation and batch to its formula, signed safety assessment, manufacturing method and GMP statement, claims evidence where required, and relevant animal-testing data. Verify that its controlling legal provisions match the market and the date of first placement. Keep the released artwork, notifications and post-market records connected to the PIF so that a change in law, supplier, product or presentation can be assessed against the version actually supplied. Confirm access, language and retention with the responsible person. These records also allow the RP to answer a cross-border request and identify affected lots if a safety issue arises \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,OPSS2026,GreatBritain2026,SmartControlCosmetics2026Archive,EuropeanCommission2026CPNPArticle13}.
 
+\chapter{Cosmetic products – specific topics}
+
+\needspace{5\baselineskip}
+
+\section{From a product category to the applicable evidence}
+
+The European Commission's overview brings together subjects that often need extra work in the product information file (PIF). A product may fall under several of them. An aerosol sunscreen may contain a UV filter in nano form, a fragrance with declarable allergens and a propellant that changes the route of exposure. The responsible person should identify each issue before commissioning tests or approving artwork. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,CommissionTopicTopics}
+
+Start with the product as sold and actually used. Record its purpose, presentation, application site, user groups, directions, frequency, whether it is left on or rinsed off, and whether the dispenser creates inhalable droplets or particles. Then record the identity, function and concentration of each ingredient in the finished product. Use the identity and scope of the relevant legal annex entry whenever a commercial name, INCI name or broad category could describe more than one material. Chapter I explains the classification and exposure categories. Chapter III sets out the PIF and cosmetic product safety report (CPSR). \cite{EuropeanParliamentCouncil2009,SCCS2023}
+
+\needspace{5\baselineskip}
+
+\section{Where each question belongs}
+
+\begin{itemize}
+\item \textbf{Endocrine activity and CMR classification.} Determine whether an SCCS opinion, an Annex II or III entry, a harmonised CLP classification or a dated amendment affects the ingredient. Record both the toxicological assessment and the applicable legal condition. Chapters XII and XVI cover these questions.
+\item \textbf{Hair dyes and sunscreens.} Define the preparation applied to the consumer and identify the material, concentration, exposure and test conditions that support the decision. Chapters XIII and XIV cover these products.
+\item \textbf{Nanomaterials.} Establish the grade and material properties, check the legal entry and document which notification and labelling provisions apply. Chapter XV covers the nano-specific procedure.
+\item \textbf{Fragrance allergens.} Trace the finished concentration of each reportable substance or group and apply the relevant labelling thresholds. See Chapter XVII.
+\item \textbf{Preservation and product classification.} Establish the role of the preservative in the formulation, verify the microbiological protection and examine the finished product's purpose and presentation. Chapters XVIII and XIX cover these questions.
+\end{itemize}
+
+Consumer-facing terms can create separate evidence needs. For example, a natural or organic claim belongs in the Article 20 claims assessment and may also engage general consumer law. A private certification may provide evidence for a defined claim. Check what the scheme covers and which version of the formulation was certified. The Commission overview also links historical notes on tooth whitening, professional-use restrictions and period after opening. Trace current obligations to Articles 3 and 19 and the relevant annex entry. Chapter XX explains how to record the current legal basis and its transition dates. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013Claims,WorkingGroupCosmeticClaims2017,CommissionTopicOverviewguides}
+
+\needspace{5\baselineskip}
+
+\section{Record the decision by market}
+
+For Spain and the Netherlands use the EU framework with the relevant national requirements. For the United Kingdom identify whether the intended market is Great Britain, Northern Ireland or both before choosing the text, notification route and artwork. The same evidence package can support more than one market when the formulation, use and claim are equivalent. Keep a separate legal decision for each market where annex entries, transition dates or procedural obligations differ. \cite{OPSS2026,Spain2018,Netherlands2011,GreatBritain2026,JointCommittee2023}
+
+For a practical release record, attach the product and formulation revision, the questions raised under this chapter, the supporting sources, the assessor's conclusions, the applicable market dates and the label version. Reopen the record when a material, claim, method, pack, use instruction or applicable law changes.
+
+\chapter{Endocrine disruptors}
+
+\needspace{5\baselineskip}
+
+\section{From assessment priority to a legal restriction}
+
+The Commission's endocrine-disruptors page links the review required by Article 15(4) and describes the subsequent call for data. The review, COM(2018) 739 final, discusses how the cosmetics framework addresses substances with endocrine-disrupting properties. The call for data prioritises substances for scientific assessment. When screening an ingredient, distinguish a call for data, a preliminary SCCS opinion, a final SCCS opinion and an adopted amendment to the Regulation. The opinion informs the safety assessment. The applicable Official Journal act supplies binding changes to the annexes and their dates. \cite{CommissionTopicEndocrine,CommissionTopicEndocrinereview,CommissionTopicEndocrinecall,EuropeanParliamentCouncil2009}
+
+In the CPSR, link the precise substance and grade to the available evidence. Include identity, concentration, relevant impurities, reviewed endpoints and the intended and reasonably foreseeable exposure. Note the population and exposure assumptions used by the SCCS and identify product uses that fall outside those assumptions. Where the assessment requires combined cosmetic exposure, include other relevant uses and document the sources and limitations of the estimate. If an opinion is revised, preserve its identifier and revision date and explain any impact on the existing conclusion. \cite{EuropeanCommission2013SafetyReport,SCCS2023}
+
+\needspace{5\baselineskip}
+
+\section{Two routes from an opinion to the annexes}
+
+Regulation (EU) 2024/996 illustrates amendments to Annex III and Annex V for substances with potential endocrine-disrupting properties. Its entries include Genistein, Daidzein, Kojic Acid, Triclocarban and Triclosan. The same instrument also addresses other ingredients. Match the relevant substance and function to the row, including product types, maximum concentrations, warnings and age-related conditions. The introduction of a restriction on one use gives no basis for transferring that limit to another function or application. \cite{CommissionTopicReg996,EuropeanParliamentCouncil2009}
+
+Regulation (EU) 2022/1176 amended Annex VI for Benzophenone-3 and Octocrylene. The conditions depend on the filter and type of preparation. For a sunscreen or other product using one of these filters, link the exact entry to the percentage in the ready-for-use product and the dispensing format. Include any entry-specific impurity condition and show how the supplier specification and finished-product controls support compliance. \cite{CommissionTopicReg1176,EuropeanParliamentCouncil2009}
+
+\needspace{5\baselineskip}
+
+\section{What to record when the evidence changes}
+
+For a face cream containing an ingredient assessed by the SCCS, keep the supplier's identity and composition evidence, the maximum formulation concentration, the matching annex row, the opinion relied on and a short note reconciling the product's actual exposure with the opinion. Record the authoritative text and entry used for the EU and Northern Ireland decision. Check the current GB entry independently if the cream is also sold there. If an amendment affects already manufactured stock, preserve the dates and records supporting the release or withdrawal decision for each affected market. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,JointCommittee2023,SCCS2023}
+
+\chapter{Hair dye products}
+
+\needspace{5\baselineskip}
+
+\section{Identify the colouring system and the area of use}
+
+The Commission distinguishes temporary, semi-permanent and permanent dyes and links the assessment strategy and the historical lists of restricted and prohibited substances. For the PIF, specify the colour system, site of application, consumer or professional use, individual kit components and instructions for mixing and application. The requirements can differ for scalp hair, eyelashes or eyebrows, even when the formula uses the same chemical family. Use the current Annex II and Annex III entries and their precise conditions. \cite{CommissionTopicHair,CommissionTopicHairhistory,EuropeanParliamentCouncil2009}
+
+For an oxidative kit, record each component before mixing, the labelled ratio and the concentration of each regulated ingredient in the ready-for-use mixture where that is the basis of the restriction. Identify the developing agent, dye intermediates, couplers and any relevant reaction products, remaining starting materials and impurities. Describe contact time and rinsing and identify where unintended skin or eye contact is foreseeable. Retain the supporting specifications for each supplier grade. The SCCP opinions on oxidative hair-dye reactants and the review of the assessment strategy document the origins of these exposure questions. \cite{CommissionTopicHairhistory,EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,SCCS2023}
+
+\needspace{5\baselineskip}
+
+\section{Apply the current annexes to the formula and artwork}
+
+Commission Regulation (EU) No 1197/2013 illustrates the transition from the historical hair-dye programme to entries under Regulation (EC) No 1223/2009. The Commission also points to Implementing Directive 2012/21/EU from the previous regime. Check the current annexes and intervening amendments, including Regulation (EU) 2026/909 for its affected hair-dye substances. Identify the restriction by annex and entry number, compare the relevant chemical identity, and check whether the product meets each condition. Include ingredient-specific warnings and mixing instructions on the relevant label or accompanying material where the law allows this. \cite{CommissionTopicHairacts,EuropeanParliamentCouncil2009,EuropeanCommission2026Annexes909}
+
+A warning requirement can depend on the type of dye or intended user. Copy the applicable wording from the operative entry and use the language required in the market. A professional-only restriction affects who may use the product as well as how it is distributed. Retain evidence that the intended distribution and instructions implement that restriction. See Chapter VI for label placement and language. \cite{EuropeanParliamentCouncil2009,Spain2018,Netherlands2011}
+
+\needspace{5\baselineskip}
+
+\section{Worked check for a two-component dye}
+
+If component A contains 2.0\% of an identified dye substance and the instructions require equal masses of A and a component B containing none of that substance, the resulting concentration is 1.0\% by mass at the nominal mixing ratio. Document the highest concentration at the specification and dosing tolerances, the actual mixing instructions and any chemical basis specified by the entry, such as concentration expressed as free base. Only then compare the result with the applicable limit. Update the CPSR and artwork when either component or the mixing ratio changes. For a product supplied in both Great Britain and Northern Ireland, repeat the regulatory check against each applicable text. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,GreatBritain2026,JointCommittee2023}
+
+\chapter{Sunscreen products}
+
+\needspace{5\baselineskip}
+
+\section{Check the UV filter, the format and the claim}
+
+The Commission's sunscreen page links Recommendation 2006/647/EC, its supporting materials and the Commission's standardisation work. Under the Cosmetics Regulation a substance used as a UV filter must comply with the relevant Annex VI entry. For the CPSR, identify each filter, its grade and nano status where relevant, its concentration in the ready-for-use preparation and the product format. Some entries have conditions specific to body area, dispensing format, combinations or inhalation. Review those conditions before choosing a test method or approving a claim. \cite{CommissionTopicSunscreen,EuropeanCommission2006Sunscreen,EuropeanParliamentCouncil2009,EuropeanCommission2026Annexes909,CommissionTopicSunbackground}
+
+The Recommendation sets out the expected minimum protection for sunscreen products, including a UVA protection factor of at least one third of the SPF and a critical wavelength of at least 370 nm. It recommends a simplified set of labelled SPF numbers and protection categories. Record the test results and claim category, the basis for any UVA symbol and the reasons for the exact claims used. Address relevant application and reapplication instructions and avoid claims implying complete protection or no need to reapply. Article 20 and the common criteria for claims govern substantiation. \cite{EuropeanCommission2006Sunscreen,EuropeanParliamentCouncil2009,EuropeanCommission2013Claims}
+
+\needspace{5\baselineskip}
+
+\section{Record the method and the tested product}
+
+Methods include ISO 24444 for in vivo SPF and ISO 24443 for in vitro UVA photoprotection. ISO 23675 provides an in vitro SPF procedure for specified emulsions and alcoholic one-phase products, with stated exclusions. ISO 23698 describes diffuse reflectance spectroscopy for estimating SPF, UVA protection and critical wavelength in the product types within its scope. Record the method, edition, amendment, matrix, any deviations and the basis for the regulatory use of the results. Check whether the recommended or otherwise applicable performance criteria can be demonstrated for the product and claims at issue. \cite{CommissionTopicSuniso}
+
+Tie the report to the batch, formula, grade of each filter, manufacturing process and marketed format. Retain the measured result, variability where reported, acceptance criteria and the reasoning supporting the final labelling. If claiming water resistance, keep evidence for that specific claim and test conditions. A new film-forming polymer, UV-filter grade, manufacturing process or spray package can change performance and requires a documented review of the previous test's applicability. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013Claims,WorkingGroupCosmeticClaims2017,CommissionTopicSuniso}
+
+\needspace{5\baselineskip}
+
+\section{Worked check for an SPF 30 emulsion}
+
+If a report supports SPF 30 and the corresponding validated UVA test supports a UVA protection factor of 11 with a critical wavelength of 372 nm, those simplified values meet the Recommendation's one-third and wavelength criteria. The PIF should still tie both results to the marketed formula, check the method and claim category, and assess all other claims separately. If only a different formula or an earlier version of the marketed batch was tested, document the bridge or obtain new evidence before relying on those results. \cite{EuropeanCommission2006Sunscreen,EuropeanCommission2013Claims}
+
+\chapter{Nanomaterials}
+
+\needspace{5\baselineskip}
+
+\section{Identify the specific grade}
+
+For the EU cosmetics decision use the definition in Article 2(1)(k) of Regulation (EC) No 1223/2009 and identify the material as supplied and used. Record the manufacturing intent, size distribution, solubility or biopersistence, morphology, surface chemistry, coating and grade specifications relevant to the decision. Explain whether the characterisation is representative of the material in the finished product and at the routes of exposure considered in Part A of the CPSR. The Commission's 2022 general recommendation on nanomaterial definition and the applicable REACH nanoform rules may be relevant for other obligations. Record the definition and regime used for each conclusion. \cite{CommissionTopicNano,EuropeanParliamentCouncil2009,EuropeanCommission2022Nanomaterial,SCCS2023Nanomaterials}
+
+\needspace{5\baselineskip}
+
+\section{Notification, labelling and annex restrictions}
+
+Article 13 requires the relevant nanomaterial information in the ordinary product notification. Article 16 supplies an additional procedure for products within its scope, generally six months before placing them on the market, subject to its exclusions and qualifications. Check whether the substance is a colourant, preservative or UV filter regulated under Article 14 and whether Article 16 or the annex entry expressly supplies a different rule. Preserve the submitted notification, date and product identity. Apply the Article 19 ingredient declaration requirement for nanomaterials. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2024CPNPArticle16,CommissionTopicNanodocs}
+
+The Article 16 catalogue reports materials notified for uses on the market. For the permission decision use the Regulation and its annexes. Regulation (EU) 2024/858 illustrates the addition of prohibitions for named nanomaterials and restrictions for specified Hydroxyapatite (nano) uses. The Annex III row defines the permitted type, grade and conditions. The Commission report COM(2021) 403 explains the operation and review of the cosmetics framework for nanomaterials. \cite{EuropeanCommission2024Nanomaterials,CommissionTopicNanoreport,CommissionTopicNanodocs}
+
+\needspace{5\baselineskip}
+
+\section{A change of supplier or delivery format}
+
+Compare a replacement grade with the previous grade on particle size distribution, shape, coating, purity and analytical method before accepting equivalence. If dispensed through a spray, assess the potential for lung exposure and compare the intended use with the wording of the relevant restriction. Keep the supplier evidence, measurements and assumptions, with a record of any updated notification, CPSR and artwork. For Great Britain check the corresponding domestic annex and notification guidance. For Northern Ireland apply the route described in Chapters II and III. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,JointCommittee2023,SCCS2023Nanomaterials}
+
+\chapter{CMR substances}
+
+\needspace{5\baselineskip}
+
+\section{Trace harmonised classification to Article 15}
+
+Article 15 uses the harmonised CMR classifications under Part 3 of Annex VI to the CLP Regulation. Category 2 and Categories 1A and 1B have distinct routes for exceptions. Category 2 requires the relevant SCCS evaluation and finding of safety. For 1A and 1B the Regulation lays down cumulative conditions for exceptional use, including conditions relating to alternatives, the particular use and exposure, and SCCS evaluation. Confirm the adopted classification, the exact scope of the entry and its application date. Check the corresponding cosmetics annex amendment and effective dates. \cite{CommissionTopicCmr,EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2008,CommissionTopicCmrguides}
+
+The ECHA process can signal a future regulatory change. A registry entry, consultation draft, submitted harmonised classification dossier or scientific assessment may help identify an ingredient for review. For the legal decision rely on the adopted classification and applicable cosmetics text. Maintain an ingredient register with the CAS/EC identity, the relevant CLP ATP (adaptation to technical progress), cosmetics act, transition date and affected stock and formulas. The Commission page tracks connections between the ATPs and cosmetics amendments. \cite{CommissionTopicCmr,CommissionTopicEchaCLH,ECHA2026}
+
+\needspace{5\baselineskip}
+
+\section{Exposure and a worked example for nail products}
+
+Where a derogation is considered, identify the proposed use, other exposure sources and vulnerable groups as applicable. The Commission's procedural guidance and EU overall exposure guidance explain the evidence relevant to this review. Document which exposure pathways and uses were considered, the concentration basis, assumptions, data gaps and the applicability to the finished product. The analysis should allow a reviewer to reconstruct the basis for the conclusion and check it against the statutory conditions. \cite{CommissionTopicCmrguides,EuropeanCommission2013SafetyReport,SCCS2023}
+
+The EU TPO example concerns Trimethylbenzoyl Diphenylphosphine Oxide and Commission Regulation (EU) 2025/877. For a salon gel, confirm the ingredient identity, check the cosmetics amendment applying from 01.09.2025, and review the Commission's questions and answers on market availability and professional use. Include marketplace, salon and distributor stock in the decision where relevant. Verify GB rules and dates independently for the UK market. \cite{EuropeanCommission2025CMR,CommissionTopicTpoqa,GreatBritain2026}
+
+\needspace{5\baselineskip}
+
+\section{Trace ingredients and impurities separately}
+
+A voluntary ingredient choice and a technically unavoidable trace are distinct questions under the Regulation. If Article 17 is relevant, record the source of the trace, measurements or specifications, the basis for technical unavoidability in good manufacturing practice and the Article 3 safety conclusion. Keep the assessor's review and change controls for each affected batch or specification. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport}
+
+\chapter{Fragrance allergens labelling}
+
+\needspace{5\baselineskip}
+
+\section{Determine the declaration for the finished product}
+
+Article 19 and Annex III determine how fragrances and individually declarable fragrance allergens appear in the ingredient list. Regulation (EU) 2023/1545 extends individual declaration to 56 additional fragrance allergens and revises existing entries. It is necessary to read the Annex III entry, the specified ingredient name or group and any applicable corrigendum. Under the entries discussed by the Commission, individual declaration is required above 0.001\% for leave-on products and above 0.01\% for rinse-off products. Apply the threshold to the concentration in the finished product. Check the actual Annex III entry for the substance and product. \cite{CommissionTopicFragrance,EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance}
+
+Obtain quantitative allergen data for the supplied fragrance and any other relevant materials, including essential oils or botanical ingredients. Record the revision, material code, concentration ranges or maxima, treatment of grouped entries and calculation basis. When an entry covers contributions from several sources, sum those contributions as required by the entry. Generate the declared ingredient list from the same controlled formulation revision used in the CPSR and CPNP notification. Save the calculation and the released artwork together. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,EuropeanCommission2023Fragrance,EuropeanCommission2025IngredientGlossary}
+
+\needspace{5\baselineskip}
+
+\section{Perfumes and IFRA evidence}
+
+For a fine fragrance, establish the actual intended use and product form. Select the corresponding IFRA category and retain documentation for the exact fragrance mixture and intended concentration. If the same blend is used in a fine fragrance and in a body lotion, document the applicable IFRA categories and use concentrations separately. Check the amendment and transition relevant to the formulation against IFRA's publications and preserve that edition with the supplier declaration. Chapter IV covers the IFRA amendment archive and consultation status. \cite{IFRA2026,IFRA2023Guidance,IFRACodeAndCertificate,IFRA2023Notification,IFRA2026ConsultationAnnouncements}
+
+The IFRA certificate supports conformity for the specified category, but the PIF needs the concentration data used for EU allergen labelling and the evidence underlying the CPSR. Keep those data accessible for the assessor. If a fragrance blend in a leave-on perfume contributes 0.0008\% of a covered allergen and a separate botanical ingredient contributes 0.0005\%, the total is 0.0013\%. Subject to the applicable entry and exact calculation basis, this exceeds the leave-on threshold. Use maximum or otherwise justified concentration data and revisit the declaration on supplier or dosage changes. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,EuropeanCommission2023Fragrance,IFRACodeAndCertificate}
+
+\needspace{5\baselineskip}
+
+\section{Transition, stock and market versions}
+
+The Commission explains the 31.07.2026 placing-on-the-market deadline and the 31.07.2028 deadline for making applicable transitional stock available. Read the precise conditions and dates in the amending act. Record the EU first-supply evidence at batch level before relying on the transition. Stock manufactured before a deadline still requires an assessment of when it was first placed on the relevant market. Keep the applicable artwork and stock records for both the old and new fragrance specifications. Check the separate GB requirements and apply the Northern Ireland route where relevant. \cite{CommissionTopicFragrance,EuropeanCommission2023Fragrance,GreatBritain2026,JointCommittee2023}
+
+\chapter{Borderline products}
+
+\needspace{5\baselineskip}
+
+\section{Classify the finished product before building the dossier}
+
+The Commission's cosmetics borderline page brings together the manual on Article 2(1)(a), the guidance on demarcation with medicines and two Commission resources concerning leave-on hand products. Record the product's site of application, principal purpose and how the consumer is expected to use it. Review the wording of the pack, trade name, product image, site, advertisements, directions and any professional materials. Where classification depends on the product's function, collect composition, exposure and mode-of-action evidence. Record the reasoning for the actual product and market. \cite{CommissionTopicBorderline,EuropeanParliamentCouncil2009,WorkingGroupCosmeticProducts2025,CommissionTopicBorderguides}
+
+Products presented for treating or preventing disease, or meeting the functional definition of a medicinal product, may fall under medicines legislation. Products with a disinfectant purpose may fall within biocidal legislation. Some devices or products without an intended medical purpose come within the medical devices framework. Test the applicable statutory definitions. Case law and guidance can help identify facts that affect the analysis. In Great Britain consult MHRA guidance on medicinal borderlines and check the applicable product-specific regime. \cite{EuropeanParliamentCouncil2001,EuropeanParliamentCouncil2017,MDCG2023,EuropeanParliamentCouncil2012Biocides,MHRA2026}
+
+\needspace{5\baselineskip}
+
+\section{Worked comparison of two hand gels}
+
+For a leave-on gel presented principally to clean the hands, evaluate the formulation and full presentation under the cosmetics definition. For a gel presented as disinfecting hands or as reducing specified pathogens, review the claims and intended function under the biocidal framework. Review implied claims as well as the exact wording, including graphics, placement in an online store and accompanying explanatory material. A change in marketing or use directions can require a new classification even if the composition stays the same. Preserve the Commission guidance used and the reviewed version of each communication. \cite{EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2012Biocides,EuropeanCommission2020,CommissionTopicBorderguides}
+
+\needspace{5\baselineskip}
+
+\section{Document an uncertain decision}
+
+Maintain a short classification note giving the competing legal definitions, the decision for each market and the facts supporting it. Attach the current artwork, directions, intended users and relevant technical reports. Record any authority correspondence. Chapter I covers the statutory definition, application sites, relevant case law and examples. If the product falls within the cosmetics regime, take that classification and the reviewed claims into the PIF and CPSR. Reassess if the stated purpose or method of use changes. \cite{EuropeanParliamentCouncil2009,WorkingGroupCosmeticProducts2025,EuropeanCommission2020,MHRA2026}
+
+\chapter{Preservatives}
+
+\needspace{5\baselineskip}
+
+\section{Legal authorisation and product function}
+
+The Commission's preservatives page describes why cosmetics may need protection against microbial contamination and provides its public information material and technical FAQ. In EU law, the definition and function of a preservative are in Article 2 and the authorised list and individual conditions are in Annex V. For each substance, check whether it is used principally to inhibit the development of microorganisms in the product and confirm the applicable entry, concentration, use conditions and warning. Where a material has another primary function or serves more than one function, document the formulation rationale and check the scope of the relevant entries and any other restrictions. \cite{CommissionTopicPreservatives,CommissionTopicPresdocs,EuropeanParliamentCouncil2009}
+
+Legal authorisation and effective product protection require different evidence. Calculate the concentration of the regulated preservative in the finished preparation, including contributions from other raw materials where relevant, and check limits that apply to combinations. Establish microbiological quality, assess relevant risk factors and keep the results of the preservation challenge test where applicable under Annex I. Document any scientific rationale for reduced microbiological testing, with supporting composition, packaging, storage and expected-use evidence. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,ISO2026MicrobiologicalLimits,ISO2019AntimicrobialProtection}
+
+\needspace{5\baselineskip}
+
+\section{Match the evidence to the marketed product}
+
+Assess the water phase and water activity, pH and tolerances, microbiological quality of raw materials, processing and filling controls, and the conditions during storage and consumer use. Packaging can change the type and extent of contamination, especially in a pot used with wet fingers, a refill system or a dispenser that is repeatedly opened. Where a challenge test is used, identify the edition and any amendment to the method, the formula and batch, acceptance criteria, results and deviations. Use a documented risk-based assessment to justify the suitability of the method and any extrapolation. \cite{EuropeanCommission2013SafetyReport,ISO2018Stability,ISO2026MicrobiologicalLimits,ISO2019AntimicrobialProtection}
+
+If a preservative releases formaldehyde, verify the applicable Annex V preamble, including the warning rule in the finished product introduced by Commission Regulation (EU) 2022/1181. Assess the total formaldehyde released by the relevant substances and preserve the analytical or other justified evidence that supports the label. Check the applicable transition and market version. \cite{CommissionTopicReg1181,EuropeanParliamentCouncil2009,GreatBritain2026}
+
+\needspace{5\baselineskip}
+
+\section{Worked change from a pump to a pot}
+
+When a moisturiser moves from a pump to a wide-mouth pot, review the in-use contamination assumptions, container compatibility, repeated contact and period after opening. Reassess whether the prior test evidence supports the newly packaged product and document any further testing. Update Annex I Part A and the assessor's Part B conclusions as necessary and retain the revised label release. Link all records to the pack specification and formulation revision. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,ISO2018Stability,ISO2019AntimicrobialProtection}
+
+\chapter{Legislation}
+
+\needspace{5\baselineskip}
+
+\section{Establish the text and the applicable dates}
+
+The Commission's legislation page is an entry point for the main Cosmetics Regulation, selected amendments and corrigenda, safety report guidelines and sources on claims. Start from Regulation (EC) No 1223/2009 in its EUR-Lex consolidation of 18.05.2026, then review the authentic Official Journal texts for later acts, corrigenda, application dates and transitional provisions. Some annex amendments have more than one date. Record entry into force, first placing on the market and later making available separately whenever the act distinguishes them. The repealed Directive 76/768/EEC remains relevant to the history of restrictions and guidance. \cite{CommissionTopicLegislation,EuropeanParliamentCouncil2009,EuropeanCommission2026Annexes909,Council1976CosmeticsDirective}
+
+For a release record, specify the base text, annex and entry, relevant amending act, applicable corrigendum, effective date, market, and the product or batch action. Record whether an apparent amendment is adopted law, a proposal or a document in a pending procedure. The repository's official-source index records version, language, download route and file fingerprint. The \href{https://github.com/vcasana1/SmartControlCosmetics/blob/main/laws/COMMISSION-COSMETICS-SOURCES.md}{Commission source register} traces the documents surfaced by the eleven pages, including the legislation page's amendment list. \cite{SmartControlCosmetics2026Archive,SmartControlCosmetics2026Guidance,CouncilParliament2026OmnibusVI}
+
+\needspace{5\baselineskip}
+
+\section{Apply the rules for the PIF and claims}
+
+The central file duties are in Articles 10–13 and Annex I. Commission Implementing Decision 2013/674/EU supplies the Annex I guidelines on the CPSR. Article 20 and Regulation (EU) No 655/2013 provide the claims framework. The claims technical document and the Commission's 2016 report supply guidance and context. Retain evidence for the product and the communication as presented, including words, symbols, brand names or imagery where they convey a claim. Check relevant consumer rules for the jurisdiction and channel, including environmental or comparative assertions where applicable. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,EuropeanCommission2013Claims,EuropeanParliamentCouncil2005,WorkingGroupCosmeticClaims2017,EuropeanCommission2016ProductClaims,EuropeanParliamentCouncil2024EmpoweringConsumers,CMA2025UnfairPractices}
+
+Assess parallel obligations against their own scope. REACH restrictions may address an ingredient or particular use. CLP classifications inform substance checks and can trigger Article 15 and supply-chain decisions. The product format and packaging can also require separate consideration of aerosol dispensers, nominal quantities or waste requirements. Capture the decision and supporting references in the product release file. \cite{EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2008,EuropeanParliamentCouncil2006,CommissionTopicLegislation}
+
+\needspace{5\baselineskip}
+
+\section{Apply the correct market procedure}
+
+Use the Spanish and Dutch national provisions with the EU Regulation, including rules affecting establishments, language and enforcement. Identify the Great Britain version and the UK notification procedure for that market. Determine separately the regime applying to Northern Ireland under the Windsor Framework. At product release, tie the applicable responsible person, dossier access, notification record, artwork and batch traceability to the destination market. Chapter X covers national enforcement and the Article 34 directory, including alternative official contact routes. \cite{OPSS2026,Spain2018,Netherlands2011,GreatBritain2026,JointCommittee2023,EuropeanCommissionCosmeticsContacts,SpanishDutch2026AuthorityContacts}
+
+\chapter{Scientific and technical assessment}
+
+\needspace{5\baselineskip}
+
+\section{Build the evidence around the decision}
+
+The Commission's assessment page links analytical methods, SCCS guidance and opinions, OECD test guidelines and the EU guidance for overall exposure assessment of CMR substances. Use the current SCCS Notes of Guidance and the exact opinion or guidance revision relevant to the material and use. The page also points to historical scientific committee material. Record the committee, publication identifier, adoption or correction date and the question addressed. Scientific advice supports the assessor's reasoning and can inform later legal action. \cite{CommissionTopicScientific,SCCS2023,CommissionTopicSccsregister,CommissionTopicOecdtest,CommissionTopicCmrguides}
+
+Annex I Part A brings together formulation, stability and physical characteristics, microbiological quality, impurities and packaging, normal and reasonably foreseeable use, exposures, toxicological profiles, adverse effects and other relevant information. Part B contains the assessor's conclusion, necessary warnings and instructions, reasoning and credentials. Tie literature and test reports to the identity, grade, formulation, population and exposure route they actually address. Keep a record of any read-across or other extrapolation and the effect of uncertainty on the conclusion. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,SCCS2023}
+
+\needspace{5\baselineskip}
+
+\section{Sampling, analytical method and report quality}
+
+Article 12(1) states the requirement for cosmetic products. \cite{EuropeanParliamentCouncil2009}
+
+\begin{lawtext}
+Sampling and analysis of cosmetic products shall be performed in a reliable and reproducible manner.
+\end{lawtext}
+
+For the finished product, select a method suited to the analyte, matrix and decision limit. Document the sampling plan and retention conditions, method and edition, recovery and precision, selectivity, reporting limit, variability or measurement uncertainty as appropriate, treatment of deviations, and the link to the relevant batch. If passing or failing depends on a result close to a limit, state the decision rule and its basis. Check whether relevant publication of a harmonised standard creates a presumption under the Regulation. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2011GMP,EuropeanParliamentCouncil2012Standardisation}
+
+The Publications Office volume on methods of analysis collects methods developed under the earlier cosmetics framework. Its publication date and original scope belong in the dossier if it is used. Examine the underlying method, its target compounds, intended matrices and detection capability, and verify its status and suitability for the current regulatory question. OECD test guidelines address defined safety endpoints and do not resolve whether a particular cosmetic test is permissible under Article 18. For animal testing restrictions and the relation to other frameworks see Chapter V. \cite{CommissionTopicMethodvolume,CommissionTopicOecdtest,EuropeanParliamentCouncil2009,EuropeanParliamentCouncil2004GLP,EuropeanCommission2008TestMethods}
+
+\needspace{5\baselineskip}
+
+\section{Worked review of an impurity report}
+
+If an impurity report shows a result below the reporting limit, verify that the limit is low enough to support the legal and safety decision. Check that the tested matrix and batch match the product, and that extraction and recovery address the substance in that matrix. Retain the original report, the specification and the assessor's reasoning. If the substantiated result applies only to a previous supplier grade, evaluate equivalence or obtain new data. Annex I Part B should state how the evidence supports the residual exposure and safety conclusion. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,SCCS2023}
+
 \clearpage\phantomsection\addcontentsline{toc}{chapter}{Bibliography}
 \begingroup\interlinepenalty=10000
-\begin{thebibliography}{106}
+\begin{thebibliography}{137}
 \small\setlength{\itemsep}{4pt plus 1pt}
 \bibitem{EuropeanParliamentCouncil2009} European Parliament and Council. Regulation (EC) No 1223/2009 of 30 November 2009 on cosmetic products (recast). \emph{Off J Eur Union}. L 342, 22 December 2009. \href{https://eur-lex.europa.eu/eli/reg/2009/1223/oj/eng}{Official Journal text} · \href{https://eur-lex.europa.eu/eli/reg/2009/1223/2026-05-18/eng}{Consolidated text of 18.05.2026}
 
@@ -2418,6 +2694,68 @@ A complete PIF can be traced from each marketed presentation and batch to its fo
 \bibitem{NetherlandsCosmeticsFines} Netherlands. \emph{Warenwet}, Article 32a, and \emph{Warenwetbesluit bestuurlijke boeten}, 27.11.2000, Annex C-24. \href{https://wetten.overheid.nl/BWBR0001969/2025-07-12}{Warenwet, version of 12.07.2025} · \href{https://wetten.overheid.nl/BWBR0011841/2026-08-07}{Fine schedule, version of 07.08.2026}
 
 \bibitem{Council1976CosmeticsDirective} Council of the European Communities. Council Directive 76/768/EEC of 27.07.1976 relating to cosmetic products. \emph{Off J Eur Communities}. L 262, 27.09.1976, pp. 169–200. \href{https://eur-lex.europa.eu/eli/dir/1976/768/2012-08-23/eng}{Last full pre-repeal text of 23.08.2012} · \href{https://eur-lex.europa.eu/eli/dir/1976/768/2013-07-11/eng}{Repeal record of 11.07.2013}
+
+\bibitem{CommissionTopicTopics} European Commission. \emph{Cosmetic products – specific topics} [Internet]. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics\_en}{Commission page, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicOverviewguides} European Commission. \emph{Supporting documents on specific cosmetics topics} [Internet]. Historical notes on harmonised standards for natural or organic cosmetics, tooth whitening, professional use and durability after opening, and the fragrance-allergen consultation. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics\_en}{Publisher list, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicEndocrine} European Commission. \emph{Endocrine disruptors} [Internet]. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/endocrine-disruptors\_en}{Commission page, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicEndocrinereview} European Commission. \emph{Review of Regulation (EC) No 1223/2009 with regard to substances with endocrine-disrupting properties}. COM(2018) 739 final, 07.11.2018. \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX\%3A52018DC0739}{Commission report}.
+
+\bibitem{CommissionTopicEndocrinecall} European Commission. \emph{First call for data on ingredients with potential endocrine-disrupting properties used in cosmetic products}. 2019. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/endocrine-disruptors\_en}{Description on the Commission page, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicReg996} European Commission. Commission Regulation (EU) 2024/996 on vitamin A, alpha-arbutin, arbutin and certain substances with potential endocrine-disrupting properties in cosmetic products. \emph{Off J Eur Union}. 04.04.2024. \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX\%3A32024R0996}{Official Journal text}.
+
+\bibitem{CommissionTopicReg1176} European Commission. Commission Regulation (EU) 2022/1176 on the use of certain UV filters in cosmetic products. \emph{Off J Eur Union}. 08.07.2022. \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX\%3A32022R1176}{Official Journal text}.
+
+\bibitem{CommissionTopicHair} European Commission. \emph{Hair dye products} [Internet]. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/hair-dye-products\_en}{Commission page, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicHairhistory} European Commission and Scientific Committee on Consumer Products. \emph{Hair dye safety materials} [Internet]. Historical lists of restricted and prohibited substances, guidance on Directive 2007/54/EC, and the assessment strategy. \href{https://ec.europa.eu/docsroom/documents/22242}{Restricted list} · \href{https://ec.europa.eu/docsroom/documents/13209}{Prohibited list} · \href{https://ec.europa.eu/docsroom/documents/13210}{2007 guidance} · \href{https://ec.europa.eu/docsroom/documents/13188}{Assessment strategy} · \href{https://ec.europa.eu/health/ph\_risk/committees/04\_sccp/docs/sccp\_o\_067.pdf}{SCCP/1004/06} · \href{https://ec.europa.eu/health/ph\_risk/committees/04\_sccp/docs/sccp\_o\_068.pdf}{SCCP/0959/05} · \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/hair-dye-products\_en}{Publisher collection, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicHairacts} European Commission. Commission Regulation (EU) No 1197/2013, 25.11.2013, and Commission Implementing Directive 2012/21/EU, 02.08.2012, concerning hair dye substances. \emph{Off J Eur Union}. \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX\%3A32013R1197}{Regulation} · \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX\%3A32012L0021}{Directive}.
+
+\bibitem{CommissionTopicSunscreen} European Commission. \emph{Sunscreen products} [Internet]. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/sunscreen-products\_en}{Commission page, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicSunbackground} European Commission. \emph{Supporting documents on sunscreen efficacy and labelling} [Internet]. Standardisation mandate, consultation outcome, press material and Health and Consumer Voice. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/sunscreen-products\_en}{Publisher collection, accessed 29.11.2026} · \href{https://ec.europa.eu/docsroom/documents/13250}{Consultation outcome, 2006} · \href{https://op.europa.eu/en/publication-detail/-/publication/78d56ebb-9b25-45e2-8083-229f71121ade}{Health and Consumer Voice, 2006}.
+
+\bibitem{CommissionTopicSuniso} International Organization for Standardization. \emph{Sunscreen efficacy test methods} [Internet]. ISO 24444:2019 and Amd 1:2022, ISO 24443:2021 and Amd 1:2026, ISO 23675:2024 and ISO 23698:2024. \href{https://www.iso.org/standard/72250.html}{ISO 24444} · \href{https://www.iso.org/standard/75059.html}{ISO 24443} · \href{https://www.iso.org/standard/91166.html}{2026 amendment} · \href{https://www.iso.org/standard/76616.html}{ISO 23675} · \href{https://www.iso.org/standard/76699.html}{ISO 23698}. Accessed 29.11.2026.
+
+\bibitem{CommissionTopicNano} European Commission. \emph{Nanomaterials} [Internet]. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/nanomaterials\_en}{Commission page, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicNanodocs} European Commission. \emph{Nanomaterials notification questions and answers and catalogue} [Internet]. Catalogue versions dated 31.12.2016 and 31.12.2018 and explanatory note for version 2. \href{https://ec.europa.eu/docsroom/documents/36662}{Notification questions and answers} · \href{https://ec.europa.eu/docsroom/documents/35411}{Version 1} · \href{https://ec.europa.eu/docsroom/documents/38166}{Version 2} · \href{https://ec.europa.eu/docsroom/documents/38162}{Explanatory note} · \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/nanomaterials\_en}{Publisher collection, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicNanoreport} European Commission. \emph{Report on the use of nanomaterials in cosmetics and on the review of Regulation (EC) No 1223/2009 as regards nanomaterials}. COM(2021) 403 final, 22.07.2021. \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX\%3A52021DC0403}{Commission report}.
+
+\bibitem{CommissionTopicCmr} European Commission. \emph{CMR substances} [Internet]. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/cmr-substances\_en}{Commission page, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicCmrguides} European Commission. \emph{Practical guidelines for CMR substances in cosmetics and EU guidance for overall exposure assessment} [Internet]. \href{https://ec.europa.eu/docsroom/documents/39989}{Procedural guidance for operators} · \href{https://ec.europa.eu/docsroom/documents/9982}{Overall exposure guidance} · \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/cmr-substances\_en}{Publisher collection, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicEchaCLH} European Chemicals Agency. \emph{Harmonised classification and labelling} [Internet]. \href{https://echa.europa.eu/en/regulations/clp/harmonised-classification-and-labelling}{CLH procedure and registry, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicTpoqa} European Commission. \emph{TPO in nail products – questions and answers} [Internet]. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/tpo-nail-products-questions-answers\_en}{Commission page, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicFragrance} European Commission. \emph{Fragrance allergens labelling} [Internet]. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/fragrance-allergens-labelling\_en}{Commission page, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicBorderline} European Commission. \emph{Borderline products} [Internet]. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/borderline-products\_en}{Commission page, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicBorderguides} European Commission. \emph{Guidance on the demarcation of cosmetics and medicines and borderline working document on leave-on hand gels} [Internet]. The hand gels document is dated November 2020. \href{https://ec.europa.eu/docsroom/documents/13032}{Cosmetics and medicines} · \href{https://ec.europa.eu/docsroom/documents/44913}{Leave-on hand gels} · \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/borderline-products\_en}{Publisher collection, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicPreservatives} European Commission. \emph{Preservatives} [Internet]. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/preservatives\_en}{Commission page, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicPresdocs} European Commission and International Cooperation on Cosmetic Regulation (ICCR). \emph{What are preservatives and why do we need them?}, 24.10.2016, and \emph{General and Technical Frequently Asked Questions on Preservatives in Cosmetics} [Internet]. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/preservatives\_en}{Infographic and FAQ, accessed 29.11.2026} · \href{https://webgate.ec.europa.eu/circabc-ewpp/rest/download/e36f87ad-589f-4284-ac4d-2586775dd1c8}{ICCR FAQ}.
+
+\bibitem{CommissionTopicReg1181} European Commission. Commission Regulation (EU) 2022/1181 on the preamble of Annex V to Regulation (EC) No 1223/2009. \emph{Off J Eur Union}. 11.07.2022. \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX\%3A32022R1181}{Official Journal text}.
+
+\bibitem{CommissionTopicLegislation} European Commission. \emph{Legislation} [Internet]. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/legislation\_en}{Commission page, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicScientific} European Commission. \emph{Scientific and technical assessment} [Internet]. \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/scientific-and-technical-assessment\_en}{Commission page, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicSccsregister} Scientific Committee on Consumer Safety. \emph{Scientific Committee on Consumer Safety (SCCS)} [Internet]. \href{https://health.ec.europa.eu/scientific-committees/scientific-committee-consumer-safety-sccs\_en}{Committee, mandates and opinions, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicOecdtest} Organisation for Economic Co-operation and Development. \emph{Guidelines for the Testing of Chemicals} [Internet]. \href{https://www.oecd.org/en/topics/sub-issues/testing-of-chemicals/test-guidelines.html}{OECD programme and guidelines, accessed 29.11.2026}.
+
+\bibitem{CommissionTopicMethodvolume} European Commission. \emph{The rules governing cosmetic products in the European Union. Volume 2, Cosmetics legislation. Cosmetic products: methods of analysis}. 2000 ed. Luxembourg: Office for Official Publications of the European Communities; 2000. ISBN 92-828-8546-1. \href{https://op.europa.eu/en/publication-detail/-/publication/17655e26-e423-4179-adcc-0bac7d666ebb}{Publication and PDF, accessed 29.11.2026}.
 
 \end{thebibliography}
 \endgroup

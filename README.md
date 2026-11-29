@@ -11,7 +11,7 @@ An English-language book on the Product Information File (PIF) for cosmetic prod
 | [Nederland · Nederlands](laws/nl/nl/) | Dutch national texts and official Dutch versions of EU texts |
 | [United Kingdom · UK English](laws/uk/en-GB/) | [Great Britain](laws/uk/en-GB/great-britain/), [Northern Ireland](laws/uk/en-GB/northern-ireland/) and [UK instruments and references shared by both](laws/uk/en-GB/shared/) |
 
-Start with the [archived-text index](laws/INDEX.tsv), the [regulator and standards references](laws/REFERENCES.md) and the [coverage record](laws/COVERAGE.md). The index records the publisher, official publication link, download link, language, version, file size and SHA-256. EU instruments collected for Northern Ireland are present as physical copies in both collections.
+Start with the [archived-text index](laws/INDEX.tsv), the [regulator and standards references](laws/REFERENCES.md) and the [coverage record](laws/COVERAGE.md). The [Commission source register](laws/COMMISSION-COSMETICS-SOURCES.md) identifies the sources used in the topic chapters and their archive status. The index records the publisher, official publication link, download link, language, version, file size and SHA-256. EU instruments collected for Northern Ireland are present as physical copies in both collections.
 
 ## Book
 
@@ -19,6 +19,6 @@ Read the [Introduction](book/INTRODUCTION.md) for the purpose of the PIF, the ma
 
 The [table of contents](book/CONTENTS.md) follows Chapters I–X of Regulation (EC) No 1223/2009 after the Introduction. Chapter III contains the detailed treatment of the five components of the PIF under Article 11(2). Annex I supplies the structure for the cosmetic product safety report within that chapter.
 
-The complete manuscript contains the Introduction, [Chapters I–X](book/CONTENTS.md) and the final [Bibliography](book/BIBLIOGRAPHY.md). It reproduces Articles 1–40 and Annex I from the English consolidation of 18.05.2026. The complete legal annexes are in the archived publisher editions. The [paginated PDF](output/pdf/Smart-Control-of-Cosmetics.pdf) presents the legal text in blue italics and links each bibliography entry back to the pages that cite it. The [LaTeX source](book/Smart-Control-of-Cosmetics.tex) is a complete document.
+The complete manuscript contains the Introduction, [Chapters I–X](book/CONTENTS.md), eleven [European Commission topic chapters](book/CONTENTS.md#european-commission-topics) and the final [Bibliography](book/BIBLIOGRAPHY.md). It reproduces Articles 1–40 and Annex I from the English consolidation of 18.05.2026. The complete legal annexes are in the archived publisher editions. The [paginated PDF](output/pdf/Smart-Control-of-Cosmetics.pdf) presents the legal text in blue italics and links each bibliography entry back to the pages that cite it. The [LaTeX source](book/Smart-Control-of-Cosmetics.tex) is a complete document.
 
 To regenerate the LaTeX source, PDF and cited-page links after a manuscript edit, run `python3 book/build_book.py` with XeLaTeX and `latexmk` installed.

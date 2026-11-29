@@ -54,6 +54,37 @@ CITATION_KEYS = [
     'SpanishDutch2026AuthorityContacts', 'EuropeanCommission2019AlternativesReport', 'EuropeanParliamentCouncil2012Standardisation',
     'UnitedKingdom2021DesignatedCosmeticsStandards', 'Spain2015CosmeticsPenalties', 'NetherlandsCosmeticsFines',
     'Council1976CosmeticsDirective',
+    'CommissionTopicTopics',
+    'CommissionTopicOverviewguides',
+    'CommissionTopicEndocrine',
+    'CommissionTopicEndocrinereview',
+    'CommissionTopicEndocrinecall',
+    'CommissionTopicReg996',
+    'CommissionTopicReg1176',
+    'CommissionTopicHair',
+    'CommissionTopicHairhistory',
+    'CommissionTopicHairacts',
+    'CommissionTopicSunscreen',
+    'CommissionTopicSunbackground',
+    'CommissionTopicSuniso',
+    'CommissionTopicNano',
+    'CommissionTopicNanodocs',
+    'CommissionTopicNanoreport',
+    'CommissionTopicCmr',
+    'CommissionTopicCmrguides',
+    'CommissionTopicEchaCLH',
+    'CommissionTopicTpoqa',
+    'CommissionTopicFragrance',
+    'CommissionTopicBorderline',
+    'CommissionTopicBorderguides',
+    'CommissionTopicPreservatives',
+    'CommissionTopicPresdocs',
+    'CommissionTopicReg1181',
+    'CommissionTopicLegislation',
+    'CommissionTopicScientific',
+    'CommissionTopicSccsregister',
+    'CommissionTopicOecdtest',
+    'CommissionTopicMethodvolume',
 ]
 ESCAPES = str.maketrans({
     '\\': r'\textbackslash{}', '&': r'\&', '%': r'\%', '$': r'\$',
@@ -100,8 +131,10 @@ PREAMBLE = r'''
 \setlength{\headheight}{15pt}
 \setcounter{tocdepth}{0}
 \makeatletter
-\patchcmd{\l@chapter}{\setlength\@tempdima{1.5em}}{\setlength\@tempdima{2.7em}}{}%
+\patchcmd{\l@chapter}{\setlength\@tempdima{1.5em}}{\setlength\@tempdima{3.7em}}{}%
   {\PackageError{SmartControlCosmetics}{Cannot set width of chapter numbers in the contents}{}}
+\patchcmd{\l@chapter}{\vskip 1.0em \@plus\p@}{\vskip 0.55em \@plus\p@}{}%
+  {\PackageError{SmartControlCosmetics}{Cannot set chapter spacing in the contents}{}}
 \makeatother
 \setlist{itemsep=3pt,topsep=4pt,leftmargin=*}
 \setlength{\emergencystretch}{1.5em}
