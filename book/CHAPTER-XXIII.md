@@ -2,11 +2,11 @@
 
 ## XXIII.1. Scope and sources
 
-The register covers decisions available by 29.11.2026 from the Court of Justice of the European Union and the European Chemicals Agency. It includes the Court of Justice and the General Court, formerly the Court of First Instance. It uses the document relationships maintained by the EU Publications Office in CELLAR for Regulation (EC) No 1223/2009 and Directive 76/768/EEC, and supplementary searches in EUR-Lex, CURIA and ECHA. The search followed linked appeals and interim orders and used the case number, ingredient, product and relevant provision to recover decisions. Full-text searches also covered cosmetics terms in English, Spanish, Dutch, French and Italian, including historical spelling variants, and followed substance names, EC identifiers and dockets to the published decisions. The archived document and the publisher's record are linked where available. [[1]](BIBLIOGRAPHY.md#ref-1) [[106]](BIBLIOGRAPHY.md#ref-106) [[165]](BIBLIOGRAPHY.md#ref-165) [[166]](BIBLIOGRAPHY.md#ref-166) [[167]](BIBLIOGRAPHY.md#ref-167) [[168]](BIBLIOGRAPHY.md#ref-168)
+The register covers decisions available by 29.11.2026 from the Court of Justice of the European Union and the European Chemicals Agency. Sections XXIII.7–XXIII.9 add a company search with national courts, competition authorities, the UK Advertising Standards Authority, EUIPO and the European Patent Office. It includes the Court of Justice and the General Court, formerly the Court of First Instance. It uses the document relationships maintained by the EU Publications Office in CELLAR for Regulation (EC) No 1223/2009 and Directive 76/768/EEC, and supplementary searches in EUR-Lex, CURIA and ECHA. The search followed linked appeals and interim orders and used the case number, ingredient, product and relevant provision to recover decisions. Full-text searches also covered cosmetics terms in English, Spanish, Dutch, French and Italian, including historical spelling variants, and followed substance names, EC identifiers and dockets to the published decisions. The archived document and the publisher's record are linked where available. [[1]](BIBLIOGRAPHY.md#ref-1) [[106]](BIBLIOGRAPHY.md#ref-106) [[165]](BIBLIOGRAPHY.md#ref-165) [[166]](BIBLIOGRAPHY.md#ref-166) [[167]](BIBLIOGRAPHY.md#ref-167) [[168]](BIBLIOGRAPHY.md#ref-168)
 
 The court register covers the cases indexed as interpreting or finding an infringement of either cosmetics act. It also covers linked cases on borderline status, testing, claims, labelling, trade and other rules that determined an issue specific to cosmetics or a cosmetic ingredient. It omits routine trade mark registration or opposition disputes in which cosmetics appeared only as goods in a class, and decisions that merely cite the legislation by analogy for an unrelated product. A downloaded file is labelled as an extract when only an official operative extract was located. Full texts are linked in the available publication language.
 
-The ECHA register covers the published decisions identified in which cosmetic use was material and follows the underlying agency decisions where they can be identified. ECHA's chemical evaluation database is searchable by substance and regulatory process. The public data lack a comprehensive cosmetics-use filter for all registrations and decisions, and live access to the appeal register and some files was restricted during verification. The resulting inventory cannot substantiate completeness for unpublished acts, every initial evaluation decision or every procedural order. The identified gaps are recorded in the entries below. [[167]](BIBLIOGRAPHY.md#ref-167) [[168]](BIBLIOGRAPHY.md#ref-168)
+The ECHA register covers the published decisions identified in which cosmetic use was material and follows the underlying agency decisions where they can be identified. ECHA's chemical evaluation database is searchable by substance and regulatory process. The public data lack a comprehensive cosmetics-use filter for all registrations and decisions, and individual public appeal records can identify underlying acts that are absent from the appeal record’s list of downloads. The entries identify the public text consulted for each act. The coverage of initial evaluation decisions and procedural orders is limited to the published records identified in the search. [[167]](BIBLIOGRAPHY.md#ref-167) [[168]](BIBLIOGRAPHY.md#ref-168)
 
 For a PIF, cite the legal provision interpreted, the decision and the relevant paragraph or operative point. A reference to an old directive should identify the version in issue and the current rule. The sectoral provisions governing placing on the EU market, the medicinal-product classification, national enforcement and the REACH duties of the registrant each require their own assessment. [[1]](BIBLIOGRAPHY.md#ref-1) [[25]](BIBLIOGRAPHY.md#ref-25) [[55]](BIBLIOGRAPHY.md#ref-55)
 
@@ -907,5 +907,224 @@ Court of Justice, judgment of 09.11.2023, ECLI:EU:C:2023:839.
 **Decision.** The Court of Justice dismissed the appeal. It examined the finding of unacceptable risk in the light of the properties of D4 and D5 and the likelihood of release to the environment.
 
 [Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62021CJ0558) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/62021CJ0558.pdf) [[250]](BIBLIOGRAPHY.md#ref-250)
+
+## XXIII.7. Cases by cosmetics group
+
+The following 20 groups form a search panel selected for their presence in the EU or UK cosmetics market and for the specific operators identified for this survey. The selection spans manufacturers, brand owners and retailers. Entries follow the legal entities in the decisions, including historic names and former businesses. The index uses a final ruling, clearance or other decision where one was identified and gives the product and role that justify the entry. An authority may examine both cosmetic and other products in the same file.
+
+1. **L’Oréal.** Imitation perfumes and comparative lists (C-487/07) [[237]](BIBLIOGRAPHY.md#ref-237), price coordination on luxury perfumes and cosmetics (06-D-04), hygiene products (14-D-19) and the purchase of YSL Beauté (M.5068). [[251]](BIBLIOGRAPHY.md#ref-251) [[252]](BIBLIOGRAPHY.md#ref-252) [[253]](BIBLIOGRAPHY.md#ref-253)
+2. **Unilever.** Supplier coordination in personal hygiene (14-D-19). Unilever also appears as the customer whose fragrance purchasing account featured in AT.40826 and CMA 51257. [[252]](BIBLIOGRAPHY.md#ref-252) [[254]](BIBLIOGRAPHY.md#ref-254) [[255]](BIBLIOGRAPHY.md#ref-255)
+3. **LVMH.** Dior’s perfume advertising and resale dispute (C-337/95) [[233]](BIBLIOGRAPHY.md#ref-233) and the French case on luxury perfume and cosmetics price coordination, which named several separate legal entities including Parfums Christian Dior, Guerlain and Sephora (06-D-04). [[251]](BIBLIOGRAPHY.md#ref-251)
+4. **Beiersdorf.** Personal hygiene products (14-D-19) and an Eucerin facial-serum advertising claim (ASA A25-1317807). Beiersdorf also opposed a patent on sunscreen compositions in T 0849/09. [[256]](BIBLIOGRAPHY.md#ref-256) [[252]](BIBLIOGRAPHY.md#ref-252) [[257]](BIBLIOGRAPHY.md#ref-257)
+5. **Henkel.** Personal hygiene products (14-D-19) and participation as an opponent in the Takasago perfume-compound patent appeal (T 2322/15). The earlier Schwarzkopf labelling reference C-169/99 concerns mandatory warnings on hair products. [[186]](BIBLIOGRAPHY.md#ref-186) [[252]](BIBLIOGRAPHY.md#ref-252) [[258]](BIBLIOGRAPHY.md#ref-258)
+6. **Chanel.** Luxury perfume and cosmetics price coordination in France (06-D-04). [[251]](BIBLIOGRAPHY.md#ref-251)
+7. **Puig.** Carolina Herrera fine-fragrance advertising in Spain. Puig Prestige et Beauté was examined in the French luxury perfume case, where the authority found its participation unproven. [[259]](BIBLIOGRAPHY.md#ref-259) [[251]](BIBLIOGRAPHY.md#ref-251)
+8. **L’Occitane.** Copyright and unfair-competition claims about artwork used in a cosmetic collection (Paris RG 18/13549), and protection of the reputation established through its cosmetics brand (Bordeaux RG 23/03455). [[260]](BIBLIOGRAPHY.md#ref-260) [[261]](BIBLIOGRAPHY.md#ref-261)
+9. **Clarins.** Luxury perfume price coordination. Its part of the French proceedings was decided separately in 07-D-03. [[262]](BIBLIOGRAPHY.md#ref-262)
+10. **Groupe Rocher.** A cosmetics catalogue comparing previous and current prices (C-126/91). [[263]](BIBLIOGRAPHY.md#ref-263)
+11. **Rituals.** Use of the RITUALS mark for retail services covering the company’s own cosmetic and personal-care goods (R 2472/2023-4). [[264]](BIBLIOGRAPHY.md#ref-264)
+12. **Oriflame.** Evidence of use on cosmetic packaging and social media in opposition proceedings (T-74/23). [[265]](BIBLIOGRAPHY.md#ref-265)
+13. **Lush.** Search advertising and search results for LUSH bath and beauty products ([2014] EWHC 181 (Ch)). [[266]](BIBLIOGRAPHY.md#ref-266)
+14. **Boots.** No7 serum advertising and sunscreen use (ASA G24-1242237) and administration of a No7 face-product promotion (ASA, 19.08.2026). [[267]](BIBLIOGRAPHY.md#ref-267) [[268]](BIBLIOGRAPHY.md#ref-268)
+15. **Coty.** Fulfilment of online orders for perfume (C-567/18), acquisition of P&G beauty businesses (M.7726) and Rimmel make-up advertising (ASA G23-1213377). [[269]](BIBLIOGRAPHY.md#ref-269) [[270]](BIBLIOGRAPHY.md#ref-270) [[271]](BIBLIOGRAPHY.md#ref-271)
+16. **The Estée Lauder Companies.** The Clinique branding dispute (C-315/92) [[181]](BIBLIOGRAPHY.md#ref-181) and ELCO’s role in the French luxury perfumery case (06-D-04). [[251]](BIBLIOGRAPHY.md#ref-251)
+17. **Procter & Gamble.** Perfume testers in the EEA (C-355/21) [[242]](BIBLIOGRAPHY.md#ref-242), the sale of its beauty businesses to Coty (M.7726), French personal hygiene products (14-D-19) and a sunscreen patent (T 0849/09). [[256]](BIBLIOGRAPHY.md#ref-256) [[270]](BIBLIOGRAPHY.md#ref-270) [[252]](BIBLIOGRAPHY.md#ref-252)
+18. **Johnson & Johnson.** The historical French consumer entities appear in Article 2 of 14-D-19. The search also used Kenvue and historical consumer-business names. The authority’s published findings attach to the legal entities and periods named in its decision. [[252]](BIBLIOGRAPHY.md#ref-252)
+19. **S.C. Johnson & Son.** The search used S.C. Johnson & Son, Deb, Sun Bum, COOLA and Method. Article 1 of 14-D-19 concerns the group’s household cleaning activities. The decision grants immunity for that infringement. This search identified no qualifying published ruling about an S.C. Johnson cosmetic product. [[252]](BIBLIOGRAPHY.md#ref-252)
+20. **Shiseido.** Luxury perfume and cosmetics price coordination (06-D-04) and clearance to acquire the Dolce & Gabbana fragrance, colour cosmetics and skincare business (M.8138). [[251]](BIBLIOGRAPHY.md#ref-251) [[272]](BIBLIOGRAPHY.md#ref-272)
+
+## XXIII.8. Selected decisions affecting cosmetics groups
+
+### 14-D-19 · Personal hygiene and household cleaning products
+
+French Competition Authority, decision of 18.12.2014.
+
+**Facts.** The Authority investigated two supplier cartels. Article 2 concerns personal hygiene products, including cosmetic categories such as shampoos and skin and body care. It names legal entities of Henkel, Unilever, P&G, Johnson & Johnson, L’Oréal and Beiersdorf, among others. Article 1 deals with household cleaning products and includes S.C. Johnson entities. Consult the operative articles for exact entities and periods.
+
+**Decision.** The Authority found both infringements and imposed fines. It granted the S.C. Johnson entities immunity in the household cleaning branch. On 27.03.2019 the Cour de cassation upheld the remainder of the contested judgment while partially quashing the part concerning L’Oréal’s fine. The partial quashing concerned the inclusion of sales of Gemey Maybelline Garnier in calculating the fine. On 18.10.2023 the court dismissed L’Oréal’s appeal against the ensuing Paris judgment.
+
+[Official record](https://www.autoritedelaconcurrence.fr/sites/default/files/commitments/14d19.pdf) · [Download full decision (French, PDF)](../laws/fr/fr/cosmetics/decisions/14-D-19.pdf) [[252]](BIBLIOGRAPHY.md#ref-252) · [Official record](https://www.autoritedelaconcurrence.fr/sites/default/files/docs/cass_produits_hygiene_mars2019.pdf) · [Download full decision (French, PDF)](../laws/fr/fr/cosmetics/decisions/16-26.472-joined-appeals.pdf) [[273]](BIBLIOGRAPHY.md#ref-273) · [Official record](https://www.autoritedelaconcurrence.fr/sites/default/files/appealsd/2023-11/pourvoi_n%C2%B020-17.092_18_10_2023-1.pdf) · [Download full decision (French, PDF)](../laws/fr/fr/cosmetics/decisions/20-17.092.pdf) [[274]](BIBLIOGRAPHY.md#ref-274)
+
+### 06-D-04 and 07-D-03 · Luxury perfume and cosmetics retail prices
+
+French Competition Council, decisions of 13.03.2006 and 24.01.2007.
+
+**Facts.** The Council examined coordination on retail pricing and discounts for leading brands of luxury perfumes and cosmetics. The 2006 operative part identifies fragrance or cosmetics entities including Chanel, Dior, Guerlain, Hermès Parfums, ELCO, L’Oréal Produits de luxe France and Shiseido France, and the retailers Marionnaud, Nocibé and Sephora. It rules separately on Puig Prestige et Beauté and P&G France. The Clarins branch received a separate decision.
+
+**Decision.** In 06-D-04 the Council found coordination and imposed fines on the entities listed in Article 1. Article 2 found that participation by the named Puig entity had not been established, and Article 3 removed P&G France from the proceedings. In 07-D-03 the Council found Clarins had participated in concerted resale pricing with its distributors and fined Clarins SA €500,000. Clarins France SAS was removed from the case. The Authority records the decision as final. The archived 06-D-04 text is the version rectified on 24.03.2006. On 26.01.2012 the Paris Court of Appeal largely confirmed the Council’s analysis and revised sanctions for some companies. The Cour de cassation later dismissed Nocibé’s appeal from the 10.04.2014 judgment on remand.
+
+[Official record](https://www.autoritedelaconcurrence.fr/fr/decision/relative-des-pratiques-relevees-dans-le-secteur-de-la-parfumerie-de-luxe) · [Download full decision (French, PDF)](../laws/fr/fr/cosmetics/decisions/06-D-04.pdf) [[251]](BIBLIOGRAPHY.md#ref-251) · [Official record](https://www.autoritedelaconcurrence.fr/fr/decision/relative-des-pratiques-relevees-dans-le-secteur-de-la-parfumerie-de-luxe-par-la-societe) · [Download full decision (French, PDF)](../laws/fr/fr/cosmetics/decisions/07-D-03.pdf) [[262]](BIBLIOGRAPHY.md#ref-262) · [Official record](https://www.autoritedelaconcurrence.fr/sites/default/files/docs/ca3_06d04_parfums.pdf) · [Download full decision (French, PDF)](../laws/fr/fr/cosmetics/decisions/06-D-04-Paris-2012.pdf) [[275]](BIBLIOGRAPHY.md#ref-275) · [Official record](https://www.autoritedelaconcurrence.fr/sites/default/files/docs/cass_juin15_06d04.pdf) · [Download full decision (French, PDF)](../laws/fr/fr/cosmetics/decisions/14-17.025.pdf) [[276]](BIBLIOGRAPHY.md#ref-276)
+
+### RG 18/13549 and RG 23/03455 · L’Occitane
+
+Paris Judicial Court, judgment of 18.11.2021. Bordeaux Court of Appeal, judgment of 08.10.2024.
+
+**Facts.** The Paris proceedings concerned illustrations used on cosmetics sold in a 2018 collaboration involving L’Occitane International and PMJC. The separate Bordeaux proceedings examined whether an application of the L’OCCITANE name to real-estate services took advantage of the reputation built through its cosmetics and perfumery.
+
+**Decision.** The first-instance Paris court found copyright infringement and unfair competition, awarded damages and ordered measures including cessation and publication. The Bordeaux court confirmed the decision declaring the later real-estate mark invalid. The Bordeaux ruling concerns protection of the cosmetics mark’s reputation beyond the goods for which that reputation was established.
+
+[Official record](https://www.legifrance.gouv.fr/juri/id/JURITEXT000045836729) [[260]](BIBLIOGRAPHY.md#ref-260) · [Official record](https://www.courdecassation.fr/decision/67061e33fde28ee4207110e7) · [Download full decision (French, PDF)](../laws/fr/fr/cosmetics/decisions/RG-23-03455.pdf) [[261]](BIBLIOGRAPHY.md#ref-261)
+
+### Puig · Carolina Herrera fragrance advertising
+
+Spanish National High Court, judgment of 12.05.2022, appeal 1575/2020, ECLI:ES:AN:2022:2056.
+
+**Facts.** The Spanish matter concerns a television segment promoting Antonio Puig’s Carolina Herrera fragrances Bad Boy and Good Girl without identification as advertising.
+
+**Decision.** The Audiencia Nacional dismissed Atresmedia’s appeal and upheld the CNMC’s €232,970 fine against the broadcaster. The CNMC lists the judgment as final.
+
+[Official record](https://cnmc.es/ca/node/382344) · [Download full decision (Spanish, PDF)](../laws/es/es/espana/cosmetics/decisions/SNC-DTSA-128-19.pdf) [[277]](BIBLIOGRAPHY.md#ref-277) · [Official record](https://cnmc.es/ca/node/382344) · [Download full decision (Spanish, PDF)](../laws/es/es/espana/cosmetics/decisions/ECLI-ES-AN-2022-2056.pdf) [[259]](BIBLIOGRAPHY.md#ref-259)
+
+### C-126/91 · Schutzverband gegen Unwesen in der Wirtschaft v Yves Rocher
+
+Court of Justice, judgment of 18.05.1993, ECLI:EU:C:1993:191.
+
+**Facts.** A German association challenged a mail-order cosmetics catalogue showing a current price against a higher previous price for the same products.
+
+**Decision.** Article 30 of the EEC Treaty precluded a general prohibition on this form of advertising when applied to products from another Member State. The Court took into account the breadth of the prohibition, which extended to comparisons that did not mislead consumers.
+
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61991CJ0126) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/C-126-91.pdf) [[263]](BIBLIOGRAPHY.md#ref-263)
+
+### C-567/18 · Coty Germany v Amazon Services Europe and Others
+
+Court of Justice, judgment of 02.04.2020, ECLI:EU:C:2020:267.
+
+**Facts.** A third-party seller offered perfume on an online marketplace. The question was whether its fulfilment provider used the trade mark by storing the perfume.
+
+**Decision.** A person storing goods on behalf of a third party without knowledge of infringement does not stock them for the purposes of offering them or putting them on the market under the trade mark provisions at issue, where that person does not itself pursue those aims.
+
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62018CJ0567) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/C-567-18.pdf) [[269]](BIBLIOGRAPHY.md#ref-269)
+
+### [2014] EWHC 181 (Ch) · Cosmetic Warriors and Lush v Amazon
+
+High Court of Justice, England and Wales, judgment of 10.02.2014.
+
+**Facts.** Amazon’s activities included paid advertisements triggered by the LUSH mark and an internal search that directed users towards alternative bath and beauty goods.
+
+**Decision.** The court found infringement where the paid advertisement used LUSH in a way that obscured the origin of the goods, and in the relevant use of the internal search system. Paid advertisements that omitted the mark and made the lack of a connection apparent fell outside the findings of infringement.
+
+[Official record](https://caselaw.nationalarchives.gov.uk/ewhc/ch/2014/181) · [Download full decision (English, HTML)](../laws/uk/en-GB/shared/cosmetics/decisions/2014-EWHC-181-Ch.html) [[266]](BIBLIOGRAPHY.md#ref-266)
+
+### T-74/23 · Oriflame Cosmetics v EUIPO
+
+General Court, judgment of 07.02.2024.
+
+**Facts.** The Board of Appeal rejected evidence of use of Oriflame’s earlier mark. The evidence included images of the mark on cosmetic-product lids, invoices and examples from social media.
+
+**Decision.** The General Court annulled the Board’s decision for failing to evaluate the evidence as a whole, including how consumers see the mark on cosmetic packaging and in relevant sales and promotional channels. It dismissed the remainder of the action, including the request to alter the decision.
+
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62023TJ0074) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/T-74-23.html) [[265]](BIBLIOGRAPHY.md#ref-265)
+
+### R 2472/2023-4 · RITUALS
+
+EUIPO Fourth Board of Appeal, decision of 12.05.2025.
+
+**Facts.** In revocation proceedings, Rituals submitted evidence about use of its mark for retail activity relating to products sold under its own brand, including cosmetics, toiletry and personal-care goods.
+
+**Decision.** The Board accepted that selling goods under the retailer’s own mark can establish genuine use for retail services, assessed the evidence for the respective goods and services, and extended the protection remaining after partial revocation. It dismissed the appeal as to the remainder. The decision cover states 12.05.2025, although the running footer shows 12.05.2024.
+
+[Official record](https://www.euipo.europa.eu/sk/law/recent-case-law/rituals-retail-services-of-their-own-products-qualify-as-genuine-use) · [Download full published decision (facsimile from a mirror) (English, PDF)](../laws/eu/en/cosmetics/decisions/euipo/R-2472-2023-4.pdf) [[264]](BIBLIOGRAPHY.md#ref-264)
+
+### UK Advertising Standards Authority · Beiersdorf, Boots and Coty
+
+**A25-1317807, 29.04.2026.** The Advertising Standards Authority upheld a complaint about Beiersdorf UK’s quantified age-appearance claim for Eucerin Hyaluron-Filler Epigenetic Serum. The evidence did not substantiate the specific claimed effect. The ASA directed that the ad should not appear again in that form. [Official record](https://www.asa.org.uk/rulings/beiersdorf-uk-ltd-a25-1317807-beiersdorf-uk-ltd-.html) · [Download full decision (English, HTML)](../laws/uk/en-GB/shared/cosmetics/decisions/asa/A25-1317807.html) [[257]](BIBLIOGRAPHY.md#ref-257)
+
+**G24-1242237, 30.10.2024.** The ASA upheld a complaint about a Boots No7 Future Renew serum campaign that it considered condoned non-use of sunscreen. It directed that the ads must not appear again in that form. A separate ruling of 19.08.2026 upheld a complaint about how Boots and the Mail on Sunday administered a No7 face-product giveaway, including availability and promotion conditions. [Official record](https://www.asa.org.uk/rulings/the-boots-company-plc-g24-1242237-the-boots-company-plc.html) · [Download full decision (English, HTML)](../laws/uk/en-GB/shared/cosmetics/decisions/asa/G24-1242237.html) [[267]](BIBLIOGRAPHY.md#ref-267) · [Official record](https://www.asa.org.uk/rulings/the-boots-company-plc.html) · [Download full decision (English, HTML)](../laws/uk/en-GB/shared/cosmetics/decisions/asa/Boots-2026-08-19.html) [[268]](BIBLIOGRAPHY.md#ref-268)
+
+**G23-1213377, 20.12.2023.** The ASA upheld a complaint about a Rimmel make-up advertisement tied to going back to school. It considered the ad played on young girls’ insecurities by implying they needed make-up to succeed at school. It directed that the ad must not appear again in that form. [Official record](https://www.asa.org.uk/rulings/coty-uk-ltd-g23-1213377-coty-uk-ltd.html) · [Download full decision (English, HTML)](../laws/uk/en-GB/shared/cosmetics/decisions/asa/G23-1213377.html) [[271]](BIBLIOGRAPHY.md#ref-271)
+
+### M.5068, M.7726 and M.8138 · Cosmetics and fragrance mergers
+
+**M.5068, 17.06.2008.** The Commission cleared L’Oréal’s purchase of YSL Beauté. The decision considers luxury perfumes and other luxury cosmetics. [Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008M5068) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/competition/M.5068.pdf) [[253]](BIBLIOGRAPHY.md#ref-253)
+
+**M.7726, 16.02.2016.** The Commission cleared Coty’s acquisition of the notified P&G Beauty Business, including fragrance, colour cosmetics and hair-related businesses. [Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016M7726) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/competition/M.7726.html) [[270]](BIBLIOGRAPHY.md#ref-270)
+
+**M.8138, 18.08.2016.** The Commission cleared Shiseido’s acquisition of control of the Dolce & Gabbana fragrance, colour cosmetics and skincare business described in the notification. [Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016M8138) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/competition/M.8138.html) [[272]](BIBLIOGRAPHY.md#ref-272)
+
+## XXIII.9. Fragrance and ingredient houses
+
+Fragrance case searches used Firmenich International, DSM, dsm-firmenich, Symrise, International Flavors & Fragrances, IFF, Frutarom, Givaudan, Quest, Lucta, Quintessence Fragrances, Takasago, Robertet and Mane. The cases below address personal perfume, fragrances used in personal care, or identified cosmetic ingredients. Cases with more than one end use are described at the level of the product markets and conduct that the authority decided.
+
+### AT.40826 · Consumer Fragrances
+
+European Commission, infringement decision announced on 25.11.2026.
+
+**Facts.** The Commission reported coordination from March 2019 to March 2023 in the EEA. Firmenich, Givaudan and IFF shared confidential information on responding to Unilever’s commercial requests and agreed to avoid recruiting each other’s employees assigned to the Unilever account. The Commission also reported that Givaudan and IFF exchanged broader business information on consumer fragrances and, at times, fine fragrances.
+
+**Decision.** The Commission announced a single and continuous infringement of Article 101 TFEU and Article 53 EEA and fines of €137,689,000 on Firmenich, €252,363,000 on Givaudan and €81,915,000 on IFF. The announcement names those three groups. Unilever was the customer whose account was involved. On 29.11.2026 the Commission announcement directed readers to the register for further information after confidentiality issues were resolved. This archive supplies the published announcement and a link to the register.
+
+[Official record](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2574) · [Download published announcement (English, PDF)](../laws/eu/en/cosmetics/decisions/competition/AT.40826-IP-26-2574.pdf) [[254]](BIBLIOGRAPHY.md#ref-254) · [Commission case register](https://competition-cases.ec.europa.eu/cases/AT.40826) [[278]](BIBLIOGRAPHY.md#ref-278)
+
+### CMA 51257 · Supply of consumer and fine fragrances
+
+United Kingdom Competition and Markets Authority, decision issued to the parties on 25.11.2026.
+
+**Facts.** The CMA investigated information exchanges in the fragrance supply chain and arrangements relating to recruitment. Its announcement identifies coordination related to Unilever’s consumer fragrances account by the three suppliers and wider information exchanges between Givaudan and IFF involving consumer and fine fragrances. The CMA closed its investigation of Symrise AG on administrative priority grounds in May 2025.
+
+**Decision.** The CMA announced infringement findings under Chapter I of the Competition Act 1998 against named Firmenich, Givaudan and IFF entities and fines totalling £85,156,000, including a 20% settlement discount. The public record checked on 29.11.2026 supplied the case timetable and the announcement. The full decision issued to the parties was not among those public materials.
+
+[Official record](https://www.gov.uk/cma-cases/anti-competitive-conduct-in-relation-to-the-supply-of-fragrances-51257) · [Download official case record (English, HTML)](../laws/uk/en-GB/shared/cosmetics/decisions/competition/CMA-51257.html) [[255]](BIBLIOGRAPHY.md#ref-255) · [Official record](https://www.gov.uk/government/news/major-fragrance-suppliers-fined-85-million-by-the-cma-for-illegal-collusion) · [Download published announcement (English, HTML)](../laws/uk/en-GB/shared/cosmetics/decisions/competition/CMA-51257-2026-11-25.html) [[279]](BIBLIOGRAPHY.md#ref-279)
+
+### AT.40882 · IFF deletion of messages during inspection
+
+European Commission, decision of 24.06.2024, C(2024) 4256 final.
+
+**Facts.** During the fragrance investigation an IFF employee intentionally deleted WhatsApp messages that inspectors could have examined. The messages were recovered during the inspection.
+
+**Decision.** The Commission fined IFF €15.9 million for an infringement of Article 23(1)(c) of Regulation (EC) No 1/2003. The finding concerns the obligation to submit to an inspection and has its own operative part.
+
+[Official record](https://competition-cases.ec.europa.eu/cases/AT.40882) · [Download full public non-confidential decision (English, PDF)](../laws/eu/en/cosmetics/decisions/competition/AT.40882.pdf) [[280]](BIBLIOGRAPHY.md#ref-280)
+
+### T-263/23 · Symrise v Commission
+
+General Court, judgment of 30.04.2025, ECLI:EU:T:2025:417.
+
+**Facts.** Symrise challenged the March 2023 inspection decision in the Commission’s fragrance investigation. The pleas concerned the statement of reasons, the indications that supported the inspection and respect for privacy.
+
+**Decision.** The General Court dismissed the action and upheld the inspection decision. The judgment determines the lawfulness of the inspection. The REACH decisions relevant to Symrise’s cosmetics ingredients, including climbazole, homosalate and ethylhexyl salicylate, appear in section XXIII.5.
+
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62023TJ0263) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/T-263-23.html) [[281]](BIBLIOGRAPHY.md#ref-281)
+
+### M.10841, M.8981 and M.4507 · Fragrance-house mergers
+
+**M.10841, 22.02.2023.** The Commission cleared Firmenich International’s merger with Koninklijke DSM. The decision assesses overlapping supply and vertical links, including fragrances and inputs such as aroma chemicals. It identifies the historic legal entities involved in the review. [Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023M10841) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/competition/M.10841.pdf) [[282]](BIBLIOGRAPHY.md#ref-282)
+
+**M.8981, 06.09.2018.** The Commission cleared IFF’s purchase of Frutarom. The decision identifies the parties’ fragrance activities within a transaction that also involved flavours and other ingredients. [Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32018M8981) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/competition/M.8981.pdf) [[283]](BIBLIOGRAPHY.md#ref-283)
+
+**M.4507, 21.02.2007.** The Commission cleared Givaudan’s acquisition of Quest International. It examined the supply of fragrance compounds for different end uses, including fine fragrance and personal care. [Official record](https://competition-cases.ec.europa.eu/cases/M.4507) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/competition/M.4507.pdf) [[284]](BIBLIOGRAPHY.md#ref-284)
+
+### T 2322/15 · Takasago v Symrise, Givaudan and Henkel
+
+European Patent Office Technical Board of Appeal, decision of 14.05.2019.
+
+**Facts.** Takasago appealed a decision concerning its European patent for fragrance compositions. Symrise, Givaudan and Henkel were opponents.
+
+**Decision.** The Board dismissed the appeal. The claimed subject matter lacked an inventive step under Article 56 EPC.
+
+[Official record](https://www.epo.org/en/boards-of-appeal/decisions/t152322eu1) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/epo/T-2322-15.pdf) [[258]](BIBLIOGRAPHY.md#ref-258)
+
+### T 0892/94 · Robertet and Unilever (deodorants)
+
+European Patent Office Technical Board of Appeal, decision of 19.01.1999.
+
+**Facts.** The patent concerned the use of substances in deodorant compositions. Unilever challenged Robertet’s patent. The appeal examined whether discovering a technical effect underlying an existing deodorant use made the claim novel.
+
+**Decision.** The Board set aside the earlier decision and revoked the patent. A newly identified effect underlying an already known use did not make that use new.
+
+[Official record](https://www.epo.org/en/boards-of-appeal/decisions/t940892ep1) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/epo/T-0892-94.pdf) [[285]](BIBLIOGRAPHY.md#ref-285)
+
+### T 0849/09 · Procter & Gamble, Beiersdorf, Merck Patent and DSM (sunscreens)
+
+European Patent Office Technical Board of Appeal, decision of 24.07.2012.
+
+**Facts.** The proceedings addressed inventive step in Procter & Gamble’s sunscreen compositions. The opponents included Beiersdorf AG, Merck Patent GmbH and DSM Nutritional Products AG.
+
+**Decision.** The Board set aside the earlier decision and revoked the patent for lack of inventive step. This is a patent decision on sunscreen compositions.
+
+[Official record](https://www.epo.org/en/boards-of-appeal/decisions/t090849eu1) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/epo/T-0849-09.pdf) [[256]](BIBLIOGRAPHY.md#ref-256)
+
+### Lucta and Quintessence Fragrances
+
+The search included Lucta S.A., Lucta UK and Quintessence Fragrances. Lucta’s annual sustainability report identifies the UK acquisition of Quintessence Fragrances at the end of 2024 and provides a corporate-name lead for tracing later proceedings. This search identified no published EU or UK cosmetics decision naming those entities. The corporate report evidences the transaction. [Lucta’s published report](https://www.lucta.com/wp-content/uploads/2025/07/Lucta_Sustainability_Report_2024_EN.pdf) [[286]](BIBLIOGRAPHY.md#ref-286)
 
 [Back to the table of contents](CONTENTS.md)

@@ -32,7 +32,7 @@
 | XX | [Legislation](CHAPTER-XX.md) | European Commission cosmetics portal |
 | XXI | [Scientific and technical assessment](CHAPTER-XXI.md) | European Commission cosmetics portal |
 | XXII | [Analytical methods for cosmetic products](CHAPTER-XXII.md) | Article 12, official analytical methods and laboratory evidence |
-| XXIII | [EU judgments and ECHA decisions on cosmetics](CHAPTER-XXIII.md) | Court decisions, REACH appeals and downloads |
+| XXIII | [EU judgments and ECHA decisions on cosmetics](CHAPTER-XXIII.md) | Court and agency decisions, cosmetics groups and fragrance houses |
 |  | [Appendix · European Commission source documents](APPENDIX-COMMISSION-DOCUMENTS.md) | Seven documents linked by the European Commission’s overview |
 |  | [Bibliography](BIBLIOGRAPHY.md) | References and cited-page links |
 

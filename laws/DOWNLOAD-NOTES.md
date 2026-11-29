@@ -19,7 +19,7 @@ GitHub's secret scanner rejected two UK legislative XML files containing publish
 
 ### Article 34 directory of competent authorities and poison centres
 
-On **29.11.2026** the [Commission cosmetics page](https://single-market-economy.ec.europa.eu/sectors/cosmetics_en#contacts) loaded and still linked to [DocsRoom record 64695](https://ec.europa.eu/docsroom/documents/64695). That address issued an HTTP 301 redirect to CIRCABC, which redirected the request with HTTP 307 to a temporary unavailability page. The final HTTP 200 response contained that error page. The native and PDF attachments led to the same outcome.
+On **29.11.2026** the [Commission cosmetics page](https://single-market-economy.ec.europa.eu/sectors/cosmetics_en#contacts) loaded and still linked to [DocsRoom record 64695](https://ec.europa.eu/docsroom/documents/64695). That address issued an HTTP 301 redirect to CIRCABC, which redirected the request with HTTP 307 to a temporary unavailability page. The final HTTP 200 response contained that error page. The native and PDF attachment links both pointed to the same [CIRCABC download endpoint](https://webgate.ec.europa.eu/circabc-ewpp/rest/download/b40bdbf7-e401-4f58-8cd5-12908b01f997). A separate direct request to that endpoint also returned HTML.
 
 The [archived Commission metadata](eu/en/cosmetics/administration/EC-Article34-DocsRoom-64695-metadata.json) identify the English workbook `2025-02-04 List of competent authorities and poison centres.xlsx` and record public release on **11.02.2025**. The Excel and PDF files could not be retrieved. The metadata are also available in the [archived DocsRoom response](https://web.archive.org/web/20251228104820id_/https://ec.europa.eu/docsroom/documents/64695).
 
