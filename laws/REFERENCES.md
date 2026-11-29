@@ -31,5 +31,5 @@ The links below supplement the [archived texts](INDEX.tsv). Regulator guidance, 
 
 ## Industry standards
 
-- International Fragrance Association. [IFRA standards and guidance](eu/en/industry-guidance/IFRA.md) and its [copy in the UK collection](uk/en-GB/shared/industry-guidance/IFRA.md).
+- International Fragrance Association. IFRA standards, amendment history and publisher files. [EU collection in English](eu/en/industry-guidance/IFRA.md), [Spain in Spanish](es/es/union-europea/industry-guidance/IFRA.md), [Netherlands in Dutch](nl/nl/europese-unie/industry-guidance/IFRA.md), [UK collection in English](uk/en-GB/shared/industry-guidance/IFRA.md).
 - International Organization for Standardization. [ISO 22716 cosmetics good manufacturing practices](https://www.iso.org/standard/36437.html). The EU archive contains the Official Journal communication identifying the harmonised standard.

@@ -11,7 +11,7 @@ The [index](INDEX.tsv) records successful full-text downloads. Older originals i
 | Directive 98/6/EC on consumer price indications | Original in Spanish and Dutch. The consolidated versions are archived. | [Original edition](https://eur-lex.europa.eu/eli/dir/1998/6/oj) |
 | EU–UK Withdrawal Agreement | Spanish and Dutch editions. The English adopted text is archived in the EU and UK collections. | [Official edition](https://eur-lex.europa.eu/eli/treaty/withd_2020/sign) |
 
-The REACH collection includes the full Official Journal republication correcting the original and a consolidated text. The [IFRA record](eu/en/industry-guidance/IFRA.md) links to publisher copies. The [ECHA references](REFERENCES.md#european-union) link to the agency's live guidance and registers.
+The REACH collection includes the full Official Journal republication correcting the original and a consolidated text. The [IFRA record](eu/en/industry-guidance/IFRA.md) lists direct publisher files and verified checksums. The accompanying local source archive includes the publisher files in the corresponding EU, Spain and UK directories under `laws/`. The [ECHA references](REFERENCES.md#european-union) link to the agency's live guidance and registers.
 
 The [Commission cosmetovigilance collection](https://single-market-economy.ec.europa.eu/sectors/cosmetics/market-surveillance_en) is archived, together with the Commission reporting guidelines, Forms A and C, and the instructions for Forms A and C from official national authorities. The downloadable national SUE contact list, Form B and the Form B instructions remained unavailable on 29.11.2026. The collection links to those documents.
 
