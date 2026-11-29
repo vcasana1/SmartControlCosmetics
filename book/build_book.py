@@ -87,6 +87,23 @@ CITATION_KEYS = [
     'CommissionTopicSccsregister',
     'CommissionTopicOecdtest',
     'CommissionTopicMethodvolume',
+    'AnalyticalHarmonised',
+    'AnalyticalFirst',
+    'AnalyticalFirstamend',
+    'AnalyticalSecond',
+    'AnalyticalSecondamend',
+    'AnalyticalThird',
+    'AnalyticalFourth',
+    'AnalyticalFifth',
+    'AnalyticalSixth',
+    'AnalyticalSeventh',
+    'AnalyticalSampling',
+    'AnalyticalValidation',
+    'AnalyticalIso17025',
+    'AnalyticalFragranceEN',
+    'AnalyticalIso12787',
+    'AnalyticalIso21392',
+    'AnalyticalUncertainty',
     'EuropeanCommissionNaturalOrganic2012',
     'EuropeanCommissionToothWhitening2011',
     'EuropeanCommissionFragranceConsultation2014',
@@ -205,6 +222,9 @@ def inline(text, source):
                 pieces.append(r'\hyperlink{book-contents}{' + label.translate(ESCAPES) + '}')
             elif url == COMMISSION_APPENDIX:
                 pieces.append(r'\hyperref[book:commission-documents]{' + label.translate(ESCAPES) + '}')
+            elif chapter_link := re.fullmatch(r'CHAPTER-([IVXLCDM]+)\.md', url):
+                pieces.append(r'\hyperref[book:chapter:' + chapter_link[1] + ']{' +
+                              label.translate(ESCAPES) + '}')
             else:
                 if not url.startswith(('https://', 'http://')):
                     url = PUBLIC_REPOSITORY + (source.parent / url).resolve().relative_to(ROOT).as_posix()
@@ -241,9 +261,10 @@ def chapter(source):
     for block in re.split(r'\n\n+', text.strip()):
         if block.startswith('# '):
             title = block[2:]
-            numbered = re.fullmatch(r'Chapter [IVXLCDM]+\. (.+)', title)
+            numbered = re.fullmatch(r'Chapter ([IVXLCDM]+)\. (.+)', title)
             if numbered:
-                chunks.append(r'\chapter{' + named_title(numbered[1], source) + '}')
+                chunks.append(r'\chapter{' + named_title(numbered[2], source) +
+                              r'}\label{book:chapter:' + numbered[1] + '}')
             else:
                 title = named_title(title, source)
                 label = {

@@ -257,7 +257,7 @@ Additional sources used by the chapter or included in the archive collection.
 
 ## XXI. Scientific and technical assessment
 
-[Book chapter](../book/CHAPTER-XXI.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/scientific-and-technical-assessment_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/EC-scientific-and-technical-assessment.html) · Bibliography [134](../book/BIBLIOGRAPHY.md#ref-134)
+[Book chapter](../book/CHAPTER-XXI.md) · [Analytical methods chapter](../book/CHAPTER-XXII.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/scientific-and-technical-assessment_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/EC-scientific-and-technical-assessment.html) · Bibliography [134](../book/BIBLIOGRAPHY.md#ref-134)
 
 | Document or collection | Publisher link | Repository record |
 | --- | --- | --- |
@@ -281,3 +281,9 @@ Additional sources used by the chapter or included in the archive collection.
 - Commission directive on methods of analysis necessary for checking composition of cosmetic products (31993L0073). [EN](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/31993L0073.xhtml) · [ES](es/es/union-europea/cosmetics/commission-topics/scientific-and-technical-assessment/31993L0073.xhtml) · [NL](nl/nl/europese-unie/cosmetics/commission-topics/scientific-and-technical-assessment/31993L0073.xhtml)
 - Commission directive on methods of analysis necessary for checking composition of cosmetic products (31995L0032). [EN](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/31995L0032.xhtml) · [ES](es/es/union-europea/cosmetics/commission-topics/scientific-and-technical-assessment/31995L0032.xhtml) · [NL](nl/nl/europese-unie/cosmetics/commission-topics/scientific-and-technical-assessment/31995L0032.xhtml)
 - Commission directive on methods of analysis necessary for checking composition of cosmetic products (31996L0045). [EN](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/31996L0045.xhtml) · [ES](es/es/union-europea/cosmetics/commission-topics/scientific-and-technical-assessment/31996L0045.xhtml) · [NL](nl/nl/europese-unie/cosmetics/commission-topics/scientific-and-technical-assessment/31996L0045.xhtml)
+
+The analytical methods chapter also uses the following sources.
+
+- Commission Directive 87/143/EEC of 10.02.1987 amending Directive 80/1335/EEC as regards the determination of zinc. [EN](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/31987L0143.pdf) · [ES](es/es/union-europea/cosmetics/commission-topics/scientific-and-technical-assessment/31987L0143.pdf) · [NL](nl/nl/europese-unie/cosmetics/commission-topics/scientific-and-technical-assessment/31987L0143.pdf)
+- Commission Directive 90/207/EEC of 04.04.1990 amending Directive 82/434/EEC as regards free formaldehyde. [EN](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/31990L0207.pdf) · [ES](es/es/union-europea/cosmetics/commission-topics/scientific-and-technical-assessment/31990L0207.pdf) · [NL](nl/nl/europese-unie/cosmetics/commission-topics/scientific-and-technical-assessment/31990L0207.pdf)
+- European Commission harmonised standards list for cosmetic products. [EN](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/EC-harmonised-cosmetics-standards.html)

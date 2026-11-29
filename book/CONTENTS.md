@@ -31,6 +31,7 @@
 | XIX | [Preservatives](CHAPTER-XIX.md) | European Commission cosmetics portal |
 | XX | [Legislation](CHAPTER-XX.md) | European Commission cosmetics portal |
 | XXI | [Scientific and technical assessment](CHAPTER-XXI.md) | European Commission cosmetics portal |
+| XXII | [Analytical methods for cosmetic products](CHAPTER-XXII.md) | Article 12, official analytical methods and laboratory evidence |
 |  | [Appendix · European Commission source documents](APPENDIX-COMMISSION-DOCUMENTS.md) | Seven documents linked by the European Commission’s overview |
 |  | [Bibliography](BIBLIOGRAPHY.md) | References and cited-page links |
 

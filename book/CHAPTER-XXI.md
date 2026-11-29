@@ -8,6 +8,8 @@ Annex I Part A brings together formulation, stability and physical characteristi
 
 ## XXI.2. Sampling, analytical method and report quality
 
+[Chapter XXII](CHAPTER-XXII.md) develops the analytical methods, sampling plan and decision rules needed to use laboratory results in the PIF.
+
 Article 12(1) states the requirement for cosmetic products. [[1]](BIBLIOGRAPHY.md#ref-1)
 
 > Sampling and analysis of cosmetic products shall be performed in a reliable and reproducible manner.
