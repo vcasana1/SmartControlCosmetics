@@ -2,7 +2,7 @@
 
 ## XXIII.1. Scope and sources
 
-The register covers decisions available by 29.11.2026 from the Court of Justice of the European Union and the European Chemicals Agency. It includes the Court of Justice and the General Court, formerly the Court of First Instance. It uses the document relationships maintained by the EU Publications Office in CELLAR for Regulation (EC) No 1223/2009 and Directive 76/768/EEC, and supplementary searches in EUR-Lex, CURIA and ECHA. The search followed linked appeals and interim orders and used the case number, ingredient, product and relevant provision to recover decisions. The archived document and the publisher's record are linked where available. [[1]](BIBLIOGRAPHY.md#ref-1) [[106]](BIBLIOGRAPHY.md#ref-106) [[165]](BIBLIOGRAPHY.md#ref-165) [[166]](BIBLIOGRAPHY.md#ref-166) [[167]](BIBLIOGRAPHY.md#ref-167) [[168]](BIBLIOGRAPHY.md#ref-168)
+The register covers decisions available by 29.11.2026 from the Court of Justice of the European Union and the European Chemicals Agency. It includes the Court of Justice and the General Court, formerly the Court of First Instance. It uses the document relationships maintained by the EU Publications Office in CELLAR for Regulation (EC) No 1223/2009 and Directive 76/768/EEC, and supplementary searches in EUR-Lex, CURIA and ECHA. The search followed linked appeals and interim orders and used the case number, ingredient, product and relevant provision to recover decisions. Full-text searches also covered cosmetics terms in English, Spanish, Dutch, French and Italian, including historical spelling variants, and followed substance names, EC identifiers and dockets to the published decisions. The archived document and the publisher's record are linked where available. [[1]](BIBLIOGRAPHY.md#ref-1) [[106]](BIBLIOGRAPHY.md#ref-106) [[165]](BIBLIOGRAPHY.md#ref-165) [[166]](BIBLIOGRAPHY.md#ref-166) [[167]](BIBLIOGRAPHY.md#ref-167) [[168]](BIBLIOGRAPHY.md#ref-168)
 
 The court register covers the cases indexed as interpreting or finding an infringement of either cosmetics act. It also covers linked cases on borderline status, testing, claims, labelling, trade and other rules that determined an issue specific to cosmetics or a cosmetic ingredient. It omits routine trade mark registration or opposition disputes in which cosmetics appeared only as goods in a class, and decisions that merely cite the legislation by analogy for an unrelated product. A downloaded file is labelled as an extract when only an official operative extract was located. Full texts are linked in the available publication language.
 
@@ -500,6 +500,56 @@ Court of Justice, judgment of 09.11.2023, ECLI:EU:C:2023:842.
 
 The Board of Appeal reviews certain ECHA decisions under REACH. A request for additional information concerning a registrant’s substance dossier is distinct from a rule on the marketing of a finished cosmetic. Read any entry below together with the scope of the contested act, the reasons for the test or adaptation and the operative terms. Judicial decisions on the same matters appear in Section XXIII.4. [[167]](BIBLIOGRAPHY.md#ref-167) [[168]](BIBLIOGRAPHY.md#ref-168)
 
+### SEV-D-2114287467-34-01/F · Initial evaluation of octocrylene
+
+Substance evaluation, decision of 11.09.2014.
+
+**Facts.** France evaluated octocrylene, a cosmetic UV filter, under REACH. The Agency identified outstanding questions on human health and environmental effects in the substance evaluation.
+
+**Decision.** ECHA required additional information on toxicity, water solubility and adsorption, bioaccumulation, environmental effects and use and exposure. The public appeal record identifies the initial Agency act as SEV-D-2114287467-34-01/F. The disposition of the appeal appears in A-013-2014 below.
+
+[Official record](https://echa.europa.eu/documents/10162/eb4c9d66-9639-4fa8-8441-207d5047332b) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/echa/SEV-octocrylene-2014-09-11.pdf) [[206]](BIBLIOGRAPHY.md#ref-206)
+
+### A-013-2014 · BASF SE (octocrylene)
+
+Board of Appeal, decision of 07.12.2016.
+
+**Facts.** BASF challenged the addressees of the 2014 decision and the requests for bioaccumulation information and a fish endocrine screen. The case concerns the UV filter also recorded as octocrilene.
+
+**Decision.** The Board identified a procedural error concerning one registrant and found that it did not warrant annulment. It dismissed the appeal and refused a fee refund. The public text incorporates the rectification of 19.12.2016 and gives the deadline as 26.12.2018.
+
+[Official record](https://echa.europa.eu/documents/10162/54b57277-2af3-eee3-3db7-5e67a95704cf) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/echa/A-013-2014.pdf) [[207]](BIBLIOGRAPHY.md#ref-207)
+
+### Octocrylene · EC 228-250-8 · Follow-up evaluation of octocrylene
+
+Substance evaluation, decision of 28.06.2022.
+
+**Facts.** The follow-up appraisal identified an unresolved concern about endocrine disruption in amphibians. The decision describes cosmetic uses and the relevance of environmental releases.
+
+**Decision.** Acting under REACH Article 46, ECHA required a larval amphibian growth and development assay and the supporting report in the registration dossier. The decision set 04.06.2024 as the deadline.
+
+[Official record](https://echa.europa.eu/documents/10162/a9fe9bc3-1dc3-03f2-b307-c25de6fbe6fb) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/echa/SEV-octocrylene-2022-06-28.pdf) [[208]](BIBLIOGRAPHY.md#ref-208) [[209]](BIBLIOGRAPHY.md#ref-209)
+
+### A-011-2014 · Huntsman P&A UK and others (titanium dioxide nanoforms)
+
+Board of Appeal, decision of 02.03.2017.
+
+**Facts.** Registrants challenged parts of compliance-check decision CCH-D-0000004804-72-03/F of 17.06.2014. ECHA had requested identity information about titanium dioxide phases, nanoforms and their surface treatment. The substance is used in cosmetics, including as a UV filter in forms subject to the applicable Annex VI conditions.
+
+**Decision.** The Board annulled the contested requirements on phases, nanoforms and surface treatment and refunded the appeal fee. The ruling concerns the REACH Annex VI information requirements then in force. Commission Regulation (EU) 2018/1881 subsequently amended the REACH annexes with specific requirements for nanoforms.
+
+[Official record](https://echa.europa.eu/documents/10162/a3beed31-ab30-dcf1-1f86-7467f6b09a20) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/echa/A-011-2014.pdf) [[210]](BIBLIOGRAPHY.md#ref-210) [[211]](BIBLIOGRAPHY.md#ref-211)
+
+### BHT · EC 204-881-4 · Substance evaluation of butylated hydroxytoluene (BHT)
+
+Substance evaluation, decision of 16.12.2024.
+
+**Facts.** The evaluation of 2,6-di-tert-butyl-p-cresol considered cosmetic uses and potential endocrine disruption and developmental neurotoxicity. The reasons discuss the division between assessment of risks from finished cosmetics for consumers and the REACH evaluation.
+
+**Decision.** ECHA required further information on environmental endocrine disruption and on developmental neurotoxicity and endocrine disruption for human health under Article 46. It set 24.07.2028 as the deadline for the two requests.
+
+[Official record](https://echa.europa.eu/documents/10162/e4a3c867-9562-a635-eef1-b81bf7f55b7d) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/echa/SEV-BHT-2024-12-16.pdf) [[212]](BIBLIOGRAPHY.md#ref-212)
+
 ### A-018-2014 · BASF Grenzach (triclosan)
 
 Board of Appeal, decision of 19.12.2016.
@@ -508,7 +558,7 @@ Board of Appeal, decision of 19.12.2016.
 
 **Decision.** The Board annulled the request for available information on cardiovascular effects. It upheld the remainder, required submission by 26.12.2018 and refused a refund of the appeal fee.
 
-[Official publication](https://echa.europa.eu/documents/10162/b4c50a57-0bab-d13b-7acf-e975939bb155) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-018-2014.pdf) [[206]](BIBLIOGRAPHY.md#ref-206)
+[Official publication](https://echa.europa.eu/documents/10162/b4c50a57-0bab-d13b-7acf-e975939bb155) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-018-2014.pdf) [[213]](BIBLIOGRAPHY.md#ref-213)
 
 ### A-013-2016 · BASF Personal Care and Nutrition
 
@@ -518,7 +568,7 @@ Board of Appeal, decision of 12.12.2017.
 
 **Decision.** The Board annulled the decision for failure to give reasons on the interaction of REACH and Article 18, remitted the case and refunded the appeal fee. It left the other pleas undecided.
 
-[Official publication](https://echa.europa.eu/documents/10162/c62f8f09-7d4f-e0f3-cb04-c34425de5021) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-013-2016.pdf) [[207]](BIBLIOGRAPHY.md#ref-207)
+[Official publication](https://echa.europa.eu/documents/10162/c62f8f09-7d4f-e0f3-cb04-c34425de5021) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-013-2016.pdf) [[214]](BIBLIOGRAPHY.md#ref-214)
 
 ### A-009-2016 · Symrise (climbazole)
 
@@ -528,7 +578,7 @@ Board of Appeal, decision of 08.08.2018.
 
 **Decision.** The Board annulled and remitted the reproductive-toxicity and in vitro endocrine screening requirements because of defects in the opportunity to comment. It retained the aerobic-sludge study and worker-exposure information requirements and refunded the appeal fee.
 
-[Official publication](https://echa.europa.eu/documents/10162/c9d69141-5522-a4d1-9dc0-1b70170ff5ca) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-009-2016.pdf) · [Archived ECHA case record with related decisions](https://web.archive.org/web/20220707093632id_/https://echa.europa.eu/about-us/who-we-are/board-of-appeal/decisions/-/search-decisions/uuid-search/e2970089-dcfd-531d-714e-452eeb440145) [[208]](BIBLIOGRAPHY.md#ref-208) [[209]](BIBLIOGRAPHY.md#ref-209)
+[Official publication](https://echa.europa.eu/documents/10162/c9d69141-5522-a4d1-9dc0-1b70170ff5ca) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-009-2016.pdf) · [Archived ECHA case record with related decisions](https://web.archive.org/web/20220707093632id_/https://echa.europa.eu/about-us/who-we-are/board-of-appeal/decisions/-/search-decisions/uuid-search/e2970089-dcfd-531d-714e-452eeb440145) [[215]](BIBLIOGRAPHY.md#ref-215) [[216]](BIBLIOGRAPHY.md#ref-216)
 
 ### A-009-2016 · Intervention of PETA International Science Consortium
 
@@ -538,7 +588,7 @@ Board of Appeal, decision of 05.04.2017.
 
 **Decision.** The Board granted leave to intervene and set arrangements for service and written observations.
 
-[Official publication](https://echa.europa.eu/documents/10162/28b315f4-ed13-e774-613d-e41c1a6d9f09) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-009-2016-intervention-1.pdf) [[210]](BIBLIOGRAPHY.md#ref-210)
+[Official publication](https://echa.europa.eu/documents/10162/28b315f4-ed13-e774-613d-e41c1a6d9f09) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-009-2016-intervention-1.pdf) [[217]](BIBLIOGRAPHY.md#ref-217)
 
 ### A-009-2016 · Intervention of European Coalition to End Animal Experiments
 
@@ -548,7 +598,7 @@ Board of Appeal, decision of 05.04.2017.
 
 **Decision.** The Board granted leave to intervene and set arrangements for service and written observations.
 
-[Official publication](https://echa.europa.eu/documents/10162/825665ed-deaf-fa91-946e-02208228cfc8) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-009-2016-intervention-2.pdf) [[211]](BIBLIOGRAPHY.md#ref-211)
+[Official publication](https://echa.europa.eu/documents/10162/825665ed-deaf-fa91-946e-02208228cfc8) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-009-2016-intervention-2.pdf) [[218]](BIBLIOGRAPHY.md#ref-218)
 
 ### A-009-2016 · Intervention of UK competent authority
 
@@ -558,7 +608,7 @@ Board of Appeal, decision of 05.04.2017.
 
 **Decision.** The Board granted leave to intervene and set arrangements for service and written observations.
 
-[Official publication](https://echa.europa.eu/documents/10162/cfe62589-cc6a-b166-6522-79d44846fbec) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-009-2016-intervention-3.pdf) [[212]](BIBLIOGRAPHY.md#ref-212)
+[Official publication](https://echa.europa.eu/documents/10162/cfe62589-cc6a-b166-6522-79d44846fbec) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-009-2016-intervention-3.pdf) [[219]](BIBLIOGRAPHY.md#ref-219)
 
 ### A-004-2017 · 3V Sigma (UVASORB HEB)
 
@@ -568,7 +618,7 @@ Board of Appeal, decision of 15.01.2019.
 
 **Decision.** The Board annulled requests for further information on uses and environmental emissions. It retained the simulation biodegradation study, set the deadline at 22.10.2020 and refunded the appeal fee.
 
-[Official publication](https://echa.europa.eu/documents/10162/e1dbc57a-eeab-996f-2302-04ab737658ff) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-004-2017.pdf) · [Archived ECHA case record](https://web.archive.org/web/20220707125720id_/https://echa.europa.eu/about-us/who-we-are/board-of-appeal/decisions/-/search-decisions/uuid-search/0a1cf2a9-9eba-f567-cc7e-2ccd1616e4f7) [[213]](BIBLIOGRAPHY.md#ref-213) [[214]](BIBLIOGRAPHY.md#ref-214)
+[Official publication](https://echa.europa.eu/documents/10162/e1dbc57a-eeab-996f-2302-04ab737658ff) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-004-2017.pdf) · [Archived ECHA case record](https://web.archive.org/web/20220707125720id_/https://echa.europa.eu/about-us/who-we-are/board-of-appeal/decisions/-/search-decisions/uuid-search/0a1cf2a9-9eba-f567-cc7e-2ccd1616e4f7) [[220]](BIBLIOGRAPHY.md#ref-220) [[221]](BIBLIOGRAPHY.md#ref-221)
 
 ### A-009-2018 · Symrise (homosalate)
 
@@ -578,7 +628,7 @@ Board of Appeal, decision of 18.08.2020.
 
 **Decision.** The Board dismissed the appeal, required submission of the information by 25.02.2024 and refused an appeal-fee refund. It addressed whether registration adaptations were available for the uses and exposures demonstrated.
 
-[Official publication](https://echa.europa.eu/documents/10162/237e31c9-2801-c160-7e5b-7ce81a3b7f17) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-009-2018.pdf) · [ECHA record of the initial homosalate decision](https://euon.echa.europa.eu/en/web/guest/information-on-chemicals/dossier-evaluation-status/-/dislist/details/0b0236e18169c4d5) [[215]](BIBLIOGRAPHY.md#ref-215) [[216]](BIBLIOGRAPHY.md#ref-216)
+[Official publication](https://echa.europa.eu/documents/10162/237e31c9-2801-c160-7e5b-7ce81a3b7f17) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-009-2018.pdf) · [ECHA record of the initial homosalate decision](https://euon.echa.europa.eu/en/web/guest/information-on-chemicals/dossier-evaluation-status/-/dislist/details/0b0236e18169c4d5) [[222]](BIBLIOGRAPHY.md#ref-222) [[223]](BIBLIOGRAPHY.md#ref-223)
 
 ### A-010-2018 · Symrise (2-ethylhexyl salicylate)
 
@@ -588,7 +638,7 @@ Board of Appeal, decision of 18.08.2020.
 
 **Decision.** The Board dismissed the appeal, required submission by 25.02.2024 and refused an appeal-fee refund. It addressed the substantiation of proposed adaptations and the power to request the specific fish test under the applicable conditions.
 
-[Official publication](https://echa.europa.eu/documents/10162/46612b84-29af-29ea-9192-b2506f33c8ce) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-010-2018.pdf) [[217]](BIBLIOGRAPHY.md#ref-217) [[216]](BIBLIOGRAPHY.md#ref-216)
+[Official publication](https://echa.europa.eu/documents/10162/46612b84-29af-29ea-9192-b2506f33c8ce) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-010-2018.pdf) [[224]](BIBLIOGRAPHY.md#ref-224) [[223]](BIBLIOGRAPHY.md#ref-223)
 
 ### ED/61/2018 · Inclusion of D4, D5 and D6 in the Candidate List
 
@@ -598,7 +648,7 @@ Candidate List, decision of 27.06.2018.
 
 **Decision.** ECHA added the substances to the REACH Candidate List on the grounds stated for each substance in the decision and its associated entries. The later judicial challenges failed in T-519/18 and C-559/21 P. The ECHA CHEM record provides the original PDF link. The server refused the archive download during verification.
 
-[Download official decision (ECHA CHEM PDF)](https://chem.echa.europa.eu/api-obligation-list/v1/candidateList/documents?name=87a85fefc5bffd918a0273ea481d8bc6_ED_61_2018.pdf) · [Candidate List entry](https://echa.europa.eu/candidate-list-table/-/dislist/details/0b0236e18263c05e) [[218]](BIBLIOGRAPHY.md#ref-218)
+[Download official decision (ECHA CHEM PDF)](https://chem.echa.europa.eu/api-obligation-list/v1/candidateList/documents?name=87a85fefc5bffd918a0273ea481d8bc6_ED_61_2018.pdf) · [Candidate List entry](https://echa.europa.eu/candidate-list-table/-/dislist/details/0b0236e18263c05e) [[225]](BIBLIOGRAPHY.md#ref-225)
 
 ### SEV climbazole 30.06.2016 · Initial evaluation of climbazole
 
@@ -608,15 +658,35 @@ Substance evaluation, decision of 30.06.2016.
 
 **Decision.** The Agency adopted an Article 46(1) decision requiring studies and information on those endpoints. The Board later annulled and remitted two requests and upheld the remainder in A-009-2016.
 
-[Official publication](https://echa.europa.eu/documents/10162/5640e75e-2bcc-45ad-8468-3decf06b9ea8) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/SEV-climbazole-2016-06-30.pdf) [[219]](BIBLIOGRAPHY.md#ref-219)
+[Official publication](https://echa.europa.eu/documents/10162/5640e75e-2bcc-45ad-8468-3decf06b9ea8) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/SEV-climbazole-2016-06-30.pdf) [[226]](BIBLIOGRAPHY.md#ref-226)
 
 ### Underlying Agency decisions
 
 The Agency act preceded the appeal in each case. The cited Board and court files identify the decisions and their operative effect. The ECHA dossier-evaluation status page links non-confidential versions where published and searchable. For triclosan, the Board decision identifies the Agency act as SEV-D-2114285478-33-01/F of 19.09.2014. For BASF Personal Care and Nutrition, the reference is TPE-D-2114344602-56-01/F of 21.09.2016. For UVASORB HEB, the original decision is dated 20.12.2016. [[55]](BIBLIOGRAPHY.md#ref-55) [[168]](BIBLIOGRAPHY.md#ref-168)
 
-The two Symrise compliance-check decisions were adopted on 13.03.2018. The references are CCH-D-2114386909-26-01/F for homosalate and CCH-D-2114387555-36-01/F for 2-ethylhexyl salicylate. The Board files describe their original demands. The agency register gives the original PDF links for [homosalate](https://echa.europa.eu/documents/10162/43096cbb-a42c-93ce-98cd-45ee3618daf5) and [2-ethylhexyl salicylate](https://echa.europa.eu/documents/10162/fea92f94-de06-c8eb-f7c3-6a80f0f4879b). The climbazole initial decision is identified in the SCCS record and in the ECHA appeal register. The archive labels separately any underlying decision for which a stand-alone file could be collected. [[73]](BIBLIOGRAPHY.md#ref-73) [[74]](BIBLIOGRAPHY.md#ref-74) [[216]](BIBLIOGRAPHY.md#ref-216) [[209]](BIBLIOGRAPHY.md#ref-209)
+The two Symrise compliance-check decisions were adopted on 13.03.2018. The references are CCH-D-2114386909-26-01/F for homosalate and CCH-D-2114387555-36-01/F for 2-ethylhexyl salicylate. The Board files describe their original demands. The agency register gives the original PDF links for [homosalate](https://echa.europa.eu/documents/10162/43096cbb-a42c-93ce-98cd-45ee3618daf5) and [2-ethylhexyl salicylate](https://echa.europa.eu/documents/10162/fea92f94-de06-c8eb-f7c3-6a80f0f4879b). The climbazole initial decision is identified in the SCCS record and in the ECHA appeal register. The archive labels separately any underlying decision for which a stand-alone file could be collected. [[73]](BIBLIOGRAPHY.md#ref-73) [[74]](BIBLIOGRAPHY.md#ref-74) [[223]](BIBLIOGRAPHY.md#ref-223) [[216]](BIBLIOGRAPHY.md#ref-216)
 
 ## XXIII.6. Distribution, trade, classification and environmental obligations
+
+### 99/79 · Lancôme and Cosparfrance Nederland v Etos and Albert Heyn
+
+Court of Justice, judgment of 10.07.1980, ECLI:EU:C:1980:193.
+
+**Facts.** A French perfume producer and its Dutch distributor challenged retail sales outside their selective network. The national court asked about the network and the effect of the Commission’s administrative letter.
+
+**Decision.** The Court held that the letter did not bind national courts as an exemption would. Admission criteria going beyond objective qualitative selection could infringe Article 85(1) EEC if the arrangements affected trade between Member States and had a restrictive object or effect.
+
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61979CJ0099) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/61979CJ0099.pdf) [[227]](BIBLIOGRAPHY.md#ref-227)
+
+### 31/80 · L’Oréal v De Nieuwe AMCK
+
+Court of Justice, judgment of 11.12.1980, ECLI:EU:C:1980:289.
+
+**Facts.** L’Oréal sought to prevent sales of its Kérastase hair-care products by an unauthorised Belgian retailer. The national court examined the selective system and the effect of a Commission comfort letter.
+
+**Decision.** The Court explained the competition test for criteria beyond objective qualitative selection, including the market context and effects on trade. The letter did not bind the national court or confer a formal exemption.
+
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61980CJ0031) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/61980CJ0031.pdf) [[228]](BIBLIOGRAPHY.md#ref-228)
 
 ### T-19/91 · Vichy v Commission
 
@@ -626,7 +696,37 @@ Court of First Instance, judgment of 27.02.1992, ECLI:EU:T:1992:28.
 
 **Decision.** The Court of First Instance dismissed the action. Its review distinguished qualitative selection from a blanket sales-channel requirement.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61991TJ0019) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/61991TJ0019.pdf) [[220]](BIBLIOGRAPHY.md#ref-220)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61991TJ0019) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/61991TJ0019.pdf) [[229]](BIBLIOGRAPHY.md#ref-229)
+
+### T-19/92 · Édouard Leclerc v Commission (Yves Saint Laurent)
+
+Court of First Instance, judgment of 12.12.1996, ECLI:EU:T:1996:190.
+
+**Facts.** A retailer group sought annulment of the Commission decision approving aspects of Yves Saint Laurent’s selective distribution of luxury perfumes, skin-care and beauty products.
+
+**Decision.** The Court annulled the decision insofar as it treated less favourable consideration of retailers solely because perfumery accounted for a minority of their activities as outside Article 85(1) EEC. It dismissed the remainder.
+
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61992TJ0019) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/61992TJ0019.pdf) [[230]](BIBLIOGRAPHY.md#ref-230)
+
+### T-87/92 · Kruidvat v Commission (Givenchy)
+
+Court of First Instance, judgment of 12.12.1996, ECLI:EU:T:1996:191.
+
+**Facts.** A competing retailer challenged the Commission decision on Givenchy’s selective network. Its trade association had participated in the Commission procedure.
+
+**Decision.** The Court dismissed the action as inadmissible because Kruidvat did not establish individual concern. Kruidvat later appealed in C-70/97 P.
+
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61992TJ0087) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/61992TJ0087.pdf) [[231]](BIBLIOGRAPHY.md#ref-231)
+
+### T-88/92 · Édouard Leclerc v Commission (Givenchy)
+
+Court of First Instance, judgment of 12.12.1996, ECLI:EU:T:1996:192.
+
+**Facts.** A retailer group sought annulment of the Commission decision on Givenchy’s luxury perfume and cosmetics network, challenging several admission criteria.
+
+**Decision.** The Court annulled the portion that treated less favourable consideration based solely on perfumery’s minority share of the retailer’s business as outside Article 85(1) EEC. It dismissed the remainder.
+
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61992TJ0088) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/61992TJ0088.pdf) [[232]](BIBLIOGRAPHY.md#ref-232)
 
 ### C-337/95 · Parfums Christian Dior v Evora
 
@@ -636,7 +736,7 @@ Court of Justice, judgment of 04.11.1997, ECLI:EU:C:1997:517.
 
 **Decision.** Trademark exhaustion ordinarily permits use of the mark to advertise resale by customary means. Serious harm to the mark’s reputation can justify opposition. Copyright cannot be invoked under the circumstances to defeat the same exhaustion principle.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61995CJ0337) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/61995CJ0337.pdf) [[221]](BIBLIOGRAPHY.md#ref-221)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61995CJ0337) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/61995CJ0337.pdf) [[233]](BIBLIOGRAPHY.md#ref-233)
 
 ### C-414/99 to C-416/99 · Zino Davidoff and Levi Strauss
 
@@ -646,7 +746,27 @@ Court of Justice, judgment of 20.11.2001, ECLI:EU:C:2001:617.
 
 **Decision.** Consent to EEA marketing may be implied only from circumstances that unequivocally demonstrate the proprietor’s renunciation of its right to oppose. Silence, failure to label or lack of awareness by an importer is insufficient.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61999CJ0414) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/61999CJ0414.pdf) [[222]](BIBLIOGRAPHY.md#ref-222)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61999CJ0414) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/61999CJ0414.pdf) [[234]](BIBLIOGRAPHY.md#ref-234)
+
+### C-306/96 · Javico International and Javico v Yves Saint Laurent Parfums
+
+Court of Justice, judgment of 28.04.1998, ECLI:EU:C:1998:173.
+
+**Facts.** A fragrance supplier’s contract appointed distributors for territories outside the Community and restricted sales elsewhere, including re-imports. The national court asked how EC competition law applied.
+
+**Decision.** Article 85(1) EEC can catch the clauses if their effects restrict competition within the Community and appreciably affect trade between Member States. An exemption for the supplier’s internal selective network does not itself cover the separate external-territory clauses.
+
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61996CJ0306) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/61996CJ0306.pdf) [[235]](BIBLIOGRAPHY.md#ref-235)
+
+### C-70/97 P · Kruidvat v Commission
+
+Court of Justice, judgment of 17.11.1998, ECLI:EU:C:1998:545.
+
+**Facts.** Kruidvat appealed T-87/92, arguing that it should be able to challenge the Givenchy decision given its position in the market, its association’s participation and related national litigation.
+
+**Decision.** The Court dismissed the appeal. The association’s participation and the national litigation did not establish that the Commission decision individually concerned Kruidvat in the circumstances.
+
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61997CJ0070) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/61997CJ0070.pdf) [[236]](BIBLIOGRAPHY.md#ref-236)
 
 ### C-487/07 · L’Oréal and Others v Bellure and Others
 
@@ -656,7 +776,7 @@ Court of Justice, judgment of 18.06.2009, ECLI:EU:C:2009:378.
 
 **Decision.** The proprietor of a reputed mark can oppose use that takes unfair advantage of its reputation. Comparative advertising presenting goods as imitations or replicas fails the applicable conditions.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62007CJ0487) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/62007CJ0487.pdf) [[223]](BIBLIOGRAPHY.md#ref-223)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62007CJ0487) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/62007CJ0487.pdf) [[237]](BIBLIOGRAPHY.md#ref-237)
 
 ### C-127/09 · Coty Prestige Lancaster v Simex Trading
 
@@ -666,7 +786,7 @@ Court of Justice, judgment of 03.06.2010, ECLI:EU:C:2010:313.
 
 **Decision.** The circumstances, including the prohibition on sale and retention of rights by the proprietor, excluded an inference of consent to EEA marketing unless the national court found evidence to the contrary.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62009CJ0127) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/62009CJ0127.pdf) [[224]](BIBLIOGRAPHY.md#ref-224)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62009CJ0127) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/62009CJ0127.pdf) [[238]](BIBLIOGRAPHY.md#ref-238)
 
 ### C-324/09 · L’Oréal and Others v eBay and Others
 
@@ -676,7 +796,7 @@ Court of Justice, judgment of 12.07.2011, ECLI:EU:C:2011:474.
 
 **Decision.** The Court clarified the proprietor’s rights over those offers and goods and the conditions for intermediary liability and injunctions. Removal of packaging can justify opposition where required information disappears or the mark’s image is damaged.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62009CJ0324) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62009CJ0324.html) [[225]](BIBLIOGRAPHY.md#ref-225)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62009CJ0324) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62009CJ0324.html) [[239]](BIBLIOGRAPHY.md#ref-239)
 
 ### C-439/09 · Pierre Fabre Dermo-Cosmétique
 
@@ -686,7 +806,7 @@ Court of Justice, judgment of 13.10.2011, ECLI:EU:C:2011:649.
 
 **Decision.** An unjustified blanket prohibition is a restriction by object in the circumstances examined. It did not qualify for the block exemption, with individual exemption subject to proof of the Treaty conditions.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62009CJ0439) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62009CJ0439.html) [[226]](BIBLIOGRAPHY.md#ref-226)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62009CJ0439) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62009CJ0439.html) [[240]](BIBLIOGRAPHY.md#ref-240)
 
 ### C-230/16 · Coty Germany v Parfümerie Akzente
 
@@ -696,7 +816,17 @@ Court of Justice, judgment of 06.12.2017, ECLI:EU:C:2017:941.
 
 **Decision.** A uniform, objectively applied and proportionate platform restriction can be compatible with Article 101(1) TFEU in a luxury selective network and was not a hardcore restriction in the circumstances examined.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62016CJ0230) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/62016CJ0230.pdf) [[227]](BIBLIOGRAPHY.md#ref-227)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62016CJ0230) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/62016CJ0230.pdf) [[241]](BIBLIOGRAPHY.md#ref-241)
+
+### C-355/21 · Perfumesco.pl v Procter & Gamble International Operations
+
+Court of Justice, judgment of 13.10.2022, ECLI:EU:C:2022:791.
+
+**Facts.** A Polish wholesaler offered HUGO BOSS perfume testers. The dispute concerned destruction of goods manufactured and marked with consent but marketed in the EEA without the trade mark proprietor’s consent.
+
+**Decision.** The Court held that Article 10(1) of Directive 2004/48/EC precludes a national interpretation that categorically excludes destruction for such goods. The ruling addresses the availability of the remedy.
+
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62021CJ0355) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/62021CJ0355.pdf) [[242]](BIBLIOGRAPHY.md#ref-242)
 
 ### C-215/10 · Pacific World and FDD International
 
@@ -706,7 +836,7 @@ Court of Justice, judgment of 28.07.2011, ECLI:EU:C:2011:528.
 
 **Decision.** The Court confirmed the validity of the classification of the goods covered by the measure under subheading 3926 90 97 for articles of plastics. The ruling concerns the customs nomenclature.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62010CJ0215) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62010CJ0215.html) [[228]](BIBLIOGRAPHY.md#ref-228)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62010CJ0215) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62010CJ0215.html) [[243]](BIBLIOGRAPHY.md#ref-243)
 
 ### T-279/20, T-283/20 and T-288/20 · CWS Powder Coatings and Others v Commission
 
@@ -716,7 +846,7 @@ General Court, judgment of 23.11.2022, ECLI:EU:T:2022:725.
 
 **Decision.** The General Court annulled the delegated regulation as regards the contested classification and labelling of titanium dioxide powder containing at least 1% of particles of an aerodynamic diameter of 10 μm or less.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62020TJ0279) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62020TJ0279.html) [[229]](BIBLIOGRAPHY.md#ref-229)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62020TJ0279) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62020TJ0279.html) [[244]](BIBLIOGRAPHY.md#ref-244)
 
 ### C-71/23 P and C-82/23 P · France and Commission v CWS Powder Coatings and Others
 
@@ -726,7 +856,7 @@ Court of Justice, judgment of 01.08.2025, ECLI:EU:C:2025:601.
 
 **Decision.** The Court rejected the appeals. Its reasoning on judicial review and assessment of the reliability of the underlying data sustained the annulment of the contested classification and labelling.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62023CJ0071) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/62023CJ0071.pdf) [[230]](BIBLIOGRAPHY.md#ref-230)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62023CJ0071) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/62023CJ0071.pdf) [[245]](BIBLIOGRAPHY.md#ref-245)
 
 ### T-156/25 and 13 joined cases · Accord Healthcare France and Others v Parliament and Council
 
@@ -736,7 +866,7 @@ General Court, order of 18.02.2026, ECLI:EU:T:2026:135.
 
 **Decision.** The General Court dismissed the actions as inadmissible for lack of individual concern. The order did not determine the legality of the contribution scheme on the merits.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62025TO0156) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62025TO0156.html) [[231]](BIBLIOGRAPHY.md#ref-231)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62025TO0156) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62025TO0156.html) [[246]](BIBLIOGRAPHY.md#ref-246)
 
 ### T-158/25 · EFPIA v Parliament and Council
 
@@ -746,7 +876,7 @@ General Court, order of 18.02.2026, ECLI:EU:T:2026:138.
 
 **Decision.** The General Court dismissed the action as inadmissible.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62025TO0158) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62025TO0158.html) [[232]](BIBLIOGRAPHY.md#ref-232)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62025TO0158) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62025TO0158.html) [[247]](BIBLIOGRAPHY.md#ref-247)
 
 ### T-169/25 · Cosmetics Europe v Parliament and Council
 
@@ -756,7 +886,7 @@ General Court, order of 18.02.2026, ECLI:EU:T:2026:137.
 
 **Decision.** The General Court dismissed the action as inadmissible for lack of individual concern. The order leaves the substantive requirements in force.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62025TO0169) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62025TO0169.html) [[233]](BIBLIOGRAPHY.md#ref-233)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62025TO0169) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62025TO0169.html) [[248]](BIBLIOGRAPHY.md#ref-248)
 
 ### T-226/18 · Global Silicones Council and Others v Commission
 
@@ -766,7 +896,7 @@ General Court, judgment of 30.06.2021, ECLI:EU:T:2021:403.
 
 **Decision.** The General Court dismissed the challenge. It upheld the Commission’s assessment of the risk of releases to the aquatic environment and the proportionality of the restriction as contested.
 
-[Official record](https://juris.curia.europa.eu/juris/document/document.jsf?docid=243622&doclang=EN&mode=req&occ=first&pageIndex=0&part=1&text=) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62018TJ0226.html) [[234]](BIBLIOGRAPHY.md#ref-234)
+[Official record](https://juris.curia.europa.eu/juris/document/document.jsf?docid=243622&doclang=EN&mode=req&occ=first&pageIndex=0&part=1&text=) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/62018TJ0226.html) [[249]](BIBLIOGRAPHY.md#ref-249)
 
 ### C-558/21 P · Global Silicones Council and Others v Commission
 
@@ -776,6 +906,6 @@ Court of Justice, judgment of 09.11.2023, ECLI:EU:C:2023:839.
 
 **Decision.** The Court of Justice dismissed the appeal. It examined the finding of unacceptable risk in the light of the properties of D4 and D5 and the likelihood of release to the environment.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62021CJ0558) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/62021CJ0558.pdf) [[235]](BIBLIOGRAPHY.md#ref-235)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62021CJ0558) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/62021CJ0558.pdf) [[250]](BIBLIOGRAPHY.md#ref-250)
 
 [Back to the table of contents](CONTENTS.md)
