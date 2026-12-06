@@ -399,6 +399,9 @@ PREAMBLE = r'''
 \usepackage{titlesec}
 \usepackage{zref-user,zref-abspage}
 \usepackage{pdfpages}
+\usepackage{pdflscape}
+\usepackage{fontspec}
+\newfontfamily\annexfont{Arial Narrow}
 \usepackage[pagebackref,hypertexnames=true]{hyperref}
 \definecolor{ink}{HTML}{243041}
 \definecolor{lawblue}{HTML}{214878}
@@ -557,6 +560,7 @@ def chapter(source):
                     'APPENDIX-CASE-DIGEST.md': r'\label{book:case-digest}',
                     'APPENDIX-RECOVERED-SOURCES.md': r'\label{book:recovered-sources}',
                     'APPENDIX-NAVIGATION-INDEX.md': r'\label{book:navigation-index}',
+                    'APPENDIX-COMPACT-ANNEXES.md': r'\label{book:compact-annexes}',
                 }[source.name]
                 chunks.append(r'\chapter*{' + title + '}' + label +
                               r'\addcontentsline{toc}{chapter}{' + title + '}')
@@ -591,6 +595,8 @@ def chapter(source):
                 r'\item ' + inline(item, source) for item in items) + '\n\\end{' + env + '}')
         else:
             chunks.append(inline(block, source))
+    if source.name == 'APPENDIX-COMPACT-ANNEXES.md':
+        chunks.append(r'\input{ANNEXES-II-X-compact.tex}')
     return '\n\n'.join(chunks)
 
 
@@ -661,6 +667,7 @@ def refresh_bibliography(references, backlinks, prefix_pages):
 
 
 def main():
+    subprocess.run(['python3', str(BOOK / 'generate_compact_annexes.py')], check=True)
     paths = manuscript_paths()
     references = entries()
     citation_order = list(dict.fromkeys(n for path in paths for n in CITE.findall(path.read_text())))

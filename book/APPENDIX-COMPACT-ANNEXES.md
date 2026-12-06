@@ -1,0 +1,5 @@
+# Appendix · Compact official annexes II–X
+
+This edition reproduces **Annex I** with the product safety report in Chapter III. The following tables and text reproduce **Annexes II–X** of the English EU consolidated Regulation (EC) No 1223/2009, edition **18.05.2026**, archived in this repository. They are generated from the official EUR-Lex XHTML, not transcribed from secondary summaries. [[1]](BIBLIOGRAPHY.md#ref-1)
+
+The compressed layout uses 7-point Arial Narrow, narrow margins and repeated headings. It omits the EC/EINECS identifier column and the colour-description column in Annex IV, as requested. Reference numbers, chemical names, CAS numbers, product categories, concentrations, conditions, warnings and legal footnotes are retained. The official annex should be consulted for the complete original column layout and any subsequent amendments. The text is specific to the **EU and Northern Ireland**; Great Britain has its own amended cosmetics legislation. [[1]](BIBLIOGRAPHY.md#ref-1) [[6]](BIBLIOGRAPHY.md#ref-6)

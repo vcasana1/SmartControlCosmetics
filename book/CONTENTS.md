@@ -41,6 +41,7 @@
 |  | [Appendix · Navigation index](APPENDIX-NAVIGATION-INDEX.md) | Articles, ingredients, methods and cases |
 |  | [Appendix · European Commission source documents](APPENDIX-COMMISSION-DOCUMENTS.md) | Seven documents linked by the European Commission’s overview |
 |  | [Appendix · Recovered Commission source documents](APPENDIX-RECOVERED-SOURCES.md) | Seventeen additional archived PDFs with source status |
+|  | [Appendix · Compact official annexes II–X](APPENDIX-COMPACT-ANNEXES.md) | EU annex tables in 7-point type with legal notes |
 |  | [Bibliography](BIBLIOGRAPHY.md) | References and cited-page links |
 
 Chapter I–X titles and article ranges follow the EU Cosmetics Regulation [[1]](BIBLIOGRAPHY.md#ref-1). [Product types and exposure categories](CHAPTER-I.md#i3-types-of-cosmetic-products) are listed in Chapter I.
