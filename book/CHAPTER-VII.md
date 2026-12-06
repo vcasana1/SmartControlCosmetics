@@ -1,5 +1,7 @@
 # Chapter VII. Market surveillance
 
+**Decision for the reader.** Recognise and report a market signal. **Evidence to locate.** Complaints, serious undesirable effects, inspection and batch records. **Check.** Do not merge routine complaints with the serious-effect notification test.
+
 ## The text of the Regulation
 
 The blue text reproduces Articles 22–24 from the English consolidation of Regulation (EC) No 1223/2009 of 18.05.2026 [[1]](BIBLIOGRAPHY.md#ref-1).

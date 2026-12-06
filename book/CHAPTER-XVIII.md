@@ -1,5 +1,7 @@
 # Chapter XVIII. Borderline products
 
+**Decision for the reader.** Decide whether the whole presentation remains cosmetic. **Evidence to locate.** Claims, use, ingredients and relevant borderline guidance. **Check.** Notification in CPNP does not determine legal classification.
+
 ## XVIII.1. Classify the finished product before building the dossier
 
 The Commission's cosmetics borderline page brings together the manual on Article 2(1)(a), the guidance on demarcation with medicines and two Commission resources concerning leave-on hand products. Record the product's site of application, principal purpose and how the consumer is expected to use it. Review the wording of the pack, trade name, product image, site, advertisements, directions and any professional materials. Where classification depends on the product's function, collect composition, exposure and mode-of-action evidence. Record the reasoning for the actual product and market. [[128]](BIBLIOGRAPHY.md#ref-128) [[1]](BIBLIOGRAPHY.md#ref-1) [[16]](BIBLIOGRAPHY.md#ref-16) [[129]](BIBLIOGRAPHY.md#ref-129)

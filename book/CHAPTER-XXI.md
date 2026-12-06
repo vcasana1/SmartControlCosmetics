@@ -1,5 +1,7 @@
 # Chapter XXI. Scientific and technical assessment
 
+**Decision for the reader.** Build a scientific assessment around the decision. **Evidence to locate.** SCCS, OECD, Commission and method sources with their scope. **Check.** A legacy analytical compilation is not a universal current test panel.
+
 ## XXI.1. Build the evidence around the decision
 
 The Commission's assessment page links analytical methods, SCCS guidance and opinions, OECD test guidelines and the EU guidance for overall exposure assessment of CMR substances. Use the current SCCS Notes of Guidance and the exact opinion or guidance revision relevant to the material and use. The page also points to historical scientific committee material. Record the committee, publication identifier, adoption or correction date and the question addressed. Scientific advice supports the assessor's reasoning and can inform later legal action. [[134]](BIBLIOGRAPHY.md#ref-134) [[20]](BIBLIOGRAPHY.md#ref-20) [[135]](BIBLIOGRAPHY.md#ref-135) [[136]](BIBLIOGRAPHY.md#ref-136) [[124]](BIBLIOGRAPHY.md#ref-124)

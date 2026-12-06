@@ -1,5 +1,7 @@
 # Chapter II. Safety, responsibility, free movement
 
+**Decision for the reader.** Identify the responsible person and safety duties. **Evidence to locate.** Mandates, supplier route, traceability and GMP record. **Check.** The factory and responsible person may be different legal entities.
+
 ## The text of the Regulation
 
 The provisions below reproduce the English text of Articles 3–9 of Regulation (EC) No 1223/2009, consolidated on 18.05.2026. The reference to Directive 87/357/EEC is reproduced as published. Its repeal and the corresponding provisions in the General Product Safety Regulation are discussed below [[1]](BIBLIOGRAPHY.md#ref-1).

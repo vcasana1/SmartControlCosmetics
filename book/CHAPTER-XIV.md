@@ -1,5 +1,7 @@
 # Chapter XIV. Sunscreen products
 
+**Decision for the reader.** Substantiate the exact sun-protection claim. **Evidence to locate.** Filter compliance, method-scope check and efficacy report. **Check.** A method name without the product report proves no SPF.
+
 ## XIV.1. Check the UV filter, the format and the claim
 
 The Commission's sunscreen page links Recommendation 2006/647/EC, its supporting materials and the Commission's standardisation work. Under the Cosmetics Regulation a substance used as a UV filter must comply with the relevant Annex VI entry. For the CPSR, identify each filter, its grade and nano status where relevant, its concentration in the ready-for-use preparation and the product format. Some entries have conditions specific to body area, dispensing format, combinations or inhalation. Review those conditions before choosing a test method or approving a claim. [[117]](BIBLIOGRAPHY.md#ref-117) [[83]](BIBLIOGRAPHY.md#ref-83) [[1]](BIBLIOGRAPHY.md#ref-1) [[19]](BIBLIOGRAPHY.md#ref-19) [[118]](BIBLIOGRAPHY.md#ref-118)

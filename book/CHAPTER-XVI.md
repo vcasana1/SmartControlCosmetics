@@ -1,5 +1,7 @@
 # Chapter XVI. CMR substances
 
+**Decision for the reader.** Resolve a CMR classification and its cosmetic effect. **Evidence to locate.** CLP status, Article 15 route, exposure and adopted annex text. **Check.** Do not treat consultation text as a ban.
+
 ## XVI.1. Trace harmonised classification to Article 15
 
 Article 15 uses the harmonised CMR classifications under Part 3 of Annex VI to the CLP Regulation. Category 2 and Categories 1A and 1B have distinct routes for exceptions. Category 2 requires the relevant SCCS evaluation and finding of safety. For 1A and 1B the Regulation lays down cumulative conditions for exceptional use, including conditions relating to alternatives, the particular use and exposure, and SCCS evaluation. Confirm the adopted classification, the exact scope of the entry and its application date. Check the corresponding cosmetics annex amendment and effective dates. [[123]](BIBLIOGRAPHY.md#ref-123) [[1]](BIBLIOGRAPHY.md#ref-1) [[10]](BIBLIOGRAPHY.md#ref-10) [[124]](BIBLIOGRAPHY.md#ref-124)

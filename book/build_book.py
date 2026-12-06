@@ -354,6 +354,24 @@ CITATION_KEYS = [
     'ICCRPreservativesFAQ2016',
     'EuropeanCommissionProfessionalUse2005',
     'EuropeanCommissionPeriodAfterOpening2004',
+    'ECRestrictedHairDyes2017',
+    'ECBannedHairDyes2012',
+    'ECHairDyesGuidance2007',
+    'ECHairDyesStrategy2003',
+    'ECSunscreenConsultation2006',
+    'ECNanomaterialNotificationQA',
+    'ECNanomaterialCatalogueV2',
+    'ECNanomaterialCatalogueNote',
+    'ECNanomaterialCatalogueV1',
+    'ECCMRPracticalGuidelines',
+    'ECCMROverallExposure',
+    'ECCosmeticMedicinalDemarcation',
+    'ECLeaveOnHandGels2020',
+    'ECPreservativesInfographicEN',
+    'ECPreservativesInfographicES',
+    'ECPreservativesInfographicNL',
+    'ECFirstEndocrineCall2019',
+    'ECMandateM3892006',
 ]
 ESCAPES = str.maketrans({
     '\\': r'\textbackslash{}', '&': r'\&', '%': r'\%', '$': r'\$',
@@ -372,6 +390,8 @@ PREAMBLE = r'''
 \usepackage[a4paper,inner=29mm,outer=29mm,top=25mm,bottom=24mm]{geometry}
 \usepackage{microtype}
 \usepackage{enumitem}
+\usepackage{array}
+\usepackage{longtable}
 \usepackage{needspace}
 \usepackage{etoolbox}
 \usepackage{xcolor}
@@ -438,7 +458,7 @@ PREAMBLE = r'''
 \vspace{3mm}
 {\large European Union, Spain, the Netherlands and the United Kingdom\par}
 \vfill
-{\small Edition of 29.11.2026\par}
+{\small Edition of 06.12.2026\par}
 \clearpage
 \tableofcontents
 \clearpage
@@ -466,6 +486,23 @@ def inline(text, source):
                 pieces.append(r'\hyperlink{book-contents}{' + label.translate(ESCAPES) + '}')
             elif url == COMMISSION_APPENDIX:
                 pieces.append(r'\hyperref[book:commission-documents]{' + label.translate(ESCAPES) + '}')
+            elif url in {
+                'APPENDIX-PIF-MODEL.md': 'pif-model',
+                'APPENDIX-MARKET-MATRIX.md': 'market-matrix',
+                'APPENDIX-ANALYTICAL-ATLAS.md': 'analytical-atlas',
+                'APPENDIX-CASE-DIGEST.md': 'case-digest',
+                'APPENDIX-RECOVERED-SOURCES.md': 'recovered-sources',
+                'APPENDIX-NAVIGATION-INDEX.md': 'navigation-index',
+            }:
+                target = {
+                    'APPENDIX-PIF-MODEL.md': 'pif-model',
+                    'APPENDIX-MARKET-MATRIX.md': 'market-matrix',
+                    'APPENDIX-ANALYTICAL-ATLAS.md': 'analytical-atlas',
+                    'APPENDIX-CASE-DIGEST.md': 'case-digest',
+                    'APPENDIX-RECOVERED-SOURCES.md': 'recovered-sources',
+                    'APPENDIX-NAVIGATION-INDEX.md': 'navigation-index',
+                }[url]
+                pieces.append(r'\hyperref[book:' + target + ']{' + label.translate(ESCAPES) + '}')
             elif chapter_link := re.fullmatch(r'CHAPTER-([IVXLCDM]+)\.md', url):
                 pieces.append(r'\hyperref[book:chapter:' + chapter_link[1] + ']{' +
                               label.translate(ESCAPES) + '}')
@@ -514,6 +551,12 @@ def chapter(source):
                 label = {
                     'INTRODUCTION.md': r'\label{book:introduction}\zlabel{book:introduction-physical}',
                     COMMISSION_APPENDIX: r'\label{book:commission-documents}',
+                    'APPENDIX-PIF-MODEL.md': r'\label{book:pif-model}',
+                    'APPENDIX-MARKET-MATRIX.md': r'\label{book:market-matrix}',
+                    'APPENDIX-ANALYTICAL-ATLAS.md': r'\label{book:analytical-atlas}',
+                    'APPENDIX-CASE-DIGEST.md': r'\label{book:case-digest}',
+                    'APPENDIX-RECOVERED-SOURCES.md': r'\label{book:recovered-sources}',
+                    'APPENDIX-NAVIGATION-INDEX.md': r'\label{book:navigation-index}',
                 }[source.name]
                 chunks.append(r'\chapter*{' + title + '}' + label +
                               r'\addcontentsline{toc}{chapter}{' + title + '}')
@@ -527,16 +570,20 @@ def chapter(source):
                           + file.translate(ESCAPES) + r'}\endgroup')
         elif block.startswith(('## ', '### ')):
             marker, title = block.split(' ', 1)
-            numbered = re.fullmatch(r'[IVXLCDM]+\.\d+\. (.+)', title)
+            numbered = (re.fullmatch(r'[IVXLCDM]+\.\d+\. (.+)', title)
+                        if source.name.startswith('CHAPTER-') else None)
             level = 'section' if len(marker) == 2 else 'subsection'
             star = '' if numbered else '*'
             if level == 'section':
-                reserve = 8 if title.startswith('Annex ') else 5
+                reserve = (10 if source.name == 'APPENDIX-RECOVERED-SOURCES.md'
+                           else 8 if title.startswith('Annex ') else 5)
                 chunks.append(rf'\needspace{{{reserve}\baselineskip}}')
             title = named_title(numbered[1] if numbered else title, source)
             chunks.append('\\' + level + star + '{' + title + '}')
         elif block.startswith('>'):
             chunks.append(r'\begin{lawtext}' + '\n' + legal_block(block, source) + '\n' + r'\end{lawtext}')
+        elif block.startswith('|'):
+            chunks.append(markdown_table(block, source))
         elif re.match(r'^(?:\d+\. |[-*] )', block):
             env = 'enumerate' if block[0].isdigit() else 'itemize'
             items = re.split(r'(?:^|\n)(?:\d+\. |[-*] )', block)[1:]
@@ -549,6 +596,37 @@ def chapter(source):
 
 def named_title(text, source):
     return inline(text.replace(' · ', ' — '), source)
+
+
+def markdown_table(block, source):
+    rows = [[cell.strip() for cell in line.strip().strip('|').split('|')]
+            for line in block.splitlines()]
+    if len(rows) < 3 or not all(re.fullmatch(r':?-{3,}:?', cell) for cell in rows[1]):
+        raise ValueError(f'Unsupported Markdown table in {source.name}')
+    columns = len(rows[0])
+    if columns not in (2, 3, 4, 5) or any(len(row) != columns for row in rows):
+        raise ValueError(f'Invalid Markdown table width in {source.name}')
+    proportions = {2: (.24, .69), 3: (.19, .29, .45),
+                   4: (.17, .23, .24, .29),
+                   5: (.15, .17, .19, .20, .22)}[columns]
+    if source.name == 'APPENDIX-CASE-DIGEST.md' and columns == 3:
+        proportions = (.26, .31, .36)
+    elif source.name == 'APPENDIX-RECOVERED-SOURCES.md' and columns == 3:
+        proportions = (.26, .29, .38)
+    spec = '@{}' + ''.join(
+        rf'>{{\raggedright\arraybackslash}}p{{{width:.2f}\linewidth}}'
+        for width in proportions) + '@{}'
+    def row(cells, heading=False):
+        rendered = [inline(cell, source) for cell in cells]
+        if heading:
+            rendered = [r'\textbf{' + cell + '}' for cell in rendered]
+        return ' & '.join(rendered) + r' \\ \hline'
+    return ('\n'.join([r'\begingroup\small\setlength{\tabcolsep}{3pt}',
+                       r'\begin{longtable}{' + spec + '}',
+                       r'\hline', row(rows[0], True), r'\endfirsthead',
+                       r'\hline', row(rows[0], True), r'\endhead'] +
+                      [row(cells) for cells in rows[2:]] +
+                      [r'\end{longtable}', r'\endgroup']))
 
 
 def entries():

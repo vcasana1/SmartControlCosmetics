@@ -1,4 +1,4 @@
-# Coverage as of 29 November 2026
+# Coverage as of 6 December 2026
 
 This opening collection contains publisher copies of the core cosmetic instruments and a first set of related legislation. The [index](INDEX.tsv) lists the files actually archived. The [regulator and standards references](REFERENCES.md) identify live registers and additional guidance.
 
@@ -39,3 +39,5 @@ The indexed files retain their publisher bytes except for UK XML copies marked a
 - Source for linked ECHA materials is the European Chemicals Agency. [ECHA legal notice](https://echa.europa.eu/legal-notice)
 
 The Chapters XI–XXI update follows the eleven European Commission cosmetics portal links selected for the thematic part of the book. The [Commission source register](COMMISSION-COSMETICS-SOURCES.md) records their archived snapshots, the directly linked sources and outstanding files. The archive includes the Commission reports on endocrine disruptors and nanomaterials, the analytical methods compendium and its seven directives, and the recovered Official Journal corrigenda.
+
+The 06.12.2026 recovery pass added 16 Commission-hosted PDFs, a government mirror of a Commission-authored Q&A, and two historical Commission originals preserved by the Internet Archive. They are indexed with source URLs and SHA-256 values and cited in the book's recovered-source appendix. All 20 previously pending rows in the Commission topic register now have an archived document. The [source register](COMMISSION-COSMETICS-SOURCES.md) records the exact redirects, archive captures and HTTP results observed. Historical hair-dye lists, the 2016 and 2018 nanomaterial catalogues, and the 2006 sunscreen consultation are not presented as current authorisations or methods.

@@ -1,5 +1,7 @@
 # Chapter XV. Nanomaterials
 
+**Decision for the reader.** Classify and characterise a nanoform. **Evidence to locate.** Particle evidence, notification and current annex status. **Check.** The Commission catalogue is informative, not an authorisation list.
+
 ## XV.1. Identify the specific grade
 
 For the EU cosmetics decision use the definition in Article 2(1)(k) of Regulation (EC) No 1223/2009 and identify the material as supplied and used. Record the manufacturing intent, size distribution, solubility or biopersistence, morphology, surface chemistry, coating and grade specifications relevant to the decision. Explain whether the characterisation is representative of the material in the finished product and at the routes of exposure considered in Part A of the CPSR. The Commission's 2022 general recommendation on nanomaterial definition and the applicable REACH nanoform rules may be relevant for other obligations. Record the definition and regime used for each conclusion. [[120]](BIBLIOGRAPHY.md#ref-120) [[1]](BIBLIOGRAPHY.md#ref-1) [[36]](BIBLIOGRAPHY.md#ref-36) [[54]](BIBLIOGRAPHY.md#ref-54)

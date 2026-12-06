@@ -1,5 +1,7 @@
 # Chapter V. Animal testing
 
+**Decision for the reader.** Assess the legal role of animal-test evidence. **Evidence to locate.** Study purpose, date, jurisdiction and use in the safety assessment. **Check.** Do not infer legality from the test location alone.
+
 ## The text of the Regulation
 
 The blue text reproduces Article 18 from the English consolidation of Regulation (EC) No 1223/2009 of 18.05.2026 [[1]](BIBLIOGRAPHY.md#ref-1).

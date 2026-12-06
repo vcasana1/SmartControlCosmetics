@@ -33,7 +33,13 @@
 | XXI | [Scientific and technical assessment](CHAPTER-XXI.md) | European Commission cosmetics portal |
 | XXII | [Analytical methods for cosmetic products](CHAPTER-XXII.md) | Article 12, official analytical methods and laboratory evidence |
 | XXIII | [EU judgments and ECHA decisions on cosmetics](CHAPTER-XXIII.md) | EU and national case law, ECHA appeals and fragrance cases |
+|  | [Appendix · Worked Product Information File](APPENDIX-PIF-MODEL.md) | Two fictional products and an Annex I evidence map |
+|  | [Appendix · Market and date decision matrix](APPENDIX-MARKET-MATRIX.md) | EU, Spain, the Netherlands, Great Britain and Northern Ireland |
+|  | [Appendix · Analytical method atlas](APPENDIX-ANALYTICAL-ATLAS.md) | Measurands, matrices, methods and test reports |
+|  | [Appendix · National case-law decision cards](APPENDIX-CASE-DIGEST.md) | Procedural holdings and dossier relevance |
+|  | [Appendix · Navigation index](APPENDIX-NAVIGATION-INDEX.md) | Articles, ingredients, methods and cases |
 |  | [Appendix · European Commission source documents](APPENDIX-COMMISSION-DOCUMENTS.md) | Seven documents linked by the European Commission’s overview |
+|  | [Appendix · Recovered Commission source documents](APPENDIX-RECOVERED-SOURCES.md) | Seventeen additional archived PDFs with source status |
 |  | [Bibliography](BIBLIOGRAPHY.md) | References and cited-page links |
 
 Chapter I–X titles and article ranges follow the EU Cosmetics Regulation [[1]](BIBLIOGRAPHY.md#ref-1). [Product types and exposure categories](CHAPTER-I.md#i3-types-of-cosmetic-products) are listed in Chapter I.

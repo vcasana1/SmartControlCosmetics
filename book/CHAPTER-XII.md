@@ -1,5 +1,7 @@
 # Chapter XII. Endocrine disruptors
 
+**Decision for the reader.** Assess an endocrine concern in the product. **Evidence to locate.** Substance identity, SCCS opinion, exposure and applicable annex. **Check.** A hazard label alone is not a finished-product assessment.
+
 ## XII.1. From assessment priority to a legal restriction
 
 The Commission's endocrine-disruptors page links the review required by Article 15(4) and describes the subsequent call for data. The review, COM(2018) 739 final, discusses how the cosmetics framework addresses substances with endocrine-disrupting properties. The call for data prioritises substances for scientific assessment. When screening an ingredient, distinguish a call for data, a preliminary SCCS opinion, a final SCCS opinion and an adopted amendment to the Regulation. The opinion informs the safety assessment. The applicable Official Journal act supplies binding changes to the annexes and their dates. [[109]](BIBLIOGRAPHY.md#ref-109) [[110]](BIBLIOGRAPHY.md#ref-110) [[111]](BIBLIOGRAPHY.md#ref-111) [[1]](BIBLIOGRAPHY.md#ref-1)

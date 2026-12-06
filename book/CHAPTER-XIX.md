@@ -1,5 +1,7 @@
 # Chapter XIX. Preservatives
 
+**Decision for the reader.** Choose a preservation and microbiology strategy. **Evidence to locate.** Formula, challenge test, lot quality and consumer-facing claims. **Check.** A preservative-free claim does not remove microbial risk.
+
 ## XIX.1. Legal authorisation and product function
 
 The Commission's preservatives page describes why cosmetics may need protection against microbial contamination and provides its public information material and technical FAQ. In EU law, the definition and function of a preservative are in Article 2 and the authorised list and individual conditions are in Annex V. For each substance, check whether it is used principally to inhibit the development of microorganisms in the product and confirm the applicable entry, concentration, use conditions and warning. Where a material has another primary function or serves more than one function, document the formulation rationale and check the scope of the relevant entries and any other restrictions. [[130]](BIBLIOGRAPHY.md#ref-130) [[131]](BIBLIOGRAPHY.md#ref-131) [[1]](BIBLIOGRAPHY.md#ref-1)

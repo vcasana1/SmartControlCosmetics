@@ -1,5 +1,9 @@
 # Chapter XXII. Analytical methods for cosmetic products
 
+**Decision for the reader.** Commission a test that can answer a defined question. **Evidence to locate.** Measurand, matrix, performance, uncertainty and result. **Check.** Not detected means below the method capability for that sample.
+
+The [analytical method atlas](APPENDIX-ANALYTICAL-ATLAS.md) maps current method families to product matrices, reporting limits and the decision that the laboratory report must support.
+
 ## XXII.1. State the decision and the legal basis
 
 For a product being assessed for the market, work from the current version of Regulation (EC) No 1223/2009 and the amendments applicable on the decision date. Record the specific annex entry, any applicable transition and the evidence needed for the product. The Commission's volume of analytical methods dates from 2000 and collects procedures drawn up under the earlier Cosmetics Directive. Its contents serve as a historical reference and, where specifically applicable, a source for official methods. The chapter's final section preserves that catalogue. [[1]](BIBLIOGRAPHY.md#ref-1) [[19]](BIBLIOGRAPHY.md#ref-19) [[137]](BIBLIOGRAPHY.md#ref-137)

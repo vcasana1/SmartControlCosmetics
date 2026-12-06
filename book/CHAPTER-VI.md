@@ -1,5 +1,7 @@
 # Chapter VI. Consumer information
 
+**Decision for the reader.** Approve the information seen by consumers. **Evidence to locate.** Market artwork, ingredient calculations and claim substantiation. **Check.** A web claim is still a claim requiring review.
+
 ## The text of the Regulation
 
 The blue text reproduces Articles 19–21 from the English consolidation of Regulation (EC) No 1223/2009 of 18.05.2026 [[1]](BIBLIOGRAPHY.md#ref-1).

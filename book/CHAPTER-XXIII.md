@@ -1,5 +1,9 @@
 # Chapter XXIII. EU judgments and ECHA decisions on cosmetics
 
+**Decision for the reader.** Use a decision for the point actually decided. **Evidence to locate.** Case identifier, court, stage, operative part and archived text. **Check.** A procedural or trade-mark case may add no PIF rule.
+
+The [national decision cards](APPENDIX-CASE-DIGEST.md) give a uniform quick view of the 22-jurisdiction survey in section XXIII.11, with the dossier implication marked as editorial analysis.
+
 ## XXIII.1. Scope and sources
 
 The register covers decisions available by 29.11.2026 from the Court of Justice of the European Union and the European Chemicals Agency. Sections XXIII.7–XXIII.10 add a company search with national courts, competition authorities, the UK Advertising Standards Authority, EUIPO and the European Patent Office. Section XXIII.11 surveys domestic court decisions in 22 jurisdictions as checked on 30.11.2026. It includes the Court of Justice and the General Court, formerly the Court of First Instance. It uses the document relationships maintained by the EU Publications Office in CELLAR for Regulation (EC) No 1223/2009 and Directive 76/768/EEC, and supplementary searches in EUR-Lex, CURIA and ECHA. The search followed linked appeals and interim orders and used the case number, ingredient, product and relevant provision to recover decisions. Full-text searches also covered cosmetics terms in English, Spanish, Dutch, French and Italian, including historical spelling variants, and followed substance names, EC identifiers and dockets to the published decisions. The archived document and the publisher's record are linked where available. [[1]](BIBLIOGRAPHY.md#ref-1) [[106]](BIBLIOGRAPHY.md#ref-106) [[165]](BIBLIOGRAPHY.md#ref-165) [[166]](BIBLIOGRAPHY.md#ref-166) [[167]](BIBLIOGRAPHY.md#ref-167) [[168]](BIBLIOGRAPHY.md#ref-168)

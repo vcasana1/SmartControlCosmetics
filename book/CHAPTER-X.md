@@ -1,5 +1,7 @@
 # Chapter X. Implementing measures, final provisions
 
+**Decision for the reader.** Apply the correct amendment and date. **Evidence to locate.** Adopted act, consolidation, transition and current regulator route. **Check.** A proposal has no effect as an adopted restriction.
+
 ## The text of the Regulation
 
 The blue text reproduces Articles 31–40 from the English consolidation of Regulation (EC) No 1223/2009 of 18.05.2026 [[1]](BIBLIOGRAPHY.md#ref-1).

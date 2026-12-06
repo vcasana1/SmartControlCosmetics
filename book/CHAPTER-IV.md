@@ -1,5 +1,7 @@
 # Chapter IV. Restrictions for certain substances
 
+**Decision for the reader.** Check every relevant ingredient restriction. **Evidence to locate.** Current annex entry, product category, concentration and legal date. **Check.** A historical list does not replace the current annex.
+
 ## The text of the Regulation
 
 Articles 14–17 govern prohibited and restricted substances, CMR substances, nanomaterials and technically unavoidable traces. The blue text reproduces the English consolidation of Regulation (EC) No 1223/2009 of 18.05.2026 [[1]](BIBLIOGRAPHY.md#ref-1).

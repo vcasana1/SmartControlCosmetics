@@ -1,5 +1,7 @@
 # Chapter XI. Cosmetic products – specific topics
 
+**Decision for the reader.** Navigate the Commission topic sources. **Evidence to locate.** The source register and the underlying publisher documents. **Check.** A summary page is not the full legal instrument.
+
 ## XI.1. From a product category to the applicable evidence
 
 The European Commission's overview brings together subjects that often need extra work in the product information file (PIF). A product may fall under several of them. An aerosol sunscreen may contain a UV filter in nano form, a fragrance with declarable allergens and a propellant that changes the route of exposure. The responsible person should identify each issue before commissioning tests or approving artwork. [[1]](BIBLIOGRAPHY.md#ref-1) [[2]](BIBLIOGRAPHY.md#ref-2) [[107]](BIBLIOGRAPHY.md#ref-107)

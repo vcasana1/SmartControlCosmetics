@@ -1,5 +1,7 @@
 # Chapter XX. Legislation
 
+**Decision for the reader.** Trace the binding text for a release date. **Evidence to locate.** Original act, latest consolidation, amending acts and corrections. **Check.** A consolidated copy should be checked against the authentic act.
+
 ## XX.1. Establish the text and the applicable dates
 
 The Commission's legislation page is an entry point for the main Cosmetics Regulation, selected amendments and corrigenda, safety report guidelines and sources on claims. Start from Regulation (EC) No 1223/2009 in its EUR-Lex consolidation of 18.05.2026, then review the authentic Official Journal texts for later acts, corrigenda, application dates and transitional provisions. Some annex amendments have more than one date. Record entry into force, first placing on the market and later making available separately whenever the act distinguishes them. The repealed Directive 76/768/EEC remains relevant to the history of restrictions and guidance. [[133]](BIBLIOGRAPHY.md#ref-133) [[1]](BIBLIOGRAPHY.md#ref-1) [[19]](BIBLIOGRAPHY.md#ref-19) [[106]](BIBLIOGRAPHY.md#ref-106)

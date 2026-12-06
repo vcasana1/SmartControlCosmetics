@@ -1,5 +1,7 @@
 # Chapter I. Scope, definitions
 
+**Decision for the reader.** Determine whether the product is a cosmetic. **Evidence to locate.** Formula, intended use and full presentation. **Check.** A cosmetic word on the pack does not settle borderline status.
+
 ## The text of the Regulation
 
 The provisions below reproduce the English text of Regulation (EC) No 1223/2009 as consolidated on 18.05.2026. Editorial amendment markers and display spacing have been omitted. The spelling in the consolidation is retained [[1]](BIBLIOGRAPHY.md#ref-1).

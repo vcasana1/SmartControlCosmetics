@@ -1,5 +1,7 @@
 # Chapter XIII. Hair dye products
 
+**Decision for the reader.** Check a hair-dye formula as actually mixed and used. **Evidence to locate.** Ingredient identity, mixing ratio and current annex conditions. **Check.** Do not apply a historical dye list as present authorisation.
+
 ## XIII.1. Identify the colouring system and the area of use
 
 The Commission distinguishes temporary, semi-permanent and permanent dyes and links the assessment strategy and the historical lists of restricted and prohibited substances. For the PIF, specify the colour system, site of application, consumer or professional use, individual kit components and instructions for mixing and application. The requirements can differ for scalp hair, eyelashes or eyebrows, even when the formula uses the same chemical family. Use the current Annex II and Annex III entries and their precise conditions. [[114]](BIBLIOGRAPHY.md#ref-114) [[115]](BIBLIOGRAPHY.md#ref-115) [[1]](BIBLIOGRAPHY.md#ref-1)

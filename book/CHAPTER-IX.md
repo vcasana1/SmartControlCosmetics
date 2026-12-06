@@ -1,5 +1,7 @@
 # Chapter IX. Administrative cooperation
 
+**Decision for the reader.** Answer cross-border authority requests coherently. **Evidence to locate.** Controlled dossier version and authority correspondence. **Check.** Avoid conflicting versions of the same PIF.
+
 ## The text of the Regulation
 
 The blue text reproduces Articles 29–30 from the English consolidation of Regulation (EC) No 1223/2009 of 18.05.2026 [[1]](BIBLIOGRAPHY.md#ref-1).

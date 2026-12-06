@@ -1,5 +1,9 @@
 # Chapter III. Safety assessment, product information file, notification
 
+**Decision for the reader.** Close the assessment, PIF and notification gates. **Evidence to locate.** Signed CPSR, five Article 11 components and submitted notification. **Check.** A CPNP or SCPN entry is not a safety approval.
+
+The [worked PIF](APPENDIX-PIF-MODEL.md) applies this chapter to a fictional face cream and fine fragrance. Its Annex I map makes clear which evidence is still required before either product could be placed on a market.
+
 ## The text of the Regulation
 
 The following provisions reproduce Articles 10–13 from the English consolidation of Regulation (EC) No 1223/2009 dated 18.05.2026. The full text of Annex I is reproduced at the end of the chapter. The spelling and punctuation of the consolidated text are retained [[1]](BIBLIOGRAPHY.md#ref-1).

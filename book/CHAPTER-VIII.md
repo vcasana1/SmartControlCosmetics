@@ -1,5 +1,7 @@
 # Chapter VIII. Non-compliance, safeguard clause
 
+**Decision for the reader.** Select and document corrective action. **Evidence to locate.** Affected lots, risk, authority contacts, withdrawal or recall record. **Check.** A label correction cannot cure an unsafe composition.
+
 ## The text of the Regulation
 
 The blue text reproduces Articles 25–28 from the English consolidation of Regulation (EC) No 1223/2009 of 18.05.2026 [[1]](BIBLIOGRAPHY.md#ref-1).

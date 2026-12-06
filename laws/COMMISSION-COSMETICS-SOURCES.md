@@ -1,6 +1,6 @@
 # European Commission cosmetics source register
 
-Checked 29.11.2026 against the eleven European Commission links shown in the supplied screenshot. The register records the sources displayed on those pages and selected current or supplemental sources used by Chapters XI–XXI. The archive links point to publisher files or identified alternate copies. The [archive index](INDEX.tsv) records language, version, origin and SHA-256. The final [book bibliography](../book/BIBLIOGRAPHY.md) provides page references.
+Checked 29.11.2026 against the eleven European Commission links shown in the supplied screenshot and rechecked on 06.12.2026. The register records the sources displayed on those pages and selected current or supplemental sources used by Chapters XI–XXI. The archive links point to publisher files or identified alternate copies. The [archive index](INDEX.tsv) records language, version, origin and SHA-256. The final [book bibliography](../book/BIBLIOGRAPHY.md) provides page references. The 06.12.2026 pass resolved all 20 previously pending rows with 16 Commission-hosted PDFs, one government mirror of a Commission-authored Q&A, and two historical Commission originals preserved by the Internet Archive. Several rows refer to the same file.
 
 The inventory covers direct content links. Entries labelled “Collection link” lead to databases, organisations or continuing publication series. Those entries can contain additional documents. English, Spanish and Dutch publisher editions are linked when archived. The infographic is offered by the publisher in 23 languages. The register follows the project language scope of EN, ES and NL.
 
@@ -37,7 +37,7 @@ Additional sources used by the chapter or included in the archive collection.
 | Document or collection | Publisher link | Repository record |
 | --- | --- | --- |
 | review of Regulation (EC) No 1223/2009 | [Open source](http://ec.europa.eu/transparency/regdoc/rep/1/2018/EN/COM-2018-739-F1-EN-MAIN-PART-1.PDF) | [EN](eu/en/cosmetics/commission-topics/endocrine-disruptors/52018DC0739.pdf) · [ES](es/es/union-europea/cosmetics/commission-topics/endocrine-disruptors/52018DC0739.pdf) · [NL](nl/nl/europese-unie/cosmetics/commission-topics/endocrine-disruptors/52018DC0739.pdf) |
-| first public call for data | [Open source](https://ec.europa.eu/growth/content/call-data-ingredients-potential-endocrine-disrupting-properties-used-cosmetic-products_en) | Publisher link retained. Archive copy pending. |
+| first public call for data | [Open source](https://ec.europa.eu/growth/content/call-data-ingredients-potential-endocrine-disrupting-properties-used-cosmetic-products_en) | [Publisher HTML captured 27.05.2019](eu/en/cosmetics/commission-topics/endocrine-disruptors/EC-first-endocrine-call-2019-archived.html). The historical address returned HTTP 404 on 06.12.2026; the original page was recovered from the Internet Archive. |
 
 Additional sources used by the chapter or included in the archive collection.
 
@@ -54,10 +54,10 @@ Additional sources used by the chapter or included in the archive collection.
 | Regulation (EC) No 1223/2009 | [Open source](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R1223-20190813) | Current 18.05.2026 consolidation [EN](eu/en/cosmetics/02009R1223-20260518.pdf) · [ES](es/es/union-europea/cosmetics/02009R1223-20260518.xhtml) · [NL](nl/nl/europese-unie/cosmetics/02009R1223-20260518.xhtml) |
 | Commission Regulation (EU) No 1197/2013 | [Open source](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R1197&locale=en) | [EN](eu/en/cosmetics/amendments/32013R1197.xhtml) · [ES](es/es/union-europea/cosmetics/amendments/32013R1197.xhtml) · [NL](nl/nl/europese-unie/cosmetics/amendments/32013R1197.xhtml) |
 | Commission Implementing Directive 2012/21/EU | [Open source](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32012L0021&locale=en) | [EN](eu/en/cosmetics/commission-topics/hair-dye-products/32012L0021.pdf) · [ES](es/es/union-europea/cosmetics/commission-topics/hair-dye-products/32012L0021.pdf) · [NL](nl/nl/europese-unie/cosmetics/commission-topics/hair-dye-products/32012L0021.pdf) |
-| List of 114 substances allowed for restricted use in hair dye products | [Open source](https://ec.europa.eu/docsroom/documents/22242) | Publisher link retained. Archive copy pending. |
-| List of 181 substances banned for use in hair dye products | [Open source](https://ec.europa.eu/docsroom/documents/13209/attachments/1/translations) | Publisher link retained. Archive copy pending. |
-| Guidance document to Commission Directive 2007/54/EC (ban of 85 hair dyes) | [Open source](https://ec.europa.eu/docsroom/documents/13210/attachments/1/translations) | Publisher link retained. Archive copy pending. |
-| Assessment strategy for hair dyes safety | [Open source](https://ec.europa.eu/docsroom/documents/13188/attachments/1/translations) | Publisher link retained. Archive copy pending. |
+| List of 114 substances allowed for restricted use in hair dye products | [Open source](https://ec.europa.eu/docsroom/documents/22242) | [22242](eu/en/cosmetics/commission-topics/hair-dye-products/EC-restricted-hair-dyes-2017.pdf) · Publisher PDF archived 06.12.2026. |
+| List of 181 substances banned for use in hair dye products | [Open source](https://ec.europa.eu/docsroom/documents/13209/attachments/1/translations) | [13209](eu/en/cosmetics/commission-topics/hair-dye-products/EC-banned-hair-dyes-2012.pdf) · Publisher PDF archived 06.12.2026. |
+| Guidance document to Commission Directive 2007/54/EC (ban of 85 hair dyes) | [Open source](https://ec.europa.eu/docsroom/documents/13210/attachments/1/translations) | [13210](eu/en/cosmetics/commission-topics/hair-dye-products/EC-hair-dye-guidance-2007-54.pdf) · Publisher PDF archived 06.12.2026. |
+| Assessment strategy for hair dyes safety | [Open source](https://ec.europa.eu/docsroom/documents/13188/attachments/1/translations) | [13188](eu/en/cosmetics/commission-topics/hair-dye-products/EC-hair-dye-assessment-strategy.pdf) · Publisher PDF archived 06.12.2026. |
 | Cosmetics Europe | [Open source](https://www.cosmeticseurope.eu/about-us/) | Collection link |
 
 Additional sources used by the chapter or included in the archive collection.
@@ -75,11 +75,11 @@ Additional sources used by the chapter or included in the archive collection.
 | --- | --- | --- |
 | Regulation (EC) No 1223/2009 | [Open source](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R1223-20190813) | Current 18.05.2026 consolidation [EN](eu/en/cosmetics/02009R1223-20260518.pdf) · [ES](es/es/union-europea/cosmetics/02009R1223-20260518.xhtml) · [NL](nl/nl/europese-unie/cosmetics/02009R1223-20260518.xhtml) |
 | Recommendation on the efficacy of sunscreen products and the claims made relating to them | [Open source](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006H0647&locale=en) | [EN](eu/en/cosmetics/32006H0647.xhtml) · [ES](es/es/union-europea/cosmetics/32006H0647.xhtml) · [NL](nl/nl/europese-unie/cosmetics/32006H0647.xhtml) |
-| standardisation mandate | [Open source](http://ec.europa.eu/growth/tools-databases/mandates/index.cfm?fuseaction=select_attachments.download&doc_id=1335) | Publisher link retained. Archive copy pending. |
+| standardisation mandate | [Open source](http://ec.europa.eu/growth/tools-databases/mandates/index.cfm?fuseaction=select_attachments.download&doc_id=1335) | [Mandate M/389 EN, publisher PDF captured 01.07.2015](eu/en/cosmetics/commission-topics/sunscreen-products/EC-standardisation-mandate-M389-2006-archived.pdf). The legacy download redirected to the ENORM homepage and the historical PDF address returned HTTP 404 on 06.12.2026. The [2006 Recommendation](eu/en/cosmetics/32006H0647.xhtml) names M/389 in its footnote. |
 | database for standardisation mandates | [Open source](http://ec.europa.eu/growth/tools-databases/mandates/index.cfm?fuseaction=search.welcome) | Collection link |
 | Cosmetics Europe | [Open source](https://www.cosmeticseurope.eu/) | Collection link |
 | Cosmetics Europe website | [Open source](https://www.cosmeticseurope.eu/using-cosmetics-colipa-the-european-cosmetic-cosmetics-association/sun-products/sun-protection-.html) | Collection link |
-| Outcome of public consultation on draft Commission Recommendation on efficacy of sunscreen products and claims related thereto, 2006 | [Open source](https://ec.europa.eu/docsroom/documents/13250/attachments/1/translations) | Publisher link retained. Archive copy pending. |
+| Outcome of public consultation on draft Commission Recommendation on efficacy of sunscreen products and claims related thereto, 2006 | [Open source](https://ec.europa.eu/docsroom/documents/13250/attachments/1/translations) | [13250](eu/en/cosmetics/commission-topics/sunscreen-products/EC-sunscreen-consultation-outcome-2006.pdf) · Publisher PDF archived 06.12.2026. |
 | Press release: Better protection from sun after European Commission action, 2007 | [Open source](http://europa.eu/rapid/press-release_IP-07-1036_en.htm) | [EN](eu/en/cosmetics/commission-topics/sunscreen-products/EC-sunscreen-action-2007.pdf) |
 | Press memo: Sunscreen products: What matters?, 2007 | [Open source](http://europa.eu/rapid/press-release_MEMO-07-282_en.htm) | [EN](eu/en/cosmetics/commission-topics/sunscreen-products/EC-sunscreen-what-matters-2007.pdf) |
 | Article on sunscreens in Health and Consumer Voice, 2006 | [Open source](https://publications.europa.eu/en/publication-detail/-/publication/78d56ebb-9b25-45e2-8083-229f71121ade) | [EN](eu/en/cosmetics/commission-topics/sunscreen-products/EC-sunscreens-health-consumer-voice-2006.pdf) |
@@ -93,11 +93,11 @@ Additional sources used by the chapter or included in the archive collection.
 | --- | --- | --- |
 | cosmetic products notification portal | [Open source](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-product-notification-portal_en) | [EN](eu/en/cosmetics/guidance/CPNP-article13-RP-distributors-2026.pdf) |
 | Regulation (EC) No 1223/2009 | [Open source](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R1223-20190813) | Current 18.05.2026 consolidation [EN](eu/en/cosmetics/02009R1223-20260518.pdf) · [ES](es/es/union-europea/cosmetics/02009R1223-20260518.xhtml) · [NL](nl/nl/europese-unie/cosmetics/02009R1223-20260518.xhtml) |
-| Questions and answers on the notification of cosmetic products containing nanomaterials | [Open source](https://ec.europa.eu/docsroom/documents/36662) | Publisher link retained. Archive copy pending. |
+| Questions and answers on the notification of cosmetic products containing nanomaterials | [Open source](https://ec.europa.eu/docsroom/documents/36662) | [NANO-QA](eu/en/cosmetics/commission-topics/nanomaterials/EC-nanomaterials-notification-QA-government-mirror.pdf) · Government mirror of Commission-authored PDF. |
 | scientific committee on consumer safety | [Open source](http://ec.europa.eu/health/scientific_committees/consumer_safety_en) | Collection link |
-| Catalogue of nanomaterials used in cosmetic products | [Open source](https://ec.europa.eu/docsroom/documents/38166) | Publisher link retained. Archive copy pending. |
-| explanatory note | [Open source](https://ec.europa.eu/docsroom/documents/38162) | Publisher link retained. Archive copy pending. |
-| Catalogue of nanomaterials used in cosmetic products | [Open source](https://ec.europa.eu/docsroom/documents/35411) | Publisher link retained. Archive copy pending. |
+| Catalogue of nanomaterials used in cosmetic products | [Open source](https://ec.europa.eu/docsroom/documents/38166) | [NANO-CATALOGUE-V2](eu/en/cosmetics/commission-topics/nanomaterials/EC-nano-catalogue-v2-2018.pdf) · Commission CIRCABC PDF; original DocsRoom route changed. |
+| explanatory note | [Open source](https://ec.europa.eu/docsroom/documents/38162) | [38162](eu/en/cosmetics/commission-topics/nanomaterials/EC-nano-catalogue-explanatory-note-2018.pdf) · Publisher PDF archived 06.12.2026. |
+| Catalogue of nanomaterials used in cosmetic products | [Open source](https://ec.europa.eu/docsroom/documents/35411) | [NANO-CATALOGUE-V1](eu/en/cosmetics/commission-topics/nanomaterials/EC-nano-catalogue-v1-2016.pdf) · Commission CIRCABC PDF; original DocsRoom route changed. |
 | Catalogue of cosmetic ingredients | [Open source](https://euon.echa.europa.eu/catalogue-of-cosmetic-ingredients) | Collection link |
 | EUON (European Union Observatory for Nanomaterials) | [Open source](https://euon.echa.europa.eu/) | Collection link |
 | Community research and development information service | [Open source](http://cordis.europa.eu/nanotechnology/home.html) | Collection link |
@@ -122,8 +122,8 @@ Additional sources used by the chapter or included in the archive collection.
 | --- | --- | --- |
 | Cosmetics Regulation 1223/2009 | [Open source](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R1223-20190813) | Current 18.05.2026 consolidation [EN](eu/en/cosmetics/02009R1223-20260518.pdf) · [ES](es/es/union-europea/cosmetics/02009R1223-20260518.xhtml) · [NL](nl/nl/europese-unie/cosmetics/02009R1223-20260518.xhtml) |
 | Regulation (EC) No 1272/2008 | [Open source](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02008R1272-20101201&locale=en) | Consolidation of 01.07.2026 [EN](eu/en/chemicals/02008R1272-20260701.xhtml) · [ES](es/es/union-europea/chemicals/02008R1272-20260701.xhtml) · [NL](nl/nl/europese-unie/chemicals/02008R1272-20260701.xhtml) |
-| practical guidelines | [Open source](https://ec.europa.eu/docsroom/documents/39989) | Publisher link retained. Archive copy pending. |
-| EU guidance for overall exposure assessment | [Open source](https://ec.europa.eu/docsroom/documents/9982/attachments/1/translations) | Publisher link retained. Archive copy pending. |
+| practical guidelines | [Open source](https://ec.europa.eu/docsroom/documents/39989) | [39989](eu/en/cosmetics/commission-topics/cmr-substances/EC-CMR-practical-enforcement-guidelines.pdf) · Publisher PDF archived 06.12.2026. |
+| EU guidance for overall exposure assessment | [Open source](https://ec.europa.eu/docsroom/documents/9982/attachments/1/translations) | [9982](eu/en/cosmetics/commission-topics/cmr-substances/EC-CMR-overall-exposure-guidance.pdf) · Publisher PDF archived 06.12.2026. |
 | European Chemicals Agency | [Open source](https://echa.europa.eu/) | Collection link |
 | Registry of intentions | [Open source](http://echa.europa.eu/addressing-chemicals-of-concern/registry-of-intentions) | Collection link |
 | Dossiers submitted | [Open source](https://echa.europa.eu/registry-of-submitted-harmonised-classification-and-labelling-intentions) | Collection link |
@@ -153,9 +153,9 @@ Additional sources used by the chapter or included in the archive collection.
 | Document or collection | Publisher link | Repository record |
 | --- | --- | --- |
 | Borderline products manual on the scope of application of the Cosmetics Regulation (EC) No 1223/2009 (Art. 2(1)(a)) | [Open source](https://single-market-economy.ec.europa.eu/document/download/93257feb-2b4d-4b85-a851-225f1ccf3c9b_en?filename=Borderline%20Manual) | [EN](eu/en/classification-boundaries/guidance/EU-cosmetics-borderline-manual-v5-5.pdf) |
-| Guidance document on the demarcation between the Cosmetic Products Directive 76/768 and the Medicinal Products Directive 2001/83 | [Open source](https://ec.europa.eu/docsroom/documents/13032/) | Publisher link retained. Archive copy pending. |
+| Guidance document on the demarcation between the Cosmetic Products Directive 76/768 and the Medicinal Products Directive 2001/83 | [Open source](https://ec.europa.eu/docsroom/documents/13032/) | [13032](eu/en/cosmetics/commission-topics/borderline-products/EC-cosmetics-medicines-demarcation.pdf) · Publisher PDF archived 06.12.2026. |
 | Guidance on the applicable legislation for leave-on hand cleaners and hand disinfectants | [Open source](https://ec.europa.eu/docsroom/documents/40523) | [EN](eu/en/classification-boundaries/guidance/EC-hand-cleaners-disinfectants-2020.pdf) |
-| Borderline working document on leave-on hand gels November 2020 | [Open source](https://ec.europa.eu/docsroom/documents/44913) | Publisher link retained. Archive copy pending. |
+| Borderline working document on leave-on hand gels November 2020 | [Open source](https://ec.europa.eu/docsroom/documents/44913) | [44913](eu/en/cosmetics/commission-topics/borderline-products/EC-leave-on-hand-gels-2020.pdf) · Publisher PDF archived 06.12.2026. |
 
 ## XIX. Preservatives
 
@@ -163,10 +163,10 @@ Additional sources used by the chapter or included in the archive collection.
 
 | Document or collection | Publisher link | Repository record |
 | --- | --- | --- |
-| What are preservatives and why do we need them? (EN) | [Open source](https://single-market-economy.ec.europa.eu/document/download/ecff2c9d-cc77-4484-a3d9-090139c30f34_en) | Publisher link retained. Archive copy pending. |
-| What are preservatives and why do we need them? (ES) | [Open source](https://single-market-economy.ec.europa.eu/document/download/ecff2c9d-cc77-4484-a3d9-090139c30f34_es) | Publisher link retained. Archive copy pending. |
-| What are preservatives and why do we need them? (NL) | [Open source](https://single-market-economy.ec.europa.eu/document/download/ecff2c9d-cc77-4484-a3d9-090139c30f34_nl) | Publisher link retained. Archive copy pending. |
-| General and Technical Frequently Asked Questions (FAQs) on Preservatives in Cosmetics | [Open source](https://ec.europa.eu/docsroom/documents/17203/attachments/1/translations/) | Publisher link retained. Archive copy pending. |
+| What are preservatives and why do we need them? (EN) | [Open source](https://single-market-economy.ec.europa.eu/document/download/ecff2c9d-cc77-4484-a3d9-090139c30f34_en) | [PRESERVATIVES-EN](eu/en/cosmetics/commission-topics/preservatives/EC-preservatives-infographic-en.pdf) · Publisher PDF archived 06.12.2026. |
+| What are preservatives and why do we need them? (ES) | [Open source](https://single-market-economy.ec.europa.eu/document/download/ecff2c9d-cc77-4484-a3d9-090139c30f34_es) | [PRESERVATIVES-ES](es/es/union-europea/cosmetics/commission-topics/preservatives/EC-preservatives-infographic-es.pdf) · Publisher PDF archived 06.12.2026. |
+| What are preservatives and why do we need them? (NL) | [Open source](https://single-market-economy.ec.europa.eu/document/download/ecff2c9d-cc77-4484-a3d9-090139c30f34_nl) | [PRESERVATIVES-NL](nl/nl/europese-unie/cosmetics/commission-topics/preservatives/EC-preservatives-infographic-nl.pdf) · Publisher PDF archived 06.12.2026. |
+| General and Technical Frequently Asked Questions (FAQs) on Preservatives in Cosmetics | [Open source](https://ec.europa.eu/docsroom/documents/17203/attachments/1/translations/) | [17203](eu/en/cosmetics/commission-topics/preservatives/ICCR-preservatives-FAQ-Commission-copy.pdf) · Publisher PDF archived 06.12.2026. |
 
 Additional sources used by the chapter or included in the archive collection.
 
@@ -272,7 +272,7 @@ The Publications Office published two companion volumes in 2000. [Volume 1, Cosm
 | List of SCCS opinions | [Open source](http://ec.europa.eu/health/scientific_committees/consumer_safety/opinions_en) | Collection link |
 | SCCP opinions between October 2004 - February 2009 | [Open source](http://ec.europa.eu/health/scientific_committees/consumer_safety/opinions/sccp_opinions_en) | Collection link |
 | OECD testing guidelines | [Open source](http://www.oecd.org/env/ehs/testing/) | Collection link |
-| EU guidance for the overall exposure assessment of CMR substances | [Open source](https://ec.europa.eu/docsroom/documents/9982/attachments/1/translations) | Publisher link retained. Archive copy pending. |
+| EU guidance for the overall exposure assessment of CMR substances | [Open source](https://ec.europa.eu/docsroom/documents/9982/attachments/1/translations) | [9982](eu/en/cosmetics/commission-topics/cmr-substances/EC-CMR-overall-exposure-guidance.pdf) · Publisher PDF archived 06.12.2026. |
 
 Additional sources used by the chapter or included in the archive collection.
 

@@ -1,5 +1,7 @@
 # Chapter XVII. Fragrance allergens labelling
 
+**Decision for the reader.** Calculate fragrance declarations in the finished formula. **Evidence to locate.** Supplier composition, all ingredient contributions and market artwork. **Check.** An IFRA certificate is not an allergen label.
+
 ## XVII.1. Determine the declaration for the finished product
 
 Article 19 and Annex III determine how fragrances and individually declarable fragrance allergens appear in the ingredient list. Regulation (EU) 2023/1545 extends individual declaration to 56 additional fragrance allergens and revises existing entries. It is necessary to read the Annex III entry, the specified ingredient name or group and any applicable corrigendum. Under the entries discussed by the Commission, individual declaration is required above 0.001% for leave-on products and above 0.01% for rinse-off products. Apply the threshold to the concentration in the finished product. Check the actual Annex III entry for the substance and product. [[127]](BIBLIOGRAPHY.md#ref-127) [[1]](BIBLIOGRAPHY.md#ref-1) [[7]](BIBLIOGRAPHY.md#ref-7)
