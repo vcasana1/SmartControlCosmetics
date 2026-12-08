@@ -399,7 +399,6 @@ PREAMBLE = r'''
 \usepackage{titlesec}
 \usepackage{zref-user,zref-abspage}
 \usepackage{pdfpages}
-\usepackage{pdflscape}
 \usepackage{fontspec}
 \newfontfamily\annexfont{Arial Narrow}
 \usepackage[pagebackref,hypertexnames=true]{hyperref}
