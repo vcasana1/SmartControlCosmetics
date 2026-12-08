@@ -541,6 +541,8 @@ def legal_block(block, source):
 def chapter(source):
     text = source.read_text()
     chunks = []
+    if source.name == 'APPENDIX-COMPACT-ANNEXES.md':
+        chunks.append(r'\newgeometry{left=10mm,right=10mm,top=12mm,bottom=12mm}')
     for block in re.split(r'\n\n+', text.strip()):
         if block.startswith('# '):
             title = block[2:]

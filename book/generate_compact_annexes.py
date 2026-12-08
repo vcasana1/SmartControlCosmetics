@@ -167,12 +167,10 @@ def main():
     annexes = {key: root.find('.//*[@id="anx_' + key + '"]')
                for key in ('II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X')}
     assert all(value is not None for value in annexes.values())
-    out = [r'\clearpage\newgeometry{left=10mm,right=10mm,top=12mm,bottom=12mm}',
-           r'\begingroup\annexfont\fontsize{7}{8.4}\selectfont',
+    out = [r'\begingroup\annexfont\fontsize{7}{8.4}\selectfont',
            r'\setlength{\parindent}{4mm}\setlength{\parskip}{1pt}\linespread{1.04}\selectfont']
     for key, node in annexes.items():
-        out.append(r'\clearpage\section*{Annex ' + key + '}')
-        out.append(r'\noindent\textit{Consolidated EU text of 18.05.2026; source: Regulation (EC) No 1223/2009. Portrait editorial layout omits EC/EINECS identifiers and Annex IV colour descriptions. CAS is given where the legal entry supplies it; a CI number is a different identifier. Legal groups without a unique CAS are listed separately.}\par')
+        out.append((r'\clearpage' if key != 'II' else '') + r'\section*{Annex ' + key + '}')
         main_table = max(node.iter(NS + 'table'), key=lambda t: len(list(t.iter(NS + 'tr'))), default=None)
         if key in {'II', 'III', 'IV', 'V', 'VI'}:
             assert main_table is not None
@@ -203,15 +201,10 @@ def main():
                   'without CAS/CI', len(uncoded), 'deleted', len(placeholders))
             out.append(table_code(coded, key))
             if uncoded:
-                out.append(r'\subsection*{Legal entries without an individual CAS or CI identifier}')
-                out.append(r'\noindent These entries remain legally relevant. The consolidated text does not assign a unique CAS or CI number; no identifier has been invented.\par')
+                out.append(r'\subsection*{Entries without a CAS or CI number in the Annex}')
                 for number, identity, conditions in uncoded:
                     out.append(r'\textbf{' + tex(number) + '} ' + tex(identity) +
                                ('; ' + tex(conditions) if conditions else '') + r'\par')
-            if placeholders:
-                out.append(r'\subsection*{Non-operative reference numbers in the consolidated table}')
-                out.append(tex(', '.join(row[0] for row in placeholders)) +
-                           ' are marked ``Moved or deleted'' in the source and are not counted as current prohibited substances.' + r'\par')
         else:
             for table in node.iter(NS + 'table'):
                 for tr in table.iter(NS + 'tr'):

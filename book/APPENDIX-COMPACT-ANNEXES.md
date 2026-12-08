@@ -1,7 +1,3 @@
-# Appendix · Compact official annexes II–X
+# Appendix · Annexes II–X
 
-This edition reproduces **Annex I** with the product safety report in Chapter III. The following tables and text reproduce **Annexes II–X** of the English EU consolidated Regulation (EC) No 1223/2009, edition **18.05.2026**, archived in this repository. They are generated from the official EUR-Lex XHTML, not transcribed from secondary summaries. [[1]](BIBLIOGRAPHY.md#ref-1)
-
-The compressed **portrait** layout uses 7-point Arial Narrow, narrow margins, wrapped descriptions and repeated headings. It omits the EC/EINECS identifier column and the colour-description column in Annex IV, as requested. Reference numbers, chemical names, CAS numbers when supplied by the law, product categories, concentrations, conditions, warnings and legal footnotes are retained. Entries without an individual CAS are separated and explicitly identified; a Colour Index (CI) number is shown as a distinct identifier for colourants where the legal entry gives no CAS. The official annex should be consulted for the original column layout and any subsequent amendments. The text is specific to the **EU and Northern Ireland**; Great Britain has its own amended cosmetics legislation. [[1]](BIBLIOGRAPHY.md#ref-1) [[6]](BIBLIOGRAPHY.md#ref-6)
-
-**Correction to the earlier count.** The 18.05.2026 Annex II table has 1,762 numbered rows, but **25 say “Moved or deleted”**. It therefore has **1,737 substantive entries**, of which 81 have no conventional CAS identifier in the consolidated source. Reference numbers are neither a molecule count nor proof that every listed transition has already elapsed. [[1]](BIBLIOGRAPHY.md#ref-1)
+Annex I appears in Chapter III. Annexes II–X follow the English consolidated text of Regulation (EC) No 1223/2009 dated **18.05.2026**. [[1]](BIBLIOGRAPHY.md#ref-1)
