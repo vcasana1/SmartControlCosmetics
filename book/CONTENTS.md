@@ -34,9 +34,9 @@
 | XXII | [Analytical methods for cosmetic products](CHAPTER-XXII.md) | Article 12, official analytical methods and laboratory evidence |
 | XXIII | [EU judgments and ECHA decisions on cosmetics](CHAPTER-XXIII.md) | EU and national case law, ECHA appeals and fragrance cases |
 | XXIV | [IFRA Standards, fragrance allergens and the law](CHAPTER-XXIV.md) | Current IFRA edition, product categories, EU/GB allergens and future changes |
-|  | [Appendix · Worked Product Information File](APPENDIX-PIF-MODEL.md) | Two fictional products and an Annex I evidence map |
-|  | [Appendix · Market and date decision matrix](APPENDIX-MARKET-MATRIX.md) | EU, Spain, the Netherlands, Great Britain and Northern Ireland |
-|  | [Appendix · Analytical method atlas](APPENDIX-ANALYTICAL-ATLAS.md) | Measurands, matrices, methods and test reports |
+|  | [Appendix · Worked Product Information File](APPENDIX-PIF-MODEL.md) | F-01 cream and P-01 pump perfume, including safety reports, fragrance changes, Spanish artwork and lot decisions |
+|  | [Appendix · Market and date decision matrix](APPENDIX-MARKET-MATRIX.md) | F-01 and P-01 ingredient limits, labelling and stock transitions in Spain, the Netherlands, Northern Ireland and Great Britain |
+|  | [Appendix · Analytical method atlas](APPENDIX-ANALYTICAL-ATLAS.md) | Measurands, matrices, methods and worked F-01/P-01 reports for conformity, uncertainty and quantification limits |
 |  | [Appendix · National case-law decision cards](APPENDIX-CASE-DIGEST.md) | Procedural holdings and dossier relevance |
 |  | [Appendix · Navigation index](APPENDIX-NAVIGATION-INDEX.md) | Articles, ingredients, methods and cases |
 |  | [Appendix · European Commission source documents](APPENDIX-COMMISSION-DOCUMENTS.md) | Seven documents linked by the European Commission’s overview |

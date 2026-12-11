@@ -460,7 +460,7 @@ PREAMBLE = r'''
 \vspace{3mm}
 {\large European Union, Spain, the Netherlands and the United Kingdom\par}
 \vfill
-{\small Edition of 06.12.2026\par}
+{\small Edition of 11.12.2026\par}
 \clearpage
 \tableofcontents
 \clearpage

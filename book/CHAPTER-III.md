@@ -2,7 +2,7 @@
 
 **Decision for the reader.** Close the assessment, PIF and notification gates. **Evidence to locate.** Signed CPSR, five Article 11 components and submitted notification. **Check.** A CPNP or SCPN entry is not a safety approval.
 
-The [worked PIF](APPENDIX-PIF-MODEL.md) applies this chapter to a fictional face cream and fine fragrance. Its Annex I map makes clear which evidence is still required before either product could be placed on a market.
+The [worked PIF](APPENDIX-PIF-MODEL.md) follows a fictional face cream and pump-spray perfume through their Annex I safety reports, a fragrance change and Spanish-market lot decisions. The perfume case evaluates the fragrance dose, spray exposure and dose delivered by the pump.
 
 ## The text of the Regulation
 

@@ -22,4 +22,27 @@ The [table of contents](book/CONTENTS.md) follows Chapters I–X of Regulation (
 
 The complete manuscript contains the Introduction, [Chapters I–X](book/CONTENTS.md), eleven [European Commission topic chapters](book/CONTENTS.md#european-commission-topics), a dedicated [chapter on analytical methods](book/CHAPTER-XXII.md), a [register of cosmetics and fragrance decisions](book/CHAPTER-XXIII.md), including a [survey of national judgments in 22 jurisdictions](book/CHAPTER-XXIII.md#xxiii11-national-court-decisions-on-cosmetics), a detailed [IFRA and fragrance-allergen comparison](book/CHAPTER-XXIV.md), and the final [Bibliography](book/BIBLIOGRAPHY.md). The new practical appendices contain a [worked PIF for a fictional face cream and perfume](book/APPENDIX-PIF-MODEL.md), a [market and date matrix](book/APPENDIX-MARKET-MATRIX.md), an [analytical method atlas](book/APPENDIX-ANALYTICAL-ATLAS.md), [national decision cards](book/APPENDIX-CASE-DIGEST.md) and a [navigation index](book/APPENDIX-NAVIGATION-INDEX.md). The [recovered-source appendix](book/APPENDIX-RECOVERED-SOURCES.md) cites seventeen PDFs and two historical Commission originals added on 06.12.2026. It reproduces Articles 1–40 and Annex I from the English consolidation of 18.05.2026. The complete legal annexes are in the archived publisher editions. The [paginated PDF](output/pdf/Smart-Control-of-Cosmetics.pdf) presents the legal text in blue italics and links each bibliography entry back to the pages that cite it. The [Commission-document appendix](book/APPENDIX-COMMISSION-DOCUMENTS.md) reproduces the seven informative documents listed by the Commission. The [LaTeX source](book/Smart-Control-of-Cosmetics.tex) uses the original facsimile files in the repository to reproduce the documentary appendix. [Annexes II–X](book/APPENDIX-COMPACT-ANNEXES.md) appear after the chapters; Annex I appears in Chapter III.
 
-To regenerate the LaTeX source, PDF and cited-page links after a manuscript edit, run `python3 book/build_book.py` with XeLaTeX and `latexmk` installed.
+## Rebuild and reproduce
+
+The build requires Python 3, XeLaTeX, `latexmk`, the LaTeX packages declared in the TeX source, and Arial Narrow available to XeLaTeX. The document uses the Libertinus LaTeX package. The repository includes the generated annex TeX, the source text used to regenerate it, and the Commission facsimiles referenced by the book. Keep the `book/` and `laws/` directory layout so the relative paths resolve.
+
+To regenerate the LaTeX source, PDF and bibliography page links after a manuscript edit, run the following from the repository root.
+
+```sh
+python3 book/build_book.py
+```
+
+To compile the supplied TeX directly from the repository root, run the following.
+
+```sh
+cd book
+latexmk -xelatex -interaction=nonstopmode -halt-on-error Smart-Control-of-Cosmetics.tex
+```
+
+The three calculation scripts reproduce the F-01 and P-01 examples and their analytical reports. Keep them together in `book/` and run the following from the repository root.
+
+```sh
+python3 book/pif-f01-calculations.py
+python3 book/pif-p01-calculations.py
+python3 book/analytical-atlas-calculations.py
+```
