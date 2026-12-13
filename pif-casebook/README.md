@@ -7,6 +7,7 @@ Libro independiente con los expedientes de la crema facial F-01 y el perfume hid
 - `PIF_Casebook_F01_P01_v2.pdf` contiene el libro.
 - `PIF_Casebook_F01_P01_v2.tex` es el fuente TeX autónomo.
 - `PIF_Casebook_F01_P01_v2.txt` contiene el mismo código que el archivo TeX.
+- [ZIP completo](PIF_Casebook_F01_P01_v2.zip) incluye los 26 PDF originales en `supplier-documents/`, con los nombres del registro.
 - `download-supplier-documents.py` descarga las fichas, declaraciones y certificados directamente de sus fuentes públicas. Usa los códigos que aparecen en el libro y comprueba los SHA-256 del registro.
 - `document-register.tsv` relaciona cada código con su PDF, número de páginas, SHA-256 y enlace público.
 - `book/` contiene los cuatro scripts de cálculo y los textos de los dos capítulos de documentación comercial. Los casos se compilan directamente desde el TeX.
@@ -28,7 +29,7 @@ python3 book/analytical-atlas-calculations.py
 python3 book/supplier-allergen-calculations.py
 ```
 
-## Documentos de proveedores
+## Volver a descargar los documentos de proveedores
 
 ```sh
 python3 download-supplier-documents.py
