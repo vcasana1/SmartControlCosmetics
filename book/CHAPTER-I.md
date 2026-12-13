@@ -136,7 +136,7 @@ For ingredient screening, the preamble to Annexes II–VI defines product types 
 >
 > (k) ‘Professional use’ means the application and use of cosmetic products by persons in the exercise of their professional activity.
 
-For example, Annex III entry 380 distinguishes fragrance products in spray and non-spray formats, deodorants, make-up, other leave-on products and rinse-off products. The entry gives a maximum concentration for acetylated vetiver oil for each class. Other entries use a leave-on or rinse-off distinction for an ingredient declaration. Chapter IV explains how to check limits and their transitional provisions. Chapter VI explains how those findings affect the label. For Great Britain use the corresponding GB annex entry and its own conditions [[1]](BIBLIOGRAPHY.md#ref-1) [[6]](BIBLIOGRAPHY.md#ref-6) [[7]](BIBLIOGRAPHY.md#ref-7) [[19]](BIBLIOGRAPHY.md#ref-19).
+For example, Annex III entry 382 distinguishes fragrance products in spray and non-spray formats, deodorants, make-up, other leave-on products and rinse-off products. The entry gives a maximum concentration for acetylated vetiver oil for each class. Other entries use a leave-on or rinse-off distinction for an ingredient declaration. Chapter IV explains how to check limits and their transitional provisions. Chapter VI explains how those findings affect the label. For Great Britain use the corresponding GB annex entry and its own conditions [[1]](BIBLIOGRAPHY.md#ref-1) [[6]](BIBLIOGRAPHY.md#ref-6) [[7]](BIBLIOGRAPHY.md#ref-7) [[19]](BIBLIOGRAPHY.md#ref-19).
 
 ### Toxicological assessment by exposure
 
