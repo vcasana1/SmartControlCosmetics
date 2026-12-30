@@ -292,7 +292,7 @@ Article 3 of the *Warenwetbesluit cosmetische producten 2011* permits the PIF re
 
 Use the Great Britain version of Regulation (EC) No 1223/2009 for England, Scotland and Wales. Its Article 10 addresses qualifications and, for the relevant alternative routes, recognition by the Secretary of State. Article 11 requires an English PIF available at the address notified under Article 13 as the address where the file is accessible. Article 12 refers to designated standards. For the specified non-clinical studies, Article 10(3) refers to the Good Laboratory Practice Regulations 1999 or equivalent international standards recognised by the Secretary of State [[3]](BIBLIOGRAPHY.md#ref-3) [[6]](BIBLIOGRAPHY.md#ref-6).
 
-Before placing the cosmetic on the GB market, the RP transmits the required information to the Secretary of State using the Submit Cosmetic Product Notifications service (SCPN). Record the category and product name, RP name and PIF access address, natural person to contact in an emergency, formula information for medical treatment and applicable nano and CMR details. Submit the original label and, where reasonably legible, a corresponding packaging photo at placement. Under Article 13(11), provide an electronic update without delay when information already provided changes. When GB Article 16 applies, submit the nanomaterial information electronically at least six months before placement.  Article 16(1) excludes nanomaterials used as colorants, UV filters or preservatives regulated under Article 14 [[3]](BIBLIOGRAPHY.md#ref-3) [[6]](BIBLIOGRAPHY.md#ref-6) [[23]](BIBLIOGRAPHY.md#ref-23).
+Before placing the cosmetic on the GB market, the RP transmits the required information to the Secretary of State using the Submit Cosmetic Product Notifications service (SCPN). Record the category and product name, RP name and PIF access address, natural person to contact in an emergency, formula information for medical treatment and applicable nano and CMR details. Submit the original label and, where reasonably legible, a corresponding packaging photo at placement. Under Article 13(11), provide an electronic update without delay when information already provided changes. When GB Article 16 applies, submit the nanomaterial information electronically at least six months before placement. GB Article 16(1) excludes nanomaterials used as colorants, UV filters or preservatives regulated under Article 14 [[3]](BIBLIOGRAPHY.md#ref-3) [[6]](BIBLIOGRAPHY.md#ref-6) [[23]](BIBLIOGRAPHY.md#ref-23).
 
 ### Northern Ireland
 
@@ -308,7 +308,7 @@ Before release of the changed product, match the signed safety conclusion to the
 
 ## Annex I · Reproduced legal text
 
-The following is Annex I to the same consolidation. This is the legal specification for the CPSR [[1]](BIBLIOGRAPHY.md#ref-1).
+The blue text gives Annex I to Regulation (EC) No 1223/2009. Regulation (EU) 2026/2655 leaves it unchanged. It is the legal specification for the CPSR [[1]](BIBLIOGRAPHY.md#ref-1) [[7]](BIBLIOGRAPHY.md#ref-7).
 
 > **ANNEX I**
 >

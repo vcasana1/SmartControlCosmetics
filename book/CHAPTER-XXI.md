@@ -14,7 +14,7 @@ The Cosmetics Regulation sets time limits for several SCCS opinions. Note the ap
 | Article 15(5), CMR constituent of a substance extracted from plants | 12 months from receipt of the Commission's request | Extension by six months if additional evidence is required, and an opinion within six months of additional data |
 | Article 16(4), safety of a nanomaterial | Six months from the Commission's request | Final opinion within six months of additional data |
 
-Article 15(1) and (2) set no separate period for the opinion. They set the 15-month limit for the annex measure and, for categories 1A and 1B, its possible extension by 12 months. [[1]](BIBLIOGRAPHY.md#ref-1) [[7]](BIBLIOGRAPHY.md#ref-7)
+Article 15(1) and (2) set no separate period for the opinion. They set the 15-month limit for the annex measure and its possible extension by 12 months. [[1]](BIBLIOGRAPHY.md#ref-1) [[7]](BIBLIOGRAPHY.md#ref-7)
 
 Annex I Part A brings together formulation, stability and physical characteristics, microbiological quality, impurities and packaging, normal and reasonably foreseeable use, exposures, toxicological profiles, adverse effects and other relevant information. Part B contains the assessor's conclusion, necessary warnings and instructions, reasoning and credentials. Tie literature and test reports to the identity, grade, formulation, population and exposure route they actually address. Keep a record of any read-across or other extrapolation and the effect of uncertainty on the conclusion. [[1]](BIBLIOGRAPHY.md#ref-1) [[2]](BIBLIOGRAPHY.md#ref-2) [[21]](BIBLIOGRAPHY.md#ref-21)
 

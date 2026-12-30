@@ -168,7 +168,7 @@ Article 37 requires effective, proportionate and dissuasive penalties. National 
 
 The Regulation was published on **22.12.2009**, entered into force on **11.01.2010** and applies generally from **11.07.2013**. Article 38 repeals Directive 76/768/EEC and provides that references to it “shall be understood as references to this Regulation”. The derogations in Article 39 and the dates in Article 40(2) have run their course and give no route for a product placed today. The provisions added by Regulation (EU) 2026/2655 have their own dates, listed in Section IV.7. The ten-year retention period for the PIF of a cosmetic product comes from Article 11(1) [[1]](BIBLIOGRAPHY.md#ref-1) [[7]](BIBLIOGRAPHY.md#ref-7).
 
-Annexes IX and X belong to the same final provisions. Annex X is the correlation table for reading a reference to the Directive as a reference to the Regulation. The opening bracket in the English text of Article 40(1) appears in the *Official Journal* and is retained in the reproduction [[1]](BIBLIOGRAPHY.md#ref-1).
+Annexes IX and X belong to the same final provisions. Annex X is the correlation table for reading a reference to the Directive as a reference to the Regulation. Both annexes mention Article 33, in the headings of Annex IX and in one row of Annex X. Regulation (EU) 2026/2655 deletes that article and leaves the two annexes unchanged. The opening bracket in the English text of Article 40(1) appears in the *Official Journal* and is retained in the reproduction [[1]](BIBLIOGRAPHY.md#ref-1) [[7]](BIBLIOGRAPHY.md#ref-7).
 
 ## X.7. Use the annexes and close the PIF review
 

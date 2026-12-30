@@ -1,10 +1,10 @@
-# Coverage as of 6 December 2026
+# Coverage as of 30 December 2026
 
 This opening collection contains publisher copies of the core cosmetic instruments and a first set of related legislation. The [index](INDEX.tsv) lists the files actually archived. The [regulator and standards references](REFERENCES.md) identify live registers and additional guidance.
 
 | Area | First collection | Work remaining for the book |
 | --- | --- | --- |
-| Cosmetics and PIF | EU base regulation, consolidated text, amending acts, common claims criteria, ingredient glossaries, safety-report and nanomaterial guidance, CPNP and SCPN manuals, Article 10 and Article 18 judgments, test-methods legislation and the signed Omnibus VI dossier, and national cosmetics instruments | Complete a provision-by-provision comparison of the five legal settings, including PIF language, enforcement and commencement dates |
+| Cosmetics and PIF | EU base regulation, consolidated text of 18.05.2026, amending acts including Regulation (EU) 2026/2655, common claims criteria, safety-report and nanomaterial guidance, CPNP and SCPN manuals, Article 10 and Article 18 judgments, test-methods legislation, the legislative dossier of Regulation (EU) 2026/2655, and national cosmetics instruments | Complete a provision-by-provision comparison of the five legal settings, including PIF language, enforcement and commencement dates |
 | Ingredients and chemicals | EU and GB REACH and CLP, selected sector-specific restrictions, EU CLP amendments, fragrance allergens, microplastics and several GB ingredient transition instruments | Reconcile current and future versions of the ingredient annexes, ECHA restrictions and GB mandatory classifications against each product's ingredients, presentation and supply chain |
 | Consumer protection and claims | EU consumer directives, Spanish consumer and advertising laws, Dutch civil and enforcement law, UK consumer and marketing legislation | Check national transposition, case law, advertising codes and rules triggered by environmental, medical or other specific claims |
 | Packaging and surveillance | EU and national measures on packaging, aerosols, market surveillance, general safety and recalls | Check individual provisions against product, packaging, sales channel and market, and add applicable implementing measures |
@@ -22,7 +22,7 @@ Official Journal texts and as-made UK instruments record publication. Consolidat
 
 For Commission Implementing Decision 2013/674/EU, the sole language expression in the Publications Office record for consolidation CELEX 02013D0674-20131126 is Swedish. The English, Spanish and Dutch collections carry their respective Official Journal editions. [Publications Office consolidation metadata](https://publications.europa.eu/resource/cellar/c4084f81-fd50-11e8-a96d-01aa75ed71a1/rdf/object/full)
 
-The Omnibus VI dossier includes the adopted text before Official Journal publication, the Council vote and the European Parliament procedure record. The Symrise and Cruelty Free Europe docket files contain full English judgments and orders and the corresponding Official Journal notices in Spanish and Dutch.
+Regulation (EU) 2026/2655 was published on 29.12.2026 and applies to cosmetics from 18.01.2027, with Article 19(7) from 19.01.2028. The archive holds its [English text](eu/en/cosmetics/amendments/32026R2655.txt), the adopted text, the Council vote and the European Parliament procedure record. The consolidation of 18.05.2026 does not include these amendments. The book prints the articles as amended. The Symrise and Cruelty Free Europe docket files contain full English judgments and orders and the corresponding Official Journal notices in Spanish and Dutch.
 
 The Chapters VI–VIII update adds the cosmetic labelling judgment in Case C-667/19, the Commission report on cosmetics claims, cosmetovigilance documents, the Safety Gate delegated regulation and its Dutch corrigendum, the EU recall notice template, and national material on claims and market surveillance.
 

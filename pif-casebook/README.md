@@ -4,10 +4,10 @@ Libro independiente con los expedientes de la crema facial F-01 y el perfume hid
 
 ## Archivos
 
-- `PIF_Casebook_F01_P01_v5.pdf` contiene el libro.
-- `PIF_Casebook_F01_P01_v5.tex` es el fuente TeX autónomo.
-- `PIF_Casebook_F01_P01_v5.txt` contiene el mismo código que el archivo TeX.
-- [ZIP completo](PIF_Casebook_F01_P01_v5.zip) incluye los 26 PDF originales en `supplier-documents/`, con los nombres del registro.
+- `PIF_Casebook_F01_P01_v6.pdf` contiene el libro.
+- `PIF_Casebook_F01_P01_v6.tex` es el fuente TeX autónomo.
+- `PIF_Casebook_F01_P01_v6.txt` contiene el mismo código que el archivo TeX.
+- [ZIP completo](PIF_Casebook_F01_P01_v6.zip) incluye los 26 PDF originales en `supplier-documents/`, con los nombres del registro.
 - `download-supplier-documents.py` descarga las fichas, declaraciones y certificados directamente de sus fuentes públicas. Usa los códigos que aparecen en el libro y comprueba los SHA-256 del registro.
 - `document-register.tsv` relaciona cada código con su PDF, número de páginas, SHA-256 y enlace público.
 - `book/` contiene los cuatro scripts de cálculo y los textos de los dos capítulos de documentación comercial. Los casos se compilan directamente desde el TeX.
@@ -17,7 +17,7 @@ Libro independiente con los expedientes de la crema facial F-01 y el perfume hid
 Desde la carpeta del libro, con XeLaTeX y latexmk en una distribución TeX Live o MacTeX. El fuente usa los paquetes libertinus, geometry, microtype, enumitem, array, longtable, needspace, fancyhdr, titlesec, xcolor, hyperref y bookmark. La compilación es local y no necesita descargar de nuevo las fichas.
 
 ```sh
-latexmk -xelatex -interaction=nonstopmode -halt-on-error PIF_Casebook_F01_P01_v5.tex
+latexmk -xelatex -interaction=nonstopmode -halt-on-error PIF_Casebook_F01_P01_v6.tex
 ```
 
 Los scripts funcionan con la biblioteca estándar de Python 3.

@@ -118,6 +118,22 @@ Court of Justice, judgment of 13.10.2022, ECLI:EU:C:2022:781.
 
 ## XXIII.3. Decisions under the former Cosmetics Directive
 
+These decisions interpret Directive 76/768/EEC or measures adopted under it. Article 38 repeals the Directive. For a product sold today, apply the provision of the Regulation shown in the table. The table follows the subject of each decision and is an editorial aid. The article numbers in the summaries are those of the Directive at the time. In C-150/88, for example, Article 6(2) is the rule on claims that now stands in Article 20(1) [[1]](BIBLIOGRAPHY.md#ref-1) [[9]](BIBLIOGRAPHY.md#ref-9).
+
+| Subject | Decisions | Provision to apply |
+| --- | --- | --- |
+| Transposition into national law | 94/81 | None. The Regulation applies directly |
+| Procedure for amending the annexes | 352/87, C-212/91 | Articles 31 and 32 |
+| Cosmetic or medicinal product | C-369/88, C-60/89, C-112/89 | Article 2(1)(a) |
+| Name on the label and substances named in advertising | C-150/88 | Articles 19(1)(a) and 20(1) |
+| Warnings on the pack | C-169/99 | Article 19(1)(d), (2) and (5) |
+| Naming of perfumes on the label | C-365/00 | Article 19(1)(g) |
+| Claims and product names | C-315/92, C-77/97, C-220/98, C-99/01 | Article 20 and Regulation (EU) No 655/2013 |
+| Product file and information for authorities | C-29/90, C-246/91 | Articles 11 and 13 |
+| Information for medical treatment | C-257/06 | Article 13(1) and (6) |
+| Furocoumarins | T-199/96, C-352/98 P | Annex II, entry 358 |
+| Animal testing | T-196/03, C-113/05 P, C-244/03 | Article 18 |
+
 ### 94/81 · Commission v Italy
 
 Court of Justice, judgment of 02.03.1982, ECLI:EU:C:1982:74.
