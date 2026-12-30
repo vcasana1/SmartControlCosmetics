@@ -26,6 +26,7 @@ CITATION_KEYS = [
     'Spain2018',
     'Netherlands2011',
     'GreatBritain2026',
+    'CouncilParliament2026OmnibusVI',
     'EuropeanCommission2023Fragrance',
     'EuropeanCommission2013Claims',
     'EuropeanParliamentCouncil2005',
@@ -77,15 +78,16 @@ CITATION_KEYS = [
     'WorkingGroupCosmeticClaims2017',
     'EuropeanFederationCosmeticIngredients2016',
     'EuropeanCommission2024CPNPArticle16',
-    'EuropeanParliamentCouncil2002FoodLaw',
+    'UKGovernment2025EM531',
     'EuropeanCommission2025CMR',
     'EuropeanCommission2026CMR',
     'EuropeanCommission2024Nanomaterials',
     'EuropeanCommission2023Microparticles',
+    'AEMPS2026Note23',
     'UnitedKingdom2026SI23',
     'UnitedKingdom2026SI109',
     'UnitedKingdomMicrobeads',
-    'CouncilParliament2026OmnibusVI',
+    'CouncilDraftAnnexes2026',
     'IFRACodeAndCertificate',
     'IFRAHistoricalArchive',
     'IFRA2023Notification',
@@ -99,7 +101,6 @@ CITATION_KEYS = [
     'EuropeanCommission2023CrueltyFree',
     'EuropeanCommission2026Roadmap',
     'HomeOffice2026ScientificProcedures',
-    'EuropeanCommission2025IngredientGlossary',
     'AM2020CosmeticsLabelling',
     'EuropeanCommission2016ProductClaims',
     'EuropeanCommission2006Sunscreen',
@@ -125,7 +126,6 @@ CITATION_KEYS = [
     'UnitedKingdom2021DesignatedCosmeticsStandards',
     'Spain2015CosmeticsPenalties',
     'NetherlandsCosmeticsFines',
-    'Council1976CosmeticsDirective',
     'CommissionTopicTopics',
     'CommissionTopicOverviewguides',
     'CommissionTopicEndocrine',
@@ -135,16 +135,15 @@ CITATION_KEYS = [
     'CommissionTopicReg1176',
     'CommissionTopicHair',
     'CommissionTopicHairhistory',
-    'CommissionTopicHairacts',
     'CommissionTopicSunscreen',
     'CommissionTopicSunbackground',
     'CommissionTopicSuniso',
     'CommissionTopicNano',
-    'CommissionTopicNanodocs',
     'CommissionTopicNanoreport',
+    'CommissionTopicNanodocs',
     'CommissionTopicCmr',
-    'CommissionTopicCmrguides',
     'CommissionTopicEchaCLH',
+    'CommissionTopicCmrguides',
     'CommissionTopicTpoqa',
     'CommissionTopicFragrance',
     'CommissionTopicBorderline',
@@ -178,12 +177,13 @@ CITATION_KEYS = [
     'AnalyticalSecond',
     'SCCSDHHB2025',
     'AnalyticalFirst',
-    'AnalyticalFirstamend',
     'AnalyticalThird',
     'AnalyticalFourth',
     'AnalyticalFifth',
     'AnalyticalSixth',
     'AnalyticalSeventh',
+    'AnalyticalFirstamend',
+    'Council1976CosmeticsDirective',
     'EURlexCosmeticRegulationRelations',
     'EURlexCosmeticDirectiveRelations',
     'EchaAppealsRegistry',
@@ -348,24 +348,15 @@ CITATION_KEYS = [
     'CyWellaReport',
     'CyWella',
     'GrAxe',
+    'SCCS2016Phenoxyethanol',
+    'SCCS2023BenzylSalicylate',
     'EuropeanCommissionNaturalOrganic2012',
-    'EuropeanCommissionToothWhitening2011',
-    'EuropeanCommissionFragranceConsultation2014',
     'ICCRPreservativesFAQ2016',
-    'EuropeanCommissionProfessionalUse2005',
-    'EuropeanCommissionPeriodAfterOpening2004',
-    'ECRestrictedHairDyes2017',
-    'ECBannedHairDyes2012',
-    'ECHairDyesGuidance2007',
     'ECHairDyesStrategy2003',
     'ECSunscreenConsultation2006',
-    'ECNanomaterialNotificationQA',
     'ECNanomaterialCatalogueV2',
     'ECNanomaterialCatalogueNote',
-    'ECNanomaterialCatalogueV1',
-    'ECCMRPracticalGuidelines',
     'ECCMROverallExposure',
-    'ECCosmeticMedicinalDemarcation',
     'ECLeaveOnHandGels2020',
     'ECPreservativesInfographicEN',
     'ECPreservativesInfographicES',
@@ -400,7 +391,7 @@ PREAMBLE = r'''
 \usepackage{zref-user,zref-abspage}
 \usepackage{pdfpages}
 \usepackage{fontspec}
-\newfontfamily\annexfont{Arial Narrow}
+\IfFontExistsTF{Arial Narrow}{\newfontfamily\annexfont{Arial Narrow}}{\newfontfamily\annexfont{Liberation Sans Narrow}}
 \usepackage[pagebackref,hypertexnames=true]{hyperref}
 \definecolor{ink}{HTML}{243041}
 \definecolor{lawblue}{HTML}{214878}
@@ -429,7 +420,7 @@ PREAMBLE = r'''
   {\PackageError{SmartControlCosmetics}{Cannot set chapter spacing in the contents}{}}
 \makeatother
 \setlist{itemsep=3pt,topsep=4pt,leftmargin=*}
-\setlength{\emergencystretch}{1.5em}
+\setlength{\emergencystretch}{4em}
 \fancypagestyle{running}{%
   \fancyhf{}
   \fancyhead[L]{\small\scshape Smart Control of Cosmetics}
@@ -460,7 +451,9 @@ PREAMBLE = r'''
 \vspace{3mm}
 {\large European Union, Spain, the Netherlands and the United Kingdom\par}
 \vfill
-{\small Edition of 13.12.2026\par}
+{\small EU law as applicable from 18.01.2027, including Regulation (EU) 2026/2655\par}
+\vspace{1mm}
+{\small Edition of 30.12.2026\par}
 \clearpage
 \tableofcontents
 \clearpage
@@ -620,6 +613,13 @@ def markdown_table(block, source):
         proportions = (.26, .31, .36)
     elif source.name == 'APPENDIX-RECOVERED-SOURCES.md' and columns == 3:
         proportions = (.26, .29, .38)
+    proportions = {
+        'Point': (.07, .47, .39),
+        'Derogation request under Article 15(6)': (.36, .13, .19, .25),
+        'Provision of Regulation (EC) No 1223/2009': (.24, .39, .14, .16),
+        'Article 19(1), first subparagraph': (.30, .16, .47),
+        'Source of the classified substance': (.27, .33, .33),
+    }.get(rows[0][0], proportions)
     spec = '@{}' + ''.join(
         rf'>{{\raggedright\arraybackslash}}p{{{width:.2f}\linewidth}}'
         for width in proportions) + '@{}'

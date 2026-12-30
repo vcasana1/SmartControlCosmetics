@@ -6,13 +6,13 @@ The [national decision cards](APPENDIX-CASE-DIGEST.md) give a uniform quick view
 
 ## XXIII.1. Scope and sources
 
-The register covers decisions available by 29.11.2026 from the Court of Justice of the European Union and the European Chemicals Agency. Sections XXIII.7–XXIII.10 add a company search with national courts, competition authorities, the UK Advertising Standards Authority, EUIPO and the European Patent Office. Section XXIII.11 surveys domestic court decisions in 22 jurisdictions as checked on 30.11.2026. It includes the Court of Justice and the General Court, formerly the Court of First Instance. It uses the document relationships maintained by the EU Publications Office in CELLAR for Regulation (EC) No 1223/2009 and Directive 76/768/EEC, and supplementary searches in EUR-Lex, CURIA and ECHA. The search followed linked appeals and interim orders and used the case number, ingredient, product and relevant provision to recover decisions. Full-text searches also covered cosmetics terms in English, Spanish, Dutch, French and Italian, including historical spelling variants, and followed substance names, EC identifiers and dockets to the published decisions. The archived document and the publisher's record are linked where available. [[1]](BIBLIOGRAPHY.md#ref-1) [[106]](BIBLIOGRAPHY.md#ref-106) [[165]](BIBLIOGRAPHY.md#ref-165) [[166]](BIBLIOGRAPHY.md#ref-166) [[167]](BIBLIOGRAPHY.md#ref-167) [[168]](BIBLIOGRAPHY.md#ref-168)
+The register covers decisions available by 29.11.2026 from the Court of Justice of the European Union and the European Chemicals Agency. Sections XXIII.7–XXIII.10 add a company search with national courts, competition authorities, the UK Advertising Standards Authority, EUIPO and the European Patent Office. Section XXIII.11 surveys domestic court decisions in 22 jurisdictions as checked on 30.11.2026. The EU register includes the Court of Justice and the General Court, formerly the Court of First Instance. It uses the document relationships maintained by the EU Publications Office in CELLAR for Regulation (EC) No 1223/2009 and Directive 76/768/EEC, and supplementary searches in EUR-Lex, CURIA and ECHA. The search followed linked appeals and interim orders and used the case number, ingredient, product and relevant provision to recover decisions. Full-text searches also covered cosmetics terms in English, Spanish, Dutch, French and Italian, including historical spelling variants, and followed substance names, EC identifiers and dockets to the published decisions. The archived document and the publisher's record are linked where available. [[1]](BIBLIOGRAPHY.md#ref-1) [[164]](BIBLIOGRAPHY.md#ref-164) [[165]](BIBLIOGRAPHY.md#ref-165) [[166]](BIBLIOGRAPHY.md#ref-166) [[167]](BIBLIOGRAPHY.md#ref-167) [[168]](BIBLIOGRAPHY.md#ref-168)
 
 The court register covers the cases indexed as interpreting or finding an infringement of either cosmetics act. It also covers linked cases on borderline status, testing, claims, labelling, trade and other rules that determined an issue specific to cosmetics or a cosmetic ingredient. It omits routine trade mark registration or opposition disputes in which cosmetics appeared only as goods in a class, and decisions that merely cite the legislation by analogy for an unrelated product. A downloaded file is labelled as an extract when only an official operative extract was located. Full texts are linked in the available publication language.
 
 The ECHA register covers the published decisions identified in which cosmetic use was material and follows the underlying agency decisions where they can be identified. ECHA's chemical evaluation database is searchable by substance and regulatory process. The public data lack a comprehensive cosmetics-use filter for all registrations and decisions, and individual public appeal records can identify underlying acts that are absent from the appeal record’s list of downloads. The entries identify the public text consulted for each act. The coverage of initial evaluation decisions and procedural orders is limited to the published records identified in the search. [[167]](BIBLIOGRAPHY.md#ref-167) [[168]](BIBLIOGRAPHY.md#ref-168)
 
-For a PIF, cite the legal provision interpreted, the decision and the relevant paragraph or operative point. A reference to an old directive should identify the version in issue and the current rule. The sectoral provisions governing placing on the EU market, the medicinal-product classification, national enforcement and the REACH duties of the registrant each require their own assessment. [[1]](BIBLIOGRAPHY.md#ref-1) [[25]](BIBLIOGRAPHY.md#ref-25) [[55]](BIBLIOGRAPHY.md#ref-55)
+For a PIF, cite the legal provision interpreted, the decision and the relevant paragraph or operative point. Where the judgment interprets a directive, cite the corresponding article of the Regulation as the rule to apply. The sectoral provisions governing placing on the EU market, the medicinal-product classification, national enforcement and the REACH duties of the registrant each require their own assessment. [[1]](BIBLIOGRAPHY.md#ref-1) [[12]](BIBLIOGRAPHY.md#ref-12)
 
 ## XXIII.2. Product scope, safety assessment, labelling and claims
 
@@ -24,7 +24,7 @@ Court of Justice, judgment of 03.09.2015, ECLI:EU:C:2015:540.
 
 **Decision.** The lenses fall outside Regulation (EC) No 1223/2009. The wording on the label cannot bring an article outside the definition into the regulatory scope.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62014CJ0321) · [Download full decision (English, XHTML)](../laws/eu/en/classification-boundaries/case-law/62014CJ0321.xhtml) [[17]](BIBLIOGRAPHY.md#ref-17)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62014CJ0321) · [Download full decision (English, XHTML)](../laws/eu/en/classification-boundaries/case-law/62014CJ0321.xhtml) [[18]](BIBLIOGRAPHY.md#ref-18)
 
 ### C-13/17 · FEBEA v French ministers
 
@@ -34,7 +34,7 @@ Court of Justice, judgment of 12.04.2018, ECLI:EU:C:2018:246.
 
 **Decision.** Article 10(2) permits recognition of equivalent courses delivered in the EU as well as outside it. Member States may identify similar disciplines and qualification levels consistent with the Regulation’s safety objectives.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62017CJ0013) · [Download full decision (English, XHTML)](../laws/eu/en/classification-boundaries/case-law/62017CJ0013.xhtml) [[49]](BIBLIOGRAPHY.md#ref-49)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62017CJ0013) · [Download full decision (English, XHTML)](../laws/eu/en/classification-boundaries/case-law/62017CJ0013.xhtml) [[50]](BIBLIOGRAPHY.md#ref-50)
 
 ### C-667/19 · A.M. v E.M.
 
@@ -44,7 +44,7 @@ Court of Justice, judgment of 17.12.2020, ECLI:EU:C:2020:1039.
 
 **Decision.** The function must communicate what a product is used for and how to use it safely. A separate company catalogue covering several products does not qualify as the enclosed or attached medium allowed under Article 19(2) for the particulars covered by that exception.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62019CJ0667) · [Download full decision (English, XHTML)](../laws/eu/en/classification-boundaries/case-law/62019CJ0667.xhtml) [[81]](BIBLIOGRAPHY.md#ref-81)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62019CJ0667) · [Download full decision (English, XHTML)](../laws/eu/en/classification-boundaries/case-law/62019CJ0667.xhtml) [[82]](BIBLIOGRAPHY.md#ref-82)
 
 ### C-4/21 · FEBEA v ANSM
 
@@ -84,7 +84,7 @@ Court of Justice, judgment of 21.09.2016, ECLI:EU:C:2016:703.
 
 **Decision.** Article 18(1)(b) may prohibit EU marketing if the results are used to prove the cosmetic’s safety for placing it on the EU market. The location of the testing and the original foreign-market purpose do not by themselves determine the outcome.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62014CJ0592) · [Download full decision (English, XHTML)](../laws/eu/en/classification-boundaries/case-law/62014CJ0592.xhtml) [[56]](BIBLIOGRAPHY.md#ref-56)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62014CJ0592) · [Download full decision (English, XHTML)](../laws/eu/en/classification-boundaries/case-law/62014CJ0592.xhtml) [[57]](BIBLIOGRAPHY.md#ref-57)
 
 ### C-122/21 · Get Fresh Cosmetics
 
@@ -94,7 +94,7 @@ Court of Justice, judgment of 02.06.2022, ECLI:EU:C:2022:421.
 
 **Decision.** Directive 87/357/EEC required a product-specific assessment of foreseeable confusion, ingestion and harm, with particular attention to children. Authorities did not have to prove that harm would materialise by objective and substantiated data. The Directive was later repealed by Regulation (EU) 2023/988.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62021CJ0122) · [Download full decision (English, XHTML)](../laws/eu/en/classification-boundaries/case-law/62021CJ0122.xhtml) [[43]](BIBLIOGRAPHY.md#ref-43)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62021CJ0122) · [Download full decision (English, XHTML)](../laws/eu/en/classification-boundaries/case-law/62021CJ0122.xhtml) [[44]](BIBLIOGRAPHY.md#ref-44)
 
 ### C-308/11 · Kreussler v Sunstar Deutschland
 
@@ -104,7 +104,7 @@ Court of Justice, judgment of 06.09.2012, ECLI:EU:C:2012:548.
 
 **Decision.** The authority may consider the cosmetics–medicines demarcation guidance when assessing pharmacological action. Interaction with a cellular constituent present in the body, such as a microorganism, may suffice for that element of the test.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62011CJ0308) · [Download full decision (English, XHTML)](../laws/eu/en/classification-boundaries/case-law/62011CJ0308.xhtml) [[28]](BIBLIOGRAPHY.md#ref-28)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62011CJ0308) · [Download full decision (English, XHTML)](../laws/eu/en/classification-boundaries/case-law/62011CJ0308.xhtml) [[29]](BIBLIOGRAPHY.md#ref-29)
 
 ### C-616/20 · M2Beauté Cosmetics v Germany
 
@@ -114,7 +114,7 @@ Court of Justice, judgment of 13.10.2022, ECLI:EU:C:2022:781.
 
 **Decision.** Authorities may use studies of a structural analogue when the analogy supports the inference. A product that changes appearance can be a medicinal product by function only if it has an appreciable beneficial effect on health. The Court addressed harmlessness and risks within that classification test.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62020CJ0616) · [Download full decision (English, XHTML)](../laws/eu/en/classification-boundaries/case-law/62020CJ0616.xhtml) [[27]](BIBLIOGRAPHY.md#ref-27)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62020CJ0616) · [Download full decision (English, XHTML)](../laws/eu/en/classification-boundaries/case-law/62020CJ0616.xhtml) [[28]](BIBLIOGRAPHY.md#ref-28)
 
 ## XXIII.3. Decisions under the former Cosmetics Directive
 
@@ -142,9 +142,9 @@ Court of Justice, order of 27.04.1988, ECLI:EU:C:1988:210.
 
 Court of Justice, judgment of 23.11.1989, ECLI:EU:C:1989:594.
 
-**Facts.** A dispute over Italian labels for imported cosmetics raised the harmonising effect of Article 6(1)(a) of Directive 76/768/EEC.
+**Facts.** A dispute over Italian labels for imported cosmetics raised the harmonising effect of Article 6(1)(a) and Article 6(2) of Directive 76/768/EEC.
 
-**Decision.** The Directive precluded national disclosure of the quality and quantity of substances named in cosmetic advertising or packaging. It also precluded requiring a domestic importer or marketer on the label where the required details of the Community-established manufacturer or marketer were already given.
+**Decision.** Article 6(2) precluded national rules requiring disclosure of the quality and quantity of substances named in cosmetic advertising or packaging. Article 6(1)(a) precluded requiring a domestic importer or marketer on the label where the required details of the Community-established manufacturer or marketer were already given.
 
 [Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61988CJ0150) · [Download full decision (English, PDF)](../laws/eu/en/cosmetics/decisions/court/61988CJ0150.pdf) [[174]](BIBLIOGRAPHY.md#ref-174)
 
@@ -204,7 +204,7 @@ Court of Justice, judgment of 05.05.1993, ECLI:EU:C:1993:174.
 
 **Facts.** France required a cosmetic product file to be drawn up, lodged and kept up to date beyond the framework then prescribed by the Cosmetics Directive.
 
-**Decision.** The Court declared a failure to fulfil obligations under Directive 76/768/EEC. The judgment concerns the old framework. Article 11 of Regulation (EC) No 1223/2009 now expressly requires the PIF.
+**Decision.** The Court declared a failure to fulfil obligations under Directive 76/768/EEC. For the PIF, apply Article 11 of Regulation (EC) No 1223/2009.
 
 [Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61991CJ0246) · [Download full decision (English, HTML)](../laws/eu/en/cosmetics/decisions/court/61991CJ0246.html) [[180]](BIBLIOGRAPHY.md#ref-180)
 
@@ -448,7 +448,7 @@ General Court, judgment of 22.11.2023, ECLI:EU:T:2023:736.
 
 **Decision.** The General Court dismissed the action. Exclusive cosmetic use does not rule out REACH information requirements aimed at worker health and the environment. The Court assessed the pleaded exemptions, adaptations and scientific objections.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62020TJ0655) · [Download full decision (English, HTML)](../laws/eu/en/classification-boundaries/case-law/62020TJ0655.html) [[73]](BIBLIOGRAPHY.md#ref-73)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62020TJ0655) · [Download full decision (English, HTML)](../laws/eu/en/classification-boundaries/case-law/62020TJ0655.html) [[75]](BIBLIOGRAPHY.md#ref-75)
 
 ### T-656/20 · Symrise v ECHA
 
@@ -458,7 +458,7 @@ General Court, judgment of 22.11.2023, ECLI:EU:T:2023:737.
 
 **Decision.** The General Court dismissed the action. It upheld ECHA’s approach to the interplay between the sectoral rules and REACH in the circumstances of the dossier.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62020TJ0656) · [Download full decision (English, HTML)](../laws/eu/en/classification-boundaries/case-law/62020TJ0656.html) [[74]](BIBLIOGRAPHY.md#ref-74)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62020TJ0656) · [Download full decision (English, HTML)](../laws/eu/en/classification-boundaries/case-law/62020TJ0656.html) [[76]](BIBLIOGRAPHY.md#ref-76)
 
 ### C-78/24 P · Cruelty Free Europe v ECHA
 
@@ -468,7 +468,7 @@ Court of Justice, order of 28.05.2024, ECLI:EU:C:2024:590.
 
 **Decision.** The Court refused to allow the appeal to proceed under the Article 58a screening mechanism. The order did not reopen the merits.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62024CO0078) · [Download full decision (English, HTML)](../laws/eu/en/classification-boundaries/case-law/62024CO0078.html) [[75]](BIBLIOGRAPHY.md#ref-75)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62024CO0078) · [Download full decision (English, HTML)](../laws/eu/en/classification-boundaries/case-law/62024CO0078.html) [[77]](BIBLIOGRAPHY.md#ref-77)
 
 ### C-79/24 P · Cruelty Free Europe v ECHA
 
@@ -478,7 +478,7 @@ Court of Justice, order of 28.05.2024, ECLI:EU:C:2024:430.
 
 **Decision.** The Court refused to allow the appeal to proceed under the Article 58a screening mechanism. The order did not reopen the merits.
 
-[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62024CO0079) · [Download full decision (English, HTML)](../laws/eu/en/classification-boundaries/case-law/62024CO0079.html) [[75]](BIBLIOGRAPHY.md#ref-75)
+[Official record](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62024CO0079) · [Download full decision (English, HTML)](../laws/eu/en/classification-boundaries/case-law/62024CO0079.html) [[77]](BIBLIOGRAPHY.md#ref-77)
 
 ### T-519/18 · Global Silicones Council and Others v ECHA
 
@@ -642,7 +642,7 @@ Board of Appeal, decision of 18.08.2020.
 
 **Decision.** The Board dismissed the appeal, required submission by 25.02.2024 and refused an appeal-fee refund. It addressed the substantiation of proposed adaptations and the power to request the specific fish test under the applicable conditions.
 
-[Official publication](https://echa.europa.eu/documents/10162/46612b84-29af-29ea-9192-b2506f33c8ce) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-010-2018.pdf) [[224]](BIBLIOGRAPHY.md#ref-224) [[223]](BIBLIOGRAPHY.md#ref-223)
+[Official publication](https://echa.europa.eu/documents/10162/46612b84-29af-29ea-9192-b2506f33c8ce) · [Download full decision (PDF)](../laws/eu/en/cosmetics/decisions/echa/A-010-2018.pdf) [[223]](BIBLIOGRAPHY.md#ref-223) [[224]](BIBLIOGRAPHY.md#ref-224)
 
 ### ED/61/2018 · Inclusion of D4, D5 and D6 in the Candidate List
 
@@ -666,9 +666,9 @@ Substance evaluation, decision of 30.06.2016.
 
 ### Underlying Agency decisions
 
-The Agency act preceded the appeal in each case. The cited Board and court files identify the decisions and their operative effect. The ECHA dossier-evaluation status page links non-confidential versions where published and searchable. For triclosan, the Board decision identifies the Agency act as SEV-D-2114285478-33-01/F of 19.09.2014. For BASF Personal Care and Nutrition, the reference is TPE-D-2114344602-56-01/F of 21.09.2016. For UVASORB HEB, the original decision is dated 20.12.2016. [[55]](BIBLIOGRAPHY.md#ref-55) [[168]](BIBLIOGRAPHY.md#ref-168)
+The Agency act preceded the appeal in each case. The cited Board and court files identify the decisions and their operative effect. The ECHA dossier-evaluation status page links non-confidential versions where published and searchable. For triclosan, the Board decision identifies the Agency act as SEV-D-2114285478-33-01/F of 19.09.2014. For BASF Personal Care and Nutrition, the reference is TPE-D-2114344602-56-01/F of 21.09.2016. For UVASORB HEB, the original decision is dated 20.12.2016. [[168]](BIBLIOGRAPHY.md#ref-168)
 
-The two Symrise compliance-check decisions were adopted on 13.03.2018. The references are CCH-D-2114386909-26-01/F for homosalate and CCH-D-2114387555-36-01/F for 2-ethylhexyl salicylate. The Board files describe their original demands. The agency register gives the original PDF links for [homosalate](https://echa.europa.eu/documents/10162/43096cbb-a42c-93ce-98cd-45ee3618daf5) and [2-ethylhexyl salicylate](https://echa.europa.eu/documents/10162/fea92f94-de06-c8eb-f7c3-6a80f0f4879b). The climbazole initial decision is identified in the SCCS record and in the ECHA appeal register. The archive labels separately any underlying decision for which a stand-alone file could be collected. [[73]](BIBLIOGRAPHY.md#ref-73) [[74]](BIBLIOGRAPHY.md#ref-74) [[223]](BIBLIOGRAPHY.md#ref-223) [[216]](BIBLIOGRAPHY.md#ref-216)
+The two Symrise compliance-check decisions were adopted on 13.03.2018. The references are CCH-D-2114386909-26-01/F for homosalate and CCH-D-2114387555-36-01/F for 2-ethylhexyl salicylate. The Board files describe their original demands. The agency register gives the original PDF links for [homosalate](https://echa.europa.eu/documents/10162/43096cbb-a42c-93ce-98cd-45ee3618daf5) and [2-ethylhexyl salicylate](https://echa.europa.eu/documents/10162/fea92f94-de06-c8eb-f7c3-6a80f0f4879b). The climbazole initial decision is identified in the SCCS record and in the ECHA appeal register. The archive labels separately any underlying decision for which a stand-alone file could be collected. [[75]](BIBLIOGRAPHY.md#ref-75) [[76]](BIBLIOGRAPHY.md#ref-76) [[216]](BIBLIOGRAPHY.md#ref-216) [[223]](BIBLIOGRAPHY.md#ref-223)
 
 ## XXIII.6. Distribution, trade, classification and environmental obligations
 
@@ -919,10 +919,10 @@ The following 20 groups form a search panel selected for their presence in the E
 1. **L’Oréal.** Imitation perfumes and comparative lists (C-487/07) [[237]](BIBLIOGRAPHY.md#ref-237), price coordination on luxury perfumes and cosmetics (06-D-04), hygiene products (14-D-19) and the purchase of YSL Beauté (M.5068). [[251]](BIBLIOGRAPHY.md#ref-251) [[252]](BIBLIOGRAPHY.md#ref-252) [[253]](BIBLIOGRAPHY.md#ref-253)
 2. **Unilever.** Supplier coordination in personal hygiene (14-D-19). Unilever also appears as the customer whose fragrance purchasing account featured in AT.40826 and CMA 51257. [[252]](BIBLIOGRAPHY.md#ref-252) [[254]](BIBLIOGRAPHY.md#ref-254) [[255]](BIBLIOGRAPHY.md#ref-255)
 3. **LVMH.** Dior’s perfume advertising and resale dispute (C-337/95) [[233]](BIBLIOGRAPHY.md#ref-233) and the French case on luxury perfume and cosmetics price coordination, which named several separate legal entities including Parfums Christian Dior, Guerlain and Sephora (06-D-04). [[251]](BIBLIOGRAPHY.md#ref-251)
-4. **Beiersdorf.** Personal hygiene products (14-D-19) and an Eucerin facial-serum advertising claim (ASA A25-1317807). Beiersdorf also opposed a patent on sunscreen compositions in T 0849/09. [[256]](BIBLIOGRAPHY.md#ref-256) [[252]](BIBLIOGRAPHY.md#ref-252) [[257]](BIBLIOGRAPHY.md#ref-257)
+4. **Beiersdorf.** Personal hygiene products (14-D-19) and an Eucerin facial-serum advertising claim (ASA A25-1317807). Beiersdorf also opposed a patent on sunscreen compositions in T 0849/09. [[252]](BIBLIOGRAPHY.md#ref-252) [[256]](BIBLIOGRAPHY.md#ref-256) [[257]](BIBLIOGRAPHY.md#ref-257)
 5. **Henkel.** Personal hygiene products (14-D-19) and participation as an opponent in the Takasago perfume-compound patent appeal (T 2322/15). The earlier Schwarzkopf labelling reference C-169/99 concerns mandatory warnings on hair products. [[186]](BIBLIOGRAPHY.md#ref-186) [[252]](BIBLIOGRAPHY.md#ref-252) [[258]](BIBLIOGRAPHY.md#ref-258)
 6. **Chanel.** Luxury perfume and cosmetics price coordination in France (06-D-04). [[251]](BIBLIOGRAPHY.md#ref-251)
-7. **Puig.** Carolina Herrera fine-fragrance advertising in Spain. Puig Prestige et Beauté was examined in the French luxury perfume case, where the authority found its participation unproven. [[259]](BIBLIOGRAPHY.md#ref-259) [[251]](BIBLIOGRAPHY.md#ref-251)
+7. **Puig.** Carolina Herrera fine-fragrance advertising in Spain. Puig Prestige et Beauté was examined in the French luxury perfume case, where the authority found its participation unproven. [[251]](BIBLIOGRAPHY.md#ref-251) [[259]](BIBLIOGRAPHY.md#ref-259)
 8. **L’Occitane.** Copyright and unfair-competition claims about artwork used in a cosmetic collection (Paris RG 18/13549), and protection of the reputation established through its cosmetics brand (Bordeaux RG 23/03455). [[260]](BIBLIOGRAPHY.md#ref-260) [[261]](BIBLIOGRAPHY.md#ref-261)
 9. **Clarins.** Luxury perfume price coordination. Its part of the French proceedings was decided separately in 07-D-03. [[262]](BIBLIOGRAPHY.md#ref-262)
 10. **Groupe Rocher.** A cosmetics catalogue comparing previous and current prices (C-126/91). [[263]](BIBLIOGRAPHY.md#ref-263)
@@ -932,7 +932,7 @@ The following 20 groups form a search panel selected for their presence in the E
 14. **Boots.** No7 serum advertising and sunscreen use (ASA G24-1242237) and administration of a No7 face-product promotion (ASA, 19.08.2026). [[267]](BIBLIOGRAPHY.md#ref-267) [[268]](BIBLIOGRAPHY.md#ref-268)
 15. **Coty.** Fulfilment of online orders for perfume (C-567/18), acquisition of P&G beauty businesses (M.7726) and Rimmel make-up advertising (ASA G23-1213377). [[269]](BIBLIOGRAPHY.md#ref-269) [[270]](BIBLIOGRAPHY.md#ref-270) [[271]](BIBLIOGRAPHY.md#ref-271)
 16. **The Estée Lauder Companies.** The Clinique branding dispute (C-315/92) [[181]](BIBLIOGRAPHY.md#ref-181) and ELCO’s role in the French luxury perfumery case (06-D-04). [[251]](BIBLIOGRAPHY.md#ref-251)
-17. **Procter & Gamble.** Perfume testers in the EEA (C-355/21) [[242]](BIBLIOGRAPHY.md#ref-242), the sale of its beauty businesses to Coty (M.7726), French personal hygiene products (14-D-19) and a sunscreen patent (T 0849/09). [[256]](BIBLIOGRAPHY.md#ref-256) [[270]](BIBLIOGRAPHY.md#ref-270) [[252]](BIBLIOGRAPHY.md#ref-252)
+17. **Procter & Gamble.** Perfume testers in the EEA (C-355/21) [[242]](BIBLIOGRAPHY.md#ref-242), the sale of its beauty businesses to Coty (M.7726), French personal hygiene products (14-D-19) and a sunscreen patent (T 0849/09). [[252]](BIBLIOGRAPHY.md#ref-252) [[256]](BIBLIOGRAPHY.md#ref-256) [[270]](BIBLIOGRAPHY.md#ref-270)
 18. **Johnson & Johnson.** The historical French consumer entities appear in Article 2 of 14-D-19. The search also used Kenvue and historical consumer-business names. The authority’s published findings attach to the legal entities and periods named in its decision. [[252]](BIBLIOGRAPHY.md#ref-252)
 19. **S.C. Johnson & Son.** The search used S.C. Johnson & Son, Deb, Sun Bum, COOLA and Method. Article 1 of 14-D-19 concerns the group’s household cleaning activities. The decision grants immunity for that infringement. This search identified no qualifying published ruling about an S.C. Johnson cosmetic product. [[252]](BIBLIOGRAPHY.md#ref-252)
 20. **Shiseido.** Luxury perfume and cosmetics price coordination (06-D-04) and clearance to acquire the Dolce & Gabbana fragrance, colour cosmetics and skincare business (M.8138). [[251]](BIBLIOGRAPHY.md#ref-251) [[272]](BIBLIOGRAPHY.md#ref-272)
@@ -1075,7 +1075,7 @@ European Commission, decision of 24.06.2024, C(2024) 4256 final.
 
 **Facts.** During the fragrance investigation an IFF employee intentionally deleted WhatsApp messages that inspectors could have examined. The messages were recovered during the inspection.
 
-**Decision.** The Commission fined IFF €15.9 million for an infringement of Article 23(1)(c) of Regulation (EC) No 1/2003. The finding concerns the obligation to submit to an inspection and has its own operative part.
+**Decision.** The Commission fined IFF €15.9 million for infringing Article 20(4), read in conjunction with Article 23(1)(c), of Regulation (EC) No 1/2003 by producing business records in incomplete form during the inspection. The finding concerns the obligation to submit to an inspection and has its own operative part.
 
 [Official record](https://competition-cases.ec.europa.eu/cases/AT.40882) · [Download full public non-confidential decision (English, PDF)](../laws/eu/en/cosmetics/decisions/competition/AT.40882.pdf) [[280]](BIBLIOGRAPHY.md#ref-280)
 
@@ -1229,7 +1229,7 @@ This survey covers the 22 jurisdictions named below. It was checked on 30.11.202
 
 ### Spain
 
-**Tribunal Supremo, ECLI:ES:TS:2000:3044, 11.04.2000, appeal 21/1998 · Consultation on the former cosmetics decree.** The Federación Empresarial de Farmacéuticos Españoles challenged Royal Decree 1599/1997, arguing that those supplying and preparing cosmetics through pharmacies should have been heard. The Tribunal Supremo dismissed the action and upheld the decree on the issue raised. The present Spanish sectoral framework is discussed in Chapter II. The decisions on perfume advertising and equivalence perfume disputes appear in sections XXIII.8 and XXIII.10. [Court text reproduced by vLex](https://vlex.es/vid/51958029) [[307]](BIBLIOGRAPHY.md#ref-307) [[4]](BIBLIOGRAPHY.md#ref-4)
+**Tribunal Supremo, ECLI:ES:TS:2000:3044, 11.04.2000, appeal 21/1998 · Consultation on the former cosmetics decree.** The Federación Empresarial de Farmacéuticos Españoles challenged Royal Decree 1599/1997, arguing that those supplying and preparing cosmetics through pharmacies should have been heard. The Tribunal Supremo dismissed the action and upheld the decree on the issue raised. The present Spanish sectoral framework is discussed in Chapter II. The decisions on perfume advertising and equivalence perfume disputes appear in sections XXIII.8 and XXIII.10. [Court text reproduced by vLex](https://vlex.es/vid/51958029) [[4]](BIBLIOGRAPHY.md#ref-4) [[307]](BIBLIOGRAPHY.md#ref-307)
 
 ### Portugal
 

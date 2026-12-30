@@ -2,14 +2,15 @@
 
 This index maps a practical question to the chapter, worked specimen or source register where it is answered. It is an editorial finding aid, not an additional legal source.
 
-## F.1. Articles and dossier steps
+## E.1. Articles and dossier steps
 
 | Question or legal provision | Main discussion | Companion record |
 | --- | --- | --- |
 | Articles 1–2: cosmetic scope and definitions | [Chapter I](CHAPTER-I.md) | Product classification memo |
 | Articles 3–9: safety, responsible person and GMP | [Chapter II](CHAPTER-II.md) | RP mandate, supply-chain and site records |
 | Articles 10–13 and Annex I: CPSR, PIF and notification | [Chapter III](CHAPTER-III.md) | [Worked PIF](APPENDIX-PIF-MODEL.md) |
-| Articles 14–17: substances, CMR, nanoforms and traces | [Chapter IV](CHAPTER-IV.md) | Ingredient restriction sheet |
+| Articles 14, 14a, 15, 16 and 17: substances, listing requests, CMR, nanomaterials and traces | [Chapter IV](CHAPTER-IV.md) | Ingredient restriction sheet |
+| Regulation (EU) 2026/2655: provisions and dates | [Chapter IV](CHAPTER-IV.md), Section IV.7 | [Matrix](APPENDIX-MARKET-MATRIX.md), section B.9 |
 | Article 18: animal testing | [Chapter V](CHAPTER-V.md) | Study-purpose and supplier declarations |
 | Articles 19–21: label, claims and public information | [Chapter VI](CHAPTER-VI.md) | Artwork and claims-evidence register |
 | Articles 22–24: surveillance and undesirable effects | [Chapter VII](CHAPTER-VII.md) | Complaint and report log |
@@ -17,7 +18,7 @@ This index maps a practical question to the chapter, worked specimen or source r
 | Articles 29–30: administrative cooperation | [Chapter IX](CHAPTER-IX.md) | Authority correspondence |
 | Articles 31–40: amendment and final provisions | [Chapter X](CHAPTER-X.md) | [Market/date matrix](APPENDIX-MARKET-MATRIX.md) |
 
-## F.2. Ingredients, tests and claims
+## E.2. Ingredients, tests and claims
 
 | Topic | Main discussion | Practical route |
 | --- | --- | --- |
@@ -26,11 +27,12 @@ This index maps a practical question to the chapter, worked specimen or source r
 | Hair dyes and after-mixing limits | [Chapter XIII](CHAPTER-XIII.md) | Current annex entry and hair-dye assay in the [atlas](APPENDIX-ANALYTICAL-ATLAS.md) |
 | UV filters and sunscreen claims | [Chapter XIV](CHAPTER-XIV.md) | SPF and UVA method-scope check in the [atlas](APPENDIX-ANALYTICAL-ATLAS.md) |
 | Nanomaterials | [Chapter XV](CHAPTER-XV.md) | Characterisation, notification and catalogue status in the [source appendix](APPENDIX-RECOVERED-SOURCES.md) |
-| CMR substances | [Chapter XVI](CHAPTER-XVI.md) | Classification date, overall exposure and adopted restriction |
+| CMR substances | [Chapter XVI](CHAPTER-XVI.md) | Classification date, derogation request, stock periods and adopted restriction |
 | Borderline products | [Chapter XVIII](CHAPTER-XVIII.md) | Classification before CPNP/SCPN notification |
+| Distance sales | [Chapter VI](CHAPTER-VI.md), Section VI.1 | Article 19(7) offer in the [matrix](APPENDIX-MARKET-MATRIX.md), section B.9 |
 | Ingredient labelling and claims | [Chapter VI](CHAPTER-VI.md), [Chapter XVII](CHAPTER-XVII.md) | Market artwork and substantiation in the [worked PIF](APPENDIX-PIF-MODEL.md) |
 
-## F.3. Decisions and source quality
+## E.3. Decisions and source quality
 
 | Case type | Where to read it | Question to carry into the file |
 | --- | --- | --- |

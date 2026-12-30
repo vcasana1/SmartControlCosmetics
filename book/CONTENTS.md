@@ -8,7 +8,7 @@
 | I | [Scope, definitions](CHAPTER-I.md) | Articles 1–2 |
 | II | [Safety, responsibility, free movement](CHAPTER-II.md) | Articles 3–9 |
 | III | [Safety assessment, product information file, notification](CHAPTER-III.md) | Articles 10–13 and Annex I |
-| IV | [Restrictions for certain substances](CHAPTER-IV.md) | Articles 14–17 |
+| IV | [Restrictions for certain substances](CHAPTER-IV.md) | Articles 14–17, with Article 14a |
 | V | [Animal testing](CHAPTER-V.md) | Article 18 |
 | VI | [Consumer information](CHAPTER-VI.md) | Articles 19–21 |
 | VII | [Market surveillance](CHAPTER-VII.md) | Articles 22–24 |
@@ -39,8 +39,8 @@
 |  | [Appendix · Analytical method atlas](APPENDIX-ANALYTICAL-ATLAS.md) | Measurands, matrices, methods and worked F-01/P-01 reports for conformity, uncertainty and quantification limits |
 |  | [Appendix · National case-law decision cards](APPENDIX-CASE-DIGEST.md) | Procedural holdings and dossier relevance |
 |  | [Appendix · Navigation index](APPENDIX-NAVIGATION-INDEX.md) | Articles, ingredients, methods and cases |
-|  | [Appendix · European Commission source documents](APPENDIX-COMMISSION-DOCUMENTS.md) | Seven documents linked by the European Commission’s overview |
-|  | [Appendix · Recovered Commission source documents](APPENDIX-RECOVERED-SOURCES.md) | Seventeen additional archived PDFs with source status |
+|  | [Appendix · European Commission source documents](APPENDIX-COMMISSION-DOCUMENTS.md) | Three Commission documents to read with the Regulation |
+|  | [Appendix · Recovered Commission source documents](APPENDIX-RECOVERED-SOURCES.md) | Commission documents recovered for the archive and their use |
 |  | [Appendix · Annexes II–X](APPENDIX-COMPACT-ANNEXES.md) | EU Cosmetics Regulation |
 |  | [Bibliography](BIBLIOGRAPHY.md) | References and cited-page links |
 

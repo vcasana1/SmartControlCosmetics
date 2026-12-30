@@ -2,7 +2,7 @@
 \usepackage{libertinus}
 \usepackage[a4paper,left=23mm,right=23mm,top=22mm,bottom=22mm,headsep=6mm,footskip=11mm]{geometry}
 \usepackage{microtype,enumitem,array,longtable,needspace,fancyhdr,titlesec,xcolor}
-\usepackage[unicode,colorlinks]{hyperref}
+\usepackage[unicode,colorlinks,pagebackref]{hyperref}
 \usepackage{bookmark}
 \definecolor{ink}{HTML}{182C35}
 \definecolor{accent}{HTML}{155B60}
@@ -17,6 +17,12 @@
 \titlespacing*{\chapter}{0pt}{0pt}{19pt}
 \titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}
 \titlespacing*{\section}{0pt}{13pt}{4pt}
+\renewcommand*{\backref}[1]{}
+\renewcommand*{\backrefsep}{, }
+\renewcommand*{\backreftwosep}{, }
+\renewcommand*{\backreflastsep}{, }
+\renewcommand*{\backrefalt}[4]{%
+  \ifnum#1>0\relax\space\emph{Cited in pg.}\ #2.\fi}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{5pt plus 1pt}
 \setlength{\headheight}{16pt}
@@ -53,7 +59,9 @@
 \vspace{6mm}
 {\large Supplier safety data sheets and fragrance allergen declarations\par}
 \vfill
-{\small December 2026\par}
+{\small EU law as applicable from 18.01.2027, including Regulation (EU) 2026/2655\par}
+\vspace{1mm}
+{\small Edition of 30.12.2026\par}
 \end{titlepage}
 \hypersetup{pageanchor=true}
 \frontmatter
@@ -64,7 +72,7 @@
 
 \chapter{The file and its evidence}\label{book:pif-model}
 
-This book uses two \textbf{fictional} cosmetics to teach how to assemble a Product Information File (PIF). F-01 is a face cream and P-01 is a pump-spray fine fragrance. Each case follows a fragrance change through composition, safety assessment, Spanish artwork and lot disposition. All product records, analytical results and decisions are simulated. Market placement requires traceable evidence and the decision of a qualified safety assessor under the applicable law. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,GreatBritain2026}
+This book uses two \textbf{fictional} cosmetics to teach how to assemble a Product Information File (PIF). F-01 is a face cream and P-01 is a pump-spray fine fragrance. Each case follows a fragrance change through composition, safety assessment, Spanish artwork and lot disposition. All product records, analytical results and decisions are simulated. The records carry dates from 24.01.2027 to 29.01.2027, so both files fall under the EU law applicable from \textbf{18.01.2027}. That law is Regulation (EC) No 1223/2009 as amended by Regulation (EU) 2026/2655. Section B.9 lists the checks that follow from the amendment. Market placement requires traceable evidence and the decision of a qualified safety assessor under the applicable law. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,GreatBritain2026,CouncilParliament2026OmnibusVI}
 
 \needspace{5\baselineskip}
 
@@ -81,7 +89,7 @@ This book uses two \textbf{fictional} cosmetics to teach how to assemble a Produ
 \textbf{Record} & \textbf{Face cream F-01} & \textbf{Fine fragrance P-01} \\ \hline
 \endhead
 Intended use & Leave-on facial moisturiser for adults & Hydroalcoholic fine fragrance for adult skin, dispensed by pump \\ \hline
-Reference formula & F-01, revision A, 06.12.2026 & P-01, revision A, 06.12.2026 \\ \hline
+Reference formula & F-01, revision A, 24.01.2027 & P-01, revision A, 24.01.2027 \\ \hline
 Reference batch and pack & A017-01, 50 mL airless AP-50 & P017-01, 50 mL GP-50 pump bottle \\ \hline
 IFRA end-use category & Category 5B for facial moisturisers and creams & Category 4 for fine fragrance \\ \hline
 Model market artwork & Spain, ES-A and ES-B. For further markets see the \hyperref[book:market-matrix]{market matrix}. & Spain, P-ES-A and P-ES-B. For further markets see the \hyperref[book:market-matrix]{market matrix}. \\ \hline
@@ -89,7 +97,36 @@ Responsible person in Spain & Cosmética Docente, S.L. (fictional) & Cosmética 
 \end{longtable}
 \endgroup
 
-The IFRA categories come from the published 51st Amendment guidance. Category assignment, the current IFRA amendment, the supplier's certificate and the cosmetic legislation must be checked for the real formula. A certificate for the fragrance mixture does not replace the safety assessment of the finished product. As checked on 06.12.2026, IFRA described the 52nd Amendment as consulted, with formal notification expected in January 2027; the status is a dated source check, not a future rule. \cite{IFRA2023Guidance,IFRA2026,IFRA2026ConsultationLetter}
+The IFRA categories come from the published 51st Amendment guidance. Category assignment, the current IFRA amendment, the supplier's certificate and the cosmetic legislation must be checked for the real formula. A certificate for the fragrance mixture does not replace the safety assessment of the finished product. As checked on 06.12.2026, IFRA described the 52nd Amendment as consulted, with formal notification expected in January 2027; the status is a dated source check, not a future rule. \cite{IFRA2026,IFRA2023Guidance,IFRA2026ConsultationLetter}
+
+\phantomsection\subsection*{Symbols used in the calculations}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.45\linewidth}@{}}
+\hline
+\textbf{Symbol} & \textbf{Where it is used} & \textbf{Meaning and unit} \\ \hline
+\endfirsthead
+\hline
+\textbf{Symbol} & \textbf{Where it is used} & \textbf{Meaning and unit} \\ \hline
+\endhead
+A, B & Both products & Formula versions with fragrances FR-17 and FR-18 at the assessed dose \\ \hline
+T & A.14, B.3 & P-01 trial formula with FR-18 at 15.00\% \\ \hline
+Q & A.9, A.16 & Finished product applied or emitted, g/day \\ \hline
+C & A.9 & Ingredient concentration in the finished product, \% by mass \\ \hline
+M & A.16 & Constituent content of the finished product, mg/kg \\ \hline
+R & A.9 & Fraction of the product retained on the skin \\ \hline
+W & A.9, A.16 & Body weight, kg \\ \hline
+f & A.16 & Inhaled share of the emitted constituent \\ \hline
+L, H & A.11 & Lower and upper values of the supplier band for a constituent, \% of the fragrance \\ \hline
+x & A.11, C.5–C.7, C.9 & Reported result, mg/kg, or mmol/L in the peroxide check \\ \hline
+u, U, k & A.11, A.18, C.5–C.7, C.9 & Standard uncertainty, expanded uncertainty and coverage factor, with U = k × u and k = 2 \\ \hline
+τ & C.5, C.7 & Declaration trigger of rule DR-10, 10.0 mg/kg \\ \hline
+r, c & C.6, C.9 & Response ratio and extract concentration, mg/L \\ \hline
+a, b & C.9 & Intercept and slope of the calibration line \\ \hline
+D & E.2 & Mass percentage of the fragrance concentrate in the cosmetic \\ \hline
+S & E.2 & Mass percentage of the allergen in the concentrate, from the supplier sheet \\ \hline
+\end{longtable}
+\endgroup
 
 \needspace{5\baselineskip}
 
@@ -146,7 +183,7 @@ The identical model fragrance concentrate is used at different levels. The face 
 
 \addcontentsline{toc}{section}{A.3. Reconcile fragrance allergens before preparing artwork}
 
-Assume the synthetic FR-17 disclosure gives the four mass fractions below. These are \textbf{invented demonstration values}, not a supplier declaration or an exhaustive allergen list. For each constituent, the concentration in the finished product equals its fraction in the fragrance concentrate multiplied by the fragrance use level. The calculation must also add any contribution from other ingredients and address grouped entries, isomers and the exact Annex III labelling name. \cite{EuropeanCommission2023Fragrance,EuropeanParliamentCouncil2009}
+Assume the synthetic FR-17 disclosure gives the four mass fractions below. These are \textbf{invented demonstration values}, not a supplier declaration or an exhaustive allergen list. For each constituent, the concentration in the finished product equals its fraction in the fragrance concentrate multiplied by the fragrance use level. The calculation must also add any contribution from other ingredients and address grouped entries, isomers and the exact Annex III labelling name. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance}
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}@{}}
@@ -224,7 +261,7 @@ Part B states the assessment conclusion, required warnings and instructions, sci
 \end{longtable}
 \endgroup
 
-Notification evidence is cross-referenced to the PIF but is a separate obligation. For an EU or Northern Ireland launch, archive the Article 13 CPNP submission identifier, submitted fields, label and pack image. For a Great Britain launch, archive the SCPN notification record under the GB regime. The PIF's legal address and language must match the applicable market and the national competent authority's requirements. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2026CPNPArticle13,GreatBritain2026,OPSS2020SCPN}
+Notification evidence is cross-referenced to the PIF but is a separate obligation. For an EU or Northern Ireland launch, archive the Article 13 CPNP submission identifier, submitted fields, label and pack image. For a Great Britain launch, archive the SCPN notification record under the GB regime. The PIF's legal address and language must match the applicable market and the national competent authority's requirements. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,EuropeanCommission2026CPNPArticle13,OPSS2020SCPN}
 
 \needspace{5\baselineskip}
 
@@ -236,7 +273,9 @@ For F-01, an illustrative manufacturing record identifies water and oil phases, 
 
 The claim register links each exact wording, artwork and web presentation to evidence. F-01's proposed \emph{moisturises skin} claim needs appropriately designed substantiation. P-01's descriptive perfuming function needs a review of the entire presentation. Neither product should use a disease-treatment claim or an unverified \emph{cruelty-free} statement. Record the applicable EU common criteria and national consumer or advertising rules. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013Claims,WorkingGroupCosmeticClaims2017}
 
-For every artwork version record the ingredient list, function, nominal content, batch identification, responsible-person address, durability information, precautions and language. The F-01 ingredient order above is illustrative; permitted ordering rules for ingredients at concentrations of less than 1\% and the applicable allergen declarations require a final label check. Do the review separately for Spain, the Netherlands, Great Britain and Northern Ireland. \cite{EuropeanParliamentCouncil2009,Spain2018,Netherlands2011,GreatBritain2026}
+For every artwork version record the ingredient list, function, nominal content, batch identification, responsible-person address, durability information, precautions and language. The F-01 ingredient order above is illustrative; permitted ordering rules for ingredients at concentrations of less than 1\% and the applicable allergen declarations require a final label check. Do the review separately for Spain, the Netherlands, Great Britain and Northern Ireland. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,Spain2018,Netherlands2011}
+
+Express each ingredient by the common ingredient name in accordance with the internationally recognised nomenclature, as Article 19(6) requires. Section B.9 of the \hyperref[book:market-matrix]{market matrix} lists this check with those for CMR constituents, nanomaterials and distance sales. \cite{EuropeanParliamentCouncil2009,CouncilParliament2026OmnibusVI}
 
 \chapter{F-01 facial cream}\label{book:case-f01}
 
@@ -246,7 +285,7 @@ For every artwork version record the ingredient list, function, nominal content,
 
 \addcontentsline{toc}{section}{A.7. F-01 dossier index and manufacturing record}
 
-\textbf{Teaching case: Spain, December 2026.} F-01 is a locally manufactured leave-on moisturising cream for adult facial skin, supplied in a 50 mL airless pack with an outer carton. The Spanish-market artwork, analytical records and simulated release decisions below identify individual lots. The assessment follows adult use of 0.5 g per application, twice a day, over the face. The pack remains AP-50. Revision A uses fragrance FR-17 and revision B uses FR-18, both at 0.50\% by mass. Each code in this dossier identifies a fictional record. The legislation and the expressly linked scientific reference are real. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance}
+\textbf{Teaching case: Spain, January 2027.} F-01 is a locally manufactured leave-on moisturising cream for adult facial skin, supplied in a 50 mL airless pack with an outer carton. The Spanish-market artwork, analytical records and simulated release decisions below identify individual lots. The assessment follows adult use of 0.5 g per application, twice a day, over the face. The pack remains AP-50. Revision A uses fragrance FR-17 and revision B uses FR-18, both at 0.50\% by mass. Each code in this dossier identifies a fictional record. The legislation and the expressly linked scientific reference are real. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance}
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.69\linewidth}@{}}
@@ -295,7 +334,7 @@ GMP-F01 records that manufacture and packing in the exercise took place under th
 \end{longtable}
 \endgroup
 
-In ST-F01 the 12-month real-time results refer to the matched fictional development pilots. The in-use record covers three months from simulated opening at month nine. The packaging review records the airless pump and contact materials, checks compatibility with both fragrances and links relevant migration screening to the simulated assessor's decision. The durability date printed on the model pack is earlier than the end of the demonstrated period when rounded to the previous month for these December 2026 lots. Stability and antimicrobial performance use their respective methods and acceptance criteria. \cite{EuropeanCommission2013SafetyReport,ISO2018Stability,ISO2026MicrobiologicalLimits,ISO2019AntimicrobialProtection}
+In ST-F01 the 12-month real-time results refer to the matched fictional development pilots. The in-use record covers three months from simulated opening at month nine. The packaging review records the airless pump and contact materials, checks compatibility with both fragrances and links relevant migration screening to the simulated assessor's decision. The durability date printed on the model pack is earlier than the end of the demonstrated period when rounded to the previous month for these January 2027 lots. Stability and antimicrobial performance use their respective methods and acceptance criteria. \cite{EuropeanCommission2013SafetyReport,ISO2018Stability,ISO2026MicrobiologicalLimits,ISO2019AntimicrobialProtection}
 
 The illustrative paired corneometry comparison in CL-F01 records differences in change from baseline, four hours after application, between a treated skin site and an untreated site. The differences are 4, 5, 6, 6, 7 and 8 instrument units across six simulated participants. Their mean is 36/6 = 6 units. The exercise links the evidence to the wording \emph{Crema facial hidratante}. \cite{EuropeanCommission2013Claims}
 
@@ -307,9 +346,9 @@ The illustrative paired corneometry comparison in CL-F01 records differences in 
 
 Let Q be grams of finished product used per day, C the ingredient concentration as a numerical percentage, R the retained fraction and W body weight in kg. Applied dose in mg/kg body weight/day is \textbf{Q × 1,000 × (C / 100) × R / W}. F-01 uses R = 1.00 for the leave-on case. For the 0.80\% phenoxyethanol, the base case gives 8.00 mg applied per day and 0.13333 mg/kg body weight/day. The higher-use case gives 16.00 mg/day and 0.32000 mg/kg body weight/day. At 0.50\%, the total fragrance applied in the base case is 5.00 mg/day or 0.08333 mg/kg body weight/day. Individual fragrance constituents are evaluated at their own concentrations. \cite{EuropeanCommission2013SafetyReport,SCCS2023}
 
-The \href{https://health.ec.europa.eu/system/files/2021-08/sccs\_o\_195\_0.pdf}{SCCS phenoxyethanol opinion, SCCS/1575/16}, sections 3.3.13–3.3.14, reports a repeated-dose dermal NOAEL of 500 mg/kg body weight/day, adjusted for five dosing days per week to 500 × 5/7 = 357.14 mg/kg body weight/day. Comparing on the applied dermal-dose basis gives illustrative margins of \textbf{2,678.6} for base use and \textbf{1,116.1} for higher use, calculated before rounding. Annex V entry 29 is checked separately against the 0.80\% formula concentration. The exercise covers one product and one use scenario at a time. An assessment of a real product would account for relevant aggregate exposure, the remaining ingredients and the transferability of the evidence. \cite{EuropeanParliamentCouncil2009,SCCS2023}
+The \href{https://health.ec.europa.eu/system/files/2021-08/sccs\_o\_195\_0.pdf}{SCCS phenoxyethanol opinion, SCCS/1575/16}, sections 3.3.13–3.3.14, reports a repeated-dose dermal NOAEL of 500 mg/kg body weight/day, adjusted for five dosing days per week to 500 × 5/7 = 357.14 mg/kg body weight/day. Comparing on the applied dermal-dose basis gives illustrative margins of \textbf{2,678.6} for base use and \textbf{1,116.1} for higher use, calculated before rounding. Annex V entry 29 is checked separately against the 0.80\% formula concentration. The exercise covers one product and one use scenario at a time. An assessment of a real product would account for relevant aggregate exposure, the remaining ingredients and the transferability of the evidence. \cite{EuropeanParliamentCouncil2009,SCCS2023,SCCS2016Phenoxyethanol}
 
-As a separate sensitivity calculation, multiplying the two applied doses by 0.85 gives estimated absorbed doses of 0.11333 and 0.27200 mg/kg body weight/day. The factor represents the reported mean plus one standard deviation for the SCCS study's 1\% leave-on formulation. It is an assumption for F-01. The applied dermal NOAEL above is paired with applied human dose in the margin calculation. \cite{SCCS2023}
+As a separate sensitivity calculation, multiplying the two applied doses by 0.85 gives estimated absorbed doses of 0.11333 and 0.27200 mg/kg body weight/day. The factor represents the reported mean plus one standard deviation for the SCCS study's 1\% leave-on formulation. It is an assumption for F-01. The applied dermal NOAEL above is paired with applied human dose in the margin calculation. \cite{SCCS2016Phenoxyethanol}
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.69\linewidth}@{}}
@@ -336,7 +375,7 @@ RM-F01 records material specification, supplier lot and certificate for the batc
 
 \addcontentsline{toc}{section}{A.10. FR-17 to FR-18: composition, identity and label calculation}
 
-Change record CC-F01-01 covers the fragrance replacement at the same 0.50\% finished-product dose. The supplier schedules below identify the whole fictional concentrate and use mass percentages. The d-limonene identity is CAS 5989-27-5 and the label name is Limonene. The carrier is part of the perfume composition. The accompanying supplier records identify each source lot and confirm the absence of intentionally added constituents outside the schedule. The fictitious Category 5B IFRA certificates IF17 and IF18 cite the 51st Amendment and give maximum finished-product doses of 0.80\% and 0.65\%, respectively. The 0.50\% dose falls within both declared ceilings. \cite{EuropeanCommission2023Fragrance,IFRA2026,IFRA2023Guidance}
+Change record CC-F01-01 covers the fragrance replacement at the same 0.50\% finished-product dose. The supplier schedules below identify the whole fictional concentrate and use mass percentages. The d-limonene identity is CAS 5989-27-5 and the label name is Limonene. The carrier is part of the perfume composition. The accompanying supplier records identify each source lot and confirm the absence of intentionally added constituents outside the schedule. The fictitious Category 5B IFRA certificates IF17 and IF18 cite the 51st Amendment and give maximum finished-product doses of 0.80\% and 0.65\%, respectively. The 0.50\% dose falls within both declared ceilings. \cite{IFRA2026,IFRA2023Guidance,EuropeanCommission2023Fragrance}
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}@{}}
@@ -359,7 +398,7 @@ Multiply a numerical concentrate percentage by the numerical fragrance dose perc
 
 The supplier bands used for both fragrance codes are 0.29–0.31\% Linalool, 0.018–0.022\% Citral and 0.24–0.26\% Benzyl Salicylate. Limonene bands vary by lot as shown in A.11. The carrier balances the remaining concentrate mass. RM-F01 assigns an aggregate contribution from the rest of the finished formula of 0–0.10 mg/kg to each of the four named allergens, using the ingredient declarations and upper bounds in the simulated record. The model fixes the dosing fraction at 0.50\%. Where batch weighing permits a range, propagate its lower and upper endpoints as well. For all other declarable Annex III substances or groups considered in screening record AL-F01, the model's total upper bound is 1.0 mg/kg per applicable declaration name and each entry-specific condition is reviewed. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance}
 
-The resulting intervals are 14.5–15.6 mg/kg for Linalool, 0.9–1.2 mg/kg for Citral and 12.0–13.1 mg/kg for Benzyl Salicylate. Both artworks declare Linalool and Benzyl Salicylate. The Citral interval stays below its declaration trigger. For Benzyl Salicylate the upper bound also gives 0.00131\%, below the 0.50\% maximum for the model's non-spray leave-on skin use under Annex III entry 75(d). Entry 75 has its own transition under Regulation (EU) 2026/909. The model checks against the amended maximum even during the transition. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance,EuropeanCommission2026Annexes909}
+The resulting intervals are 14.5–15.6 mg/kg for Linalool, 0.9–1.2 mg/kg for Citral and 12.0–13.1 mg/kg for Benzyl Salicylate. Both artworks declare Linalool and Benzyl Salicylate. The Citral interval stays below its declaration trigger. For Benzyl Salicylate the upper bound also gives 0.00131\%, below the 0.50\% maximum for the model's non-spray leave-on skin use under Annex III entry 75(d). Entry 75 has its own transition under Regulation (EU) 2026/909. The model checks against that maximum. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance,EuropeanCommission2026Annexes909}
 
 \needspace{5\baselineskip}
 
@@ -390,7 +429,7 @@ PV17-A through PV18-B are fictional upstream reports linked to the d-limonene su
 
 LR-F01 retains the actual LOQ, the unrounded calculation, sample identity, matrix, basis, date, supplier trace and both analytical and batch disposition records. The atlas shows the separate case of an insufficient reporting limit on P-01, with its own matrix, sample and dates. \cite{AnalyticalValidation,AnalyticalUncertainty}
 
-The \hyperref[book:analytical-atlas]{analytical atlas} records LR-F01-01 on A017-01 and LR-F01-02 on A017-02, both authorised on \textbf{09.12.2026}. It gives the calibration, aliquots, controls and uncertainty budgets. The phenoxyethanol assay in LR-F01-01 applies to finished lot A017-01. The 0.796\% calculation in A.9 uses the supplier assay for a different lot, B018-01.
+The \hyperref[book:analytical-atlas]{analytical atlas} records LR-F01-01 on A017-01 and LR-F01-02 on A017-02, both authorised on \textbf{27.01.2027}. It gives the calibration, aliquots, controls and uncertainty budgets. The phenoxyethanol assay in LR-F01-01 applies to finished lot A017-01. The 0.796\% calculation in A.9 uses the supplier assay for a different lot, B018-01.
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}@{}}
@@ -424,17 +463,17 @@ B018-02 & 5.43 & 33 & Same routine criteria met. \\ \hline
 Assessment conclusion & Within the exercise, each revision meets the stated product-level criteria for adult facial use. Release requires lot-specific identity, peroxide, pack, stability, microbiological and label checks. A.13 records actual dispositions within the scenario. \\ \hline
 Label warnings and use instructions & External use. Avoid direct contact with eyes. Apply to the face. The assessment records adult use and the separate ingredient declaration required by the lot evidence. \\ \hline
 Scientific reasoning & The assessor links A.8–A.11 evidence to the intended use and considers the exposure sensitivity calculation, local tolerance, ageing of the pack and product, lot-specific oxidation and the fragrance change. The supported minimum durability is 12 months. \\ \hline
-Assessor credentials, date and signature & Simulated assessor AS-F01, competency record QUAL-F01. Part B for A and B is dated 08.12.2026 and 10.12.2026 respectively in the training record. The signature field is marked “simulation”. \\ \hline
+Assessor credentials, date and signature & Simulated assessor AS-F01, competency record QUAL-F01. Part B for A and B is dated 26.01.2027 and 28.01.2027 respectively in the training record. The signature field is marked “simulation”. \\ \hline
 \end{longtable}
 \endgroup
 
-Article 19 and the Spanish language rule apply to the container and carton. The wording common to both artworks is \textbf{F-01 Crema facial hidratante · 50 mL}, \textbf{Para adultos. Uso externo. Aplicar sobre el rostro. Evitar el contacto directo con los ojos.}, \textbf{Utilícese preferentemente antes del final de 11/2027}, and \textbf{Lote:} followed by the printed finished-batch code. The fictional responsible-person line is \textbf{Cosmética Docente, S.L., Calle Ejemplo 1, 28000 Madrid, España}. The carton carries the ingredient list under the literal heading \textbf{Ingredients} required by Article 19(1)(g), including in the Spanish text. Manufacture is in Spain. \cite{EuropeanParliamentCouncil2009,Spain2018}
+Article 19 and the Spanish language rule apply to the container and carton. The wording common to both artworks is \textbf{F-01 Crema facial hidratante · 50 mL}, \textbf{Para adultos. Uso externo. Aplicar sobre el rostro. Evitar el contacto directo con los ojos.}, \textbf{Utilícese preferentemente antes del final de 12/2027}, and \textbf{Lote:} followed by the printed finished-batch code. The fictional responsible-person line is \textbf{Cosmética Docente, S.L., Calle Ejemplo 1, 28000 Madrid, España}. The carton carries the ingredient list under the literal heading \textbf{Ingredients} required by Article 19(1)(g), including in the Spanish text. Manufacture is in Spain. \cite{EuropeanParliamentCouncil2009,Spain2018}
 
 \textbf{ES-A}. \textbf{Ingredients:} Aqua, Caprylic/Capric Triglyceride, Glycerin, Cetearyl Alcohol, Glyceryl Stearate Citrate, Butyrospermum Parkii Butter, Phenoxyethanol, Parfum, Citric Acid, Tocopherol, Linalool, Benzyl Salicylate.
 
 \textbf{ES-B}. \textbf{Ingredients:} Aqua, Caprylic/Capric Triglyceride, Glycerin, Cetearyl Alcohol, Glyceryl Stearate Citrate, Butyrospermum Parkii Butter, Phenoxyethanol, Parfum, Citric Acid, Tocopherol, Linalool, Benzyl Salicylate, Limonene.
 
-ES-B adds \textbf{Limonene}. QA reconciles the INCI list to FML-A/B and the declarable fragrance constituents to AL-F01. Case file CPNP-F01 keeps the simulated EU notification of A dated \textbf{08.12.2026}, the label and packaging image, and the update of information relevant to notification for B dated \textbf{11.12.2026}, after the pack check and before first placement. Both records identify the same responsible person and the applicable formula and artwork. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance,EuropeanCommission2026CPNPArticle13}
+ES-B adds \textbf{Limonene}. QA reconciles the INCI list to FML-A/B and the declarable fragrance constituents to AL-F01. Case file CPNP-F01 keeps the simulated EU notification of A dated \textbf{26.01.2027}, the label and packaging image, and the update of information relevant to notification for B dated \textbf{29.01.2027}, after the pack check and before first placement. Both records identify the same responsible person and the applicable formula and artwork. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance,EuropeanCommission2026CPNPArticle13}
 
 \needspace{5\baselineskip}
 
@@ -452,10 +491,10 @@ The responsible person records the assessment and market scope. QA signs the lot
 \hline
 \textbf{Finished lot / QA date} & \textbf{Evidence at disposition} & \textbf{Final action and Spanish first placing} \\ \hline
 \endhead
-A017-01 · 09.12.2026 & BR-A017-01, L17-A, CPSR-F01-A, peroxide accepted, LR-F01-01 authorised, artwork ES-A and CPNP-F01 verified. & \textbf{RELEASE · ES-A.} First placing \textbf{10.12.2026}. \\ \hline
-A017-02 · 09.12.2026 & L17-B, both limonene intervals cross the trigger. ES-A cartons are segregated with the lot. & \textbf{HOLD.} QA keeps all units out of distribution pending reconciliation of supplier bounds, sampling and artwork. \\ \hline
-B018-01 · 11.12.2026 & L18-A, CPSR-F01-B, peroxide accepted, declaration required. Initially packed with ES-A; 480 units were quarantined, re-cartoned to ES-B and individually checked. The notification and pack records were updated before placement. & \textbf{RELEASE AFTER REWORK · ES-B.} PKG-B018-01 reconciles 480 ES-A cartons removed, 480 ES-B fitted and 480 conforming units. First placing \textbf{11.12.2026}, after QA release. \\ \hline
-B018-02 · 11.12.2026 & L18-B, label declaration required and ES-B available. The confirmatory upstream limonene report fails the peroxide condition during pre-release review. & \textbf{REJECT.} Segregate the lot, block further use of L18-B and trace any other affected batches. \\ \hline
+A017-01 · 27.01.2027 & BR-A017-01, L17-A, CPSR-F01-A, peroxide accepted, LR-F01-01 authorised, artwork ES-A and CPNP-F01 verified. & \textbf{RELEASE · ES-A.} First placing \textbf{28.01.2027}. \\ \hline
+A017-02 · 27.01.2027 & L17-B, both limonene intervals cross the trigger. ES-A cartons are segregated with the lot. & \textbf{HOLD.} QA keeps all units out of distribution pending reconciliation of supplier bounds, sampling and artwork. \\ \hline
+B018-01 · 29.01.2027 & L18-A, CPSR-F01-B, peroxide accepted, declaration required. Initially packed with ES-A; 480 units were quarantined, re-cartoned to ES-B and individually checked. The notification and pack records were updated before placement. & \textbf{RELEASE AFTER REWORK · ES-B.} PKG-B018-01 reconciles 480 ES-A cartons removed, 480 ES-B fitted and 480 conforming units. First placing \textbf{29.01.2027}, after QA release. \\ \hline
+B018-02 · 29.01.2027 & L18-B, label declaration required and ES-B available. The confirmatory upstream limonene report fails the peroxide condition during pre-release review. & \textbf{REJECT.} Segregate the lot, block further use of L18-B and trace any other affected batches. \\ \hline
 \end{longtable}
 \endgroup
 
@@ -471,7 +510,7 @@ The companion Python 3 script \textbf{pif-f01-calculations.py} reproduces the fo
 
 \addcontentsline{toc}{section}{A.14. P-01 dossier index and formula decision}
 
-\textbf{Teaching case for Spain, December 2026.} P-01 is a hydroalcoholic fine fragrance for application to adult skin, supplied in a 50 mL glass bottle with mechanical pump GP-50 and outer carton. The defined use is spraying on the neck and forearms. Every batch, analytical result, certificate, safety record and release in A.14–A.20 is fictional. FR-17 and FR-18 are the same concentrate codes and source lots used for F-01. For P-01, the supplier record covers \textbf{IFRA Category 4}. GP-50 is a mechanical pump without a pressurised propellant. Exposure to droplets and vapour remains relevant to the CPSR. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,IFRA2023Guidance} \href{https://eur-lex.europa.eu/eli/dir/1975/324/2018-02-12/eng}{Aerosol Dispensers Directive, Article 2}.
+\textbf{Teaching case for Spain, January 2027.} P-01 is a hydroalcoholic fine fragrance for application to adult skin, supplied in a 50 mL glass bottle with mechanical pump GP-50 and outer carton. The defined use is spraying on the neck and forearms. Every batch, analytical result, certificate, safety record and release in A.14–A.20 is fictional. FR-17 and FR-18 are the same concentrate codes and source lots used for F-01. For P-01, the supplier record covers \textbf{IFRA Category 4}. GP-50 is a mechanical pump without a pressurised propellant. Exposure to droplets and vapour remains relevant to the CPSR. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,IFRA2023Guidance} \href{https://eur-lex.europa.eu/eli/dir/1975/324/2018-02-12/eng}{Aerosol Dispensers Directive, Article 2}.
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.69\linewidth}@{}}
@@ -506,7 +545,7 @@ Total & 100.00 & 100.00 & 100.00 \\ \hline
 \end{longtable}
 \endgroup
 
-The supplier grade AD-P contains \textbf{96.000\% ethanol, 3.998\% water and 0.002\% denatonium benzoate} by mass in this exercise. RM-P01 records identity and composition, grade and purchasing documentation for AD2607. The ethanol content of each nominal finished formula is 78.00\% × 0.96000 = \textbf{74.880\% w/w}, and the denatonium content is \textbf{15.6 mg/kg}. The total water is \textbf{10.11844\%} in A and T and \textbf{11.61844\%} in B. The safety report expands the alcohol grade into its constituents. The artwork uses its common ingredient name. The procurement record checks the actual grade and the applicable alcohol documentation. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2025IngredientGlossary}
+The supplier grade AD-P contains \textbf{96.000\% ethanol, 3.998\% water and 0.002\% denatonium benzoate} by mass in this exercise. RM-P01 records identity and composition, grade and purchasing documentation for AD2607. The ethanol content of each nominal finished formula is 78.00\% × 0.96000 = \textbf{74.880\% w/w}, and the denatonium content is \textbf{15.6 mg/kg}. The total water is \textbf{10.11844\%} in A and T and \textbf{11.61844\%} in B. The safety report expands the alcohol grade into its constituents. The artwork uses its common ingredient name. The procurement record checks the actual grade and the applicable alcohol documentation. \cite{EuropeanParliamentCouncil2009,CouncilParliament2026OmnibusVI}
 
 BR-P018-01 records a 20.000 kg charge of 15.600 kg AD-P lot AD2607, 2.700 kg FR-18 lot L18-A, and 1.700 kg water lot W-P03. PKG-P018-01 ties the charge to glass lot G-08, pump lot GP50-08 and the approved carton. The reconciliation is 19.600 kg filled, 0.250 kg sampled or retained and 0.150 kg documented process loss, giving a 98.0\% finished yield. The 50 mL nominal-fill check is a separate packaging record. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2011GMP,ISO2007}
 
@@ -551,9 +590,9 @@ EXP-P01 uses six actuations per day at 0.080 g per actuation and 60 kg body weig
 
 VAP-P01 is a separate, simulated breathing-zone screen for a single daily application in the stated ventilated test room. For the first minute and the following four minutes, the mean ethanol concentrations are \textbf{40 ± 8} and \textbf{7 ± 2 mg/m³} in the base case and \textbf{86 ± 14} and \textbf{16 ± 4 mg/m³} in the sensitivity case. Use the upper concentrations, multiply each by its duration and sum. With inhaled air rates of 0.012 and 0.014 m³/min respectively, the five-minute inhaled masses are 0.012 × (48 × 1 + 9 × 4) = \textbf{1.008 mg} and 0.014 × (100 × 1 + 20 × 4) = \textbf{2.520 mg}. These are inhaled masses during the observation window. The assessor considers the local effect evidence, peak concentration, repeat use and exposure outside that window separately. \cite{EuropeanCommission2013SafetyReport,SCCS2023}
 
-For the Benzyl Salicylate example, AIR-P01 supplies a model inhaled share of emitted constituent mass of \textbf{2\%} in the base case and \textbf{5\%} in the sensitivity case. These are teaching assumptions for the specified bottle, use and breathing conditions. The calculation places the remainder on skin, assumes full systemic uptake of the inhaled share and uses 10.5\% dermal uptake. Reported light-scattering droplet size and bulk ethanol concentration are distinct from the inhaled constituent fraction. The \href{https://health.ec.europa.eu/system/files/2023-11/sccs\_o\_277.pdf}{SCCS Benzyl Salicylate opinion, SCCS/1656/23}, sections 3.3.2 and 3.5, provides the dermal uptake assumption and a systemic point of departure of \textbf{123 mg/kg body weight/day}. The opinion's own pump-spray scenario has its own exposure parameters. \cite{SCCS2023}
+For the Benzyl Salicylate example, AIR-P01 supplies a model inhaled share of emitted constituent mass of \textbf{2\%} in the base case and \textbf{5\%} in the sensitivity case. These are teaching assumptions for the specified bottle, use and breathing conditions. The calculation places the remainder on skin, assumes full systemic uptake of the inhaled share and uses 10.5\% dermal uptake. Reported light-scattering droplet size and bulk ethanol concentration are distinct from the inhaled constituent fraction. The \href{https://health.ec.europa.eu/system/files/2023-11/sccs\_o\_277.pdf}{SCCS Benzyl Salicylate opinion, SCCS/1656/23}, sections 3.3.2 and 3.5, provides the dermal uptake assumption and a systemic point of departure of \textbf{123 mg/kg body weight/day}. The opinion's own pump-spray scenario has its own exposure parameters. \cite{SCCS2023BenzylSalicylate}
 
-With G in g/day, C in mg/kg of finished product and W in kg, the emitted constituent dose is \textbf{G × C / (1,000 × W)} in mg/kg body weight/day. If f is the assumed inhaled share, the dermal systemic dose is that emitted dose × (1 − f) × 0.105, and the inhalation systemic dose is the emitted dose × f. Add the two routes and divide 123 by the sum for the illustrative margin. The concentration in each calculation is the upper bound from A.17. Values below are rounded after calculation.
+With Q as the emitted product mass in g/day, M as the constituent content in mg/kg of finished product and W in kg, the emitted constituent dose is \textbf{Q × M / (1,000 × W)} in mg/kg body weight/day. If f is the assumed inhaled share, the dermal systemic dose is that emitted dose × (1 − f) × 0.105, and the inhalation systemic dose is the emitted dose × f. Add the two routes and divide 123 by the sum for the illustrative margin. The concentration in each calculation is the upper bound from A.17. Values below are rounded after calculation.
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
@@ -599,7 +638,7 @@ The nominal limonene result for the 15.00\% FR-18 trial is \textbf{360.0 mg/kg}.
 
 Triethyl Citrate accounts for the rest of each concentrate, at nominal finished-product concentrations of \textbf{14.88450\%} in A and \textbf{13.39065\%} in B. For each formula the nominal carrier and four fragrance constituents sum to the charged fragrance dose. Ethanol, total water and denatonium from A.14 complete the mass balance. The small other-source bounds enter the lot-level risk and label checks separately from the nominal mass balance. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport}
 
-Under the amended fragrance-product conditions, the statutory maxima are \textbf{0.60\% for Citral} (entry 70(d)) and \textbf{4.00\% for Benzyl Salicylate} (entry 75(a)). The largest upper bounds in the two assessed formulas are 33.72 mg/kg = \textbf{0.003372\%} for Citral and 393.10 mg/kg = \textbf{0.039310\%} for Benzyl Salicylate. The case checks against the amended ceilings and retains the amending act with its transitions. The label thresholds, statutory maxima, IFRA certificate and lot-specific peroxide condition are separate checks. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance,EuropeanCommission2026Annexes909}
+Under the fragrance-product conditions, the statutory maxima are \textbf{0.60\% for Citral} (entry 70(d)) and \textbf{4.00\% for Benzyl Salicylate} (entry 75(a)). The largest upper bounds in the two assessed formulas are 33.72 mg/kg = \textbf{0.003372\%} for Citral and 393.10 mg/kg = \textbf{0.039310\%} for Benzyl Salicylate. The case checks against those ceilings and retains the act that sets them. The label thresholds, statutory maxima, IFRA certificate and lot-specific peroxide condition are separate checks. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance,EuropeanCommission2026Annexes909}
 
 \needspace{5\baselineskip}
 
@@ -607,7 +646,7 @@ Under the amended fragrance-product conditions, the statutory maxima are \textbf
 
 \addcontentsline{toc}{section}{A.18. P-01 analytical record and pump acceptance}
 
-The \hyperref[book:analytical-atlas]{analytical atlas} records the preliminary Citral screen LR-P01-S01801 dated \textbf{10.12.2026} and the confirmatory four-analyte report LR-P01-01801 dated \textbf{11.12.2026} for production lot P018-01. The screen's 40 mg/kg sample LOQ leaves the requested 10 mg/kg check open. The confirmatory report, with a 5 mg/kg Citral LOQ, closes that check before QA release on 11.12.2026.
+The \hyperref[book:analytical-atlas]{analytical atlas} records the preliminary Citral screen LR-P01-S01801 dated \textbf{28.01.2027} and the confirmatory four-analyte report LR-P01-01801 dated \textbf{29.01.2027} for production lot P018-01. The screen's 40 mg/kg sample LOQ leaves the requested 10 mg/kg check open. The confirmatory report, with a 5 mg/kg Citral LOQ, closes that check before QA release on 29.01.2027.
 
 LR-P01 uses a fictional GC assay suited to hydroalcoholic perfume, covering the summed Citral isomers and the substances corresponding to the other three declaration names. The model method has an LOQ of 5 mg/kg for Citral and 10 mg/kg for the other three analytes, with matrix recoveries of 94–105\% and repeatability RSD at most 5\% over the decision ranges. The table shows issued results and expanded analytical uncertainty at k = 2. For P018-01, use the unrounded interval from the analytical worksheet in the atlas. The lab records sealed samples, evaporation control and sampling points. QA reviews fill-position homogeneity and verifies overlap with the supplier calculation bands. Each measured lower bound must also exceed 10 mg/kg under the teaching case's declaration rule. \cite{EuropeanCommission2023Fragrance,AnalyticalValidation,AnalyticalIso17025,AnalyticalUncertainty}
 
@@ -662,15 +701,15 @@ The peroxide rule is the strict upper condition from A.11. It applies to the ups
 Assessment conclusion & For the simulation, A and B qualify for adult skin use with the approved 50 mL GP-50 configuration. Eligible lots require the correct fragrance, an acceptable substance-peroxide record, a verified pump, the approved artwork and the notification record. The 15.00\% FR-18 trial has no approved Part B release. \\ \hline
 Warnings and instructions & External use. Spray on skin away from the face and eyes. Use in a ventilated place. Keep away from heat, sparks and flames. The case supports twelve months' minimum durability in the unopened pack. \\ \hline
 Scientific reasoning & The assessor reviews the alcohol grade, two-route exposure, local irritation and sensitisation, the qualified pump, package compatibility and flash point. Changes to pump output or ingredient evidence trigger review against the recorded assumptions. \\ \hline
-Credentials, date and signature & Simulated assessor AS-P01, qualification record QUAL-P01. Part B A and B dated 07.12.2026 and 10.12.2026. Signature field marked “simulation”. \\ \hline
+Credentials, date and signature & Simulated assessor AS-P01, qualification record QUAL-P01. Part B A and B dated 25.01.2027 and 28.01.2027. Signature field marked “simulation”. \\ \hline
 \end{longtable}
 \endgroup
 
-The carton and bottle carry the applicable particulars. The common Spanish copy is \textbf{P-01 Perfume en vaporizador · 50 mL}, \textbf{Para adultos. Uso externo. Pulverizar sobre la piel del cuello y los antebrazos evitando el rostro y los ojos. Utilizar en un lugar ventilado. Inflamable. Mantener alejado del calor, las chispas y las llamas.}, \textbf{Utilícese preferentemente antes del final de 11/2027}, and \textbf{Lote:} followed by the finished-lot code. The fictional responsible person is \textbf{Cosmética Docente, S.L., Calle Ejemplo 1, 28000 Madrid, España}. P-01 is made in Spain in the exercise. The carton carries the ingredient list under \textbf{Ingredients}. \cite{EuropeanParliamentCouncil2009,Spain2018}
+The carton and bottle carry the applicable particulars. The common Spanish copy is \textbf{P-01 Perfume en vaporizador · 50 mL}, \textbf{Para adultos. Uso externo. Pulverizar sobre la piel del cuello y los antebrazos evitando el rostro y los ojos. Utilizar en un lugar ventilado. Inflamable. Mantener alejado del calor, las chispas y las llamas.}, \textbf{Utilícese preferentemente antes del final de 12/2027}, and \textbf{Lote:} followed by the finished-lot code. The fictional responsible person is \textbf{Cosmética Docente, S.L., Calle Ejemplo 1, 28000 Madrid, España}. P-01 is made in Spain in the exercise. The carton carries the ingredient list under \textbf{Ingredients}. \cite{EuropeanParliamentCouncil2009,Spain2018}
 
 \textbf{P-ES-A and P-ES-B}. \textbf{Ingredients:} Alcohol Denat., Parfum, Aqua, Linalool, Limonene, Citral, Benzyl Salicylate.
 
-The two artwork records map the same ingredient order and four declarations to the assessed 15.00\% and 13.50\% formulas. QA records the artwork and variable lot marks at packing. CPNP-P01 links the simulated EU notification of A dated \textbf{07.12.2026} to the responsible person, emergency information, label and pack photo. It records the update of information relevant to notification for B dated \textbf{11.12.2026}, before the first B placement, with the formula and artwork records attached. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance,EuropeanCommission2026CPNPArticle13,EuropeanCommission2025IngredientGlossary}
+The two artwork records map the same ingredient order and four declarations to the assessed 15.00\% and 13.50\% formulas. QA records the artwork and variable lot marks at packing. CPNP-P01 links the simulated EU notification of A dated \textbf{25.01.2027} to the responsible person, emergency information, label and pack photo. It records the update of information relevant to notification for B dated \textbf{29.01.2027}, before the first B placement, with the formula and artwork records attached. \cite{EuropeanParliamentCouncil2009,CouncilParliament2026OmnibusVI,EuropeanCommission2023Fragrance,EuropeanCommission2026CPNPArticle13}
 
 \needspace{5\baselineskip}
 
@@ -688,11 +727,11 @@ QA verifies the working formula and dose against the certificate, the upstream s
 \hline
 \textbf{Lot / formula / QA date} & \textbf{Evidence at disposition} & \textbf{Final action and Spanish first placing} \\ \hline
 \endhead
-P017-01 / A / 08.12.2026 & FR-17 L17-A at 15.00\%, inside Category 4 certificate ceiling. Pump, peroxide and analytical release pass. CPSR-P01-A, P-ES-A and CPNP-P01 are recorded. & \textbf{RELEASE · P-ES-A.} First placing \textbf{09.12.2026}. \\ \hline
-P018-T / trial / 08.12.2026 & FR-18 L18-A at 15.00\%, above the 14.00\% ceiling. Formula B and its evidence are opened as a separate review. & \textbf{HOLD · TRIAL ONLY.} The bench trial remains outside commercial stock. \\ \hline
-P018-01 / B / 11.12.2026 & FR-18 L18-A at 13.50\%, GP50-08, CPSR-P01-B, acceptable peroxide and authorised LR-P01-01801. P-ES-B and the notification update are recorded. & \textbf{RELEASE · P-ES-B.} First placing \textbf{11.12.2026}, after QA release. \\ \hline
-P018-02 / B / 11.12.2026 & FR-18 L18-A at 13.50\%. Installed GP50-09 pump output is above the qualified range. Formula, peroxide and declaration checks pass. & \textbf{HOLD · PUMP.} Segregate the lot and reopen package and spray review before any release decision. \\ \hline
-P018-03 / B / 11.12.2026 & FR-18 L18-B at 13.50\%. The 21 mmol/L lower bound for upstream peroxide fails. P-ES-B and a passing pump cannot resolve the failure. & \textbf{REJECT.} Block the concentrate lot and trace any other batches using it, including products outside the perfume file. \\ \hline
+P017-01 / A / 26.01.2027 & FR-17 L17-A at 15.00\%, inside Category 4 certificate ceiling. Pump, peroxide and analytical release pass. CPSR-P01-A, P-ES-A and CPNP-P01 are recorded. & \textbf{RELEASE · P-ES-A.} First placing \textbf{27.01.2027}. \\ \hline
+P018-T / trial / 26.01.2027 & FR-18 L18-A at 15.00\%, above the 14.00\% ceiling. Formula B and its evidence are opened as a separate review. & \textbf{HOLD · TRIAL ONLY.} The bench trial remains outside commercial stock. \\ \hline
+P018-01 / B / 29.01.2027 & FR-18 L18-A at 13.50\%, GP50-08, CPSR-P01-B, acceptable peroxide and authorised LR-P01-01801. P-ES-B and the notification update are recorded. & \textbf{RELEASE · P-ES-B.} First placing \textbf{29.01.2027}, after QA release. \\ \hline
+P018-02 / B / 29.01.2027 & FR-18 L18-A at 13.50\%. Installed GP50-09 pump output is above the qualified range. Formula, peroxide and declaration checks pass. & \textbf{HOLD · PUMP.} Segregate the lot and reopen package and spray review before any release decision. \\ \hline
+P018-03 / B / 29.01.2027 & FR-18 L18-B at 13.50\%. The 21 mmol/L lower bound for upstream peroxide fails. P-ES-B and a passing pump cannot resolve the failure. & \textbf{REJECT.} Block the concentrate lot and trace any other batches using it, including products outside the perfume file. \\ \hline
 \end{longtable}
 \endgroup
 
@@ -710,7 +749,7 @@ The companion Python 3 script \textbf{pif-p01-calculations.py} reproduces formul
 
 The following four simulated reports use the finished lots from the \hyperref[book:pif-model]{worked PIF}. The laboratory and personnel identifiers, results, calibration responses and quality-control records are fictional. All concentrations refer to \textbf{mg per kg of finished cosmetic}. The report identifies the laboratory sample. QA separately reviews the sampling plan, fill-position checks and other lot evidence before using a result for disposition. The expanded analytical uncertainty includes preparation and measurement contributions and excludes sampling and between-unit variability. References to published guidance explain the approach to the worked cases. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,AnalyticalValidation,AnalyticalIso17025,AnalyticalUncertainty}
 
-Request rule DR-10 uses the entry-specific declaration trigger \textbf{T = 10.0 mg/kg} for the selected Annex III substances in these two leave-on cosmetics for Spain. The entries require declaration when concentration exceeds T. The fictional laboratory and QA agreed the following rule before testing. Compare unrounded x − U and x + U with T, using the validated reporting capability for the actual matrix and dilution. The rule is a case-specific guard band for the analytical recommendation. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance,AnalyticalUncertainty}
+Request rule DR-10 uses the entry-specific declaration trigger \textbf{τ = 10.0 mg/kg} for the selected Annex III substances in these two leave-on cosmetics for Spain. The entries require declaration when concentration exceeds τ. The fictional laboratory and QA agreed the following rule before testing. Compare unrounded x − U and x + U with τ, using the validated reporting capability for the actual matrix and dilution. The rule is a case-specific guard band for the analytical recommendation. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance,AnalyticalUncertainty}
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.45\linewidth}@{}}
@@ -720,10 +759,10 @@ Request rule DR-10 uses the entry-specific declaration trigger \textbf{T = 10.0 
 \hline
 \textbf{Analytical evidence} & \textbf{Statement under DR-10} & \textbf{QA application to the model lot} \\ \hline
 \endhead
-x + U is at most T & Supports the omission of this name at the stated threshold. & Reconcile the supplier upper bound and the remaining artwork and release checks. \\ \hline
-x − U is above T & Supports declaring the name. & Verify the name and all contributions, then check the finished artwork. \\ \hline
-x − U ≤ T < x + U & Measurement in the uncertainty zone. & Hold the analytical label decision until the evidence is reconciled. \\ \hline
-Report below the sample LOQ, with LOQ above T & Insufficient quantification capability for this decision. & Retain the screen and request a method with adequate matrix-specific capability. \\ \hline
+x + U is at most τ & Supports the omission of this name at the stated threshold. & Reconcile the supplier upper bound and the remaining artwork and release checks. \\ \hline
+x − U is above τ & Supports declaring the name. & Verify the name and all contributions, then check the finished artwork. \\ \hline
+x − U ≤ τ < x + U & Measurement in the uncertainty zone. & Hold the analytical label decision until the evidence is reconciled. \\ \hline
+Report below the sample LOQ, with LOQ above τ & Insufficient quantification capability for this decision. & Retain the screen and request a method with adequate matrix-specific capability. \\ \hline
 \end{longtable}
 \endgroup
 
@@ -743,8 +782,8 @@ If the laboratory reports a quantified result with expanded uncertainty, its two
 \hline
 \textbf{Report field} & \textbf{Completed specimen record} \\ \hline
 \endhead
-Laboratory and request & LD-EX training laboratory, request LR-F01, report LR-F01-01. Commissioned by QA-F01 for formulation A, lot A017-01, fragrance L17-A, AP-50 pack and candidate artwork ES-A. Signed electronically in the exercise by AN-01 and authorised by RV-01 on 09.12.2026. \\ \hline
-Sample and custody & Three sealed AP-50 units from the beginning, middle and end of filling, identified as A017-01-S1 through S3, collected 08.12.2026. Seal log accepted on receipt, protected from light, transport temperature 18.3 °C. Equal masses from the three units form composite CP-A01. Independent preparation aliquots come from the homogenised composite; a retained portion is linked to the custody record. \\ \hline
+Laboratory and request & LD-EX training laboratory, request LR-F01, report LR-F01-01. Commissioned by QA-F01 for formulation A, lot A017-01, fragrance L17-A, AP-50 pack and candidate artwork ES-A. Signed electronically in the exercise by AN-01 and authorised by RV-01 on 27.01.2027. \\ \hline
+Sample and custody & Three sealed AP-50 units from the beginning, middle and end of filling, identified as A017-01-S1 through S3, collected 26.01.2027. Seal log accepted on receipt, protected from light, transport temperature 18.3 °C. Equal masses from the three units form composite CP-A01. Independent preparation aliquots come from the homogenised composite; a retained portion is linked to the custody record. \\ \hline
 Measurand and basis & Total limonene corresponding to Annex III entry 88 in the finished emulsion, on a mass basis. LM-01 covers the relevant isomer contribution and uses qualified chromatographic and mass-spectral identity criteria. \\ \hline
 Method and validation & Fictional GC–MS LM-01, revision 1. Matrix verification covers reporting from 2.0 to 20.0 mg/kg, recovery of 95–103\% at 8, 10 and 12 mg/kg, repeatability RSD at most 5\%, LOD 0.60 mg/kg and LOQ 2.0 mg/kg in the finished emulsion. No matrix modification or additional dilution recorded. Training laboratory scope only. \\ \hline
 Specimen preparation and calibration & Two 1.0000 g aliquots independently extracted and adjusted to 20.00 mL, with internal standard. The calibration uses analyte-to-internal-standard response ratio r and extract concentration c in mg/L. File CAL-F01-08 records standards and the fit given below. \\ \hline
@@ -767,7 +806,7 @@ Identity and fill-position checks & Retention time difference at most 0.04 min a
 \end{longtable}
 \endgroup
 
-The standard uncertainty contributions are \textbf{0.09, 0.12, 0.17 and 0.10 mg/kg} for calibration, preparation repeatability, recovery and the mass-to-volume conversion, respectively. The simulated worksheet treats them as uncorrelated contributions without overlap. Combine them in quadrature to obtain \textbf{u = 0.24779 mg/kg}. Expanded uncertainty \textbf{U = 2u = 0.49558 mg/kg} gives a decision interval of \textbf{8.60442–9.59558 mg/kg}. The issued result is \textbf{9.1 ± 0.5 mg/kg} (k = 2). The upper bound is at most 10.0 mg/kg, which supports omission of Limonene in the sample tested under DR-10. QA confirms the supplier band 8.80–9.30 mg/kg and uses LR-F01-01 for the ES-A release on \textbf{09.12.2026}. The model records the first placing on \textbf{10.12.2026}. \cite{EuropeanCommission2023Fragrance,AnalyticalIso17025,AnalyticalUncertainty}
+The standard uncertainty contributions are \textbf{0.09, 0.12, 0.17 and 0.10 mg/kg} for calibration, preparation repeatability, recovery and the mass-to-volume conversion, respectively. The simulated worksheet treats them as uncorrelated contributions without overlap. Combine them in quadrature to obtain \textbf{u = 0.24779 mg/kg}. Expanded uncertainty \textbf{U = 2u = 0.49558 mg/kg} gives a decision interval of \textbf{8.60442–9.59558 mg/kg}. The issued result is \textbf{9.1 ± 0.5 mg/kg} (k = 2). The upper bound is at most 10.0 mg/kg, which supports omission of Limonene in the sample tested under DR-10. QA confirms the supplier band 8.80–9.30 mg/kg and uses LR-F01-01 for the ES-A release on \textbf{27.01.2027}. The model records the first placing on \textbf{28.01.2027}. \cite{EuropeanCommission2023Fragrance,AnalyticalIso17025,AnalyticalUncertainty}
 
 \needspace{5\baselineskip}
 
@@ -804,16 +843,16 @@ Authorised statement & \textbf{7,900 ± 250 mg/kg} (0.790 ± 0.025\%). The upper
 \hline
 \textbf{Report field} & \textbf{Completed specimen record} \\ \hline
 \endhead
-Laboratory and request & LD-EX, request LR-F01, report LR-F01-02. Formula A, lot A017-02, fragrance L17-B, AP-50 and candidate ES-A. AN-01 prepares, RV-01 authorises on 09.12.2026. \\ \hline
-Sample and custody & Units A017-02-S1 through S3 sampled from the beginning, middle and end on 08.12.2026. Seals and 18.5 °C transport log accepted. Equal masses yield CP-A02; two independent aliquots and retained sample logged. \\ \hline
+Laboratory and request & LD-EX, request LR-F01, report LR-F01-02. Formula A, lot A017-02, fragrance L17-B, AP-50 and candidate ES-A. AN-01 prepares, RV-01 authorises on 27.01.2027. \\ \hline
+Sample and custody & Units A017-02-S1 through S3 sampled from the beginning, middle and end on 26.01.2027. Seals and 18.5 °C transport log accepted. Equal masses yield CP-A02; two independent aliquots and retained sample logged. \\ \hline
 Measurand and method & Total Annex III entry 88 limonene in finished emulsion. LM-01 revision 1, same CAL-F01-08 sequence, 1.0000 g to 20.00 mL for each aliquot, LOD 0.60 mg/kg, LOQ 2.0 mg/kg. No extra dilution. \\ \hline
 Sample results and controls & Response ratios 1.012 and 1.028 give 9.920 and 10.080 mg/kg. Mean 10.000 mg/kg and RPD 1.60\%. Shared blank and independent checks passed. A 5.00 mg/kg spike gives 15.15 mg/kg, or 103\% recovery. Identity checks passed; the position checks 9.88, 10.02 and 10.10 mg/kg have a 0.22 mg/kg spread. \\ \hline
 Uncertainty and statement & Standard terms 0.10, 0.15, 0.22 and 0.09 mg/kg combined in quadrature give u = 0.29833 mg/kg and U = 0.59666 mg/kg at k = 2. Report \textbf{10.0 ± 0.6 mg/kg}; the decision interval is \textbf{9.40334–10.59666 mg/kg}. DR-10 gives \textbf{inconclusive}. \\ \hline
-QA disposition & Supplier band 9.80–10.30 mg/kg also crosses T. On 09.12.2026 QA holds A017-02 and segregates ES-A stock. Keep the first result and confirm source bounds, sampling and artwork before any new disposition. The model records no first placing. \\ \hline
+QA disposition & Supplier band 9.80–10.30 mg/kg also crosses τ. On 27.01.2027 QA holds A017-02 and segregates ES-A stock. Keep the first result and confirm source bounds, sampling and artwork before any new disposition. The model records no first placing. \\ \hline
 \end{longtable}
 \endgroup
 
-The run meets its technical acceptance checks. The inconclusive decision follows from the sample result near T and its uncertainty, even when the displayed central value is equal to the threshold. Compare the upper and lower bounds before issuing the statement. \cite{EuropeanCommission2023Fragrance,AnalyticalValidation,AnalyticalUncertainty}
+The run meets its technical acceptance checks. The inconclusive decision follows from the sample result near τ and its uncertainty, even when the displayed central value is equal to the threshold. Compare the upper and lower bounds before issuing the statement. \cite{EuropeanCommission2023Fragrance,AnalyticalValidation,AnalyticalUncertainty}
 
 \needspace{5\baselineskip}
 
@@ -829,8 +868,8 @@ The run meets its technical acceptance checks. The inconclusive decision follows
 \hline
 \textbf{Report field} & \textbf{Completed specimen record} \\ \hline
 \endhead
-Laboratory and request & LD-SC training laboratory, request LR-P01, preliminary report LR-P01-S01801. Formula B, lot P018-01, fragrance L18-A, 50 mL glass and GP50-08 pump, artwork P-ES-B. Analyst AN-02 and reviewer RV-02 issue the screen on 10.12.2026. \\ \hline
-Sample and custody & Three sealed production units P018-01-S1 through S3 taken at the beginning, middle and end of filling on 10.12.2026. Seal log accepted at 19.1 °C. Equal masses from each unit form closed composite CP-P01. Custody entry S-P01 links this screen and the reserved portion for the confirmatory test. \\ \hline
+Laboratory and request & LD-SC training laboratory, request LR-P01, preliminary report LR-P01-S01801. Formula B, lot P018-01, fragrance L18-A, 50 mL glass and GP50-08 pump, artwork P-ES-B. Analyst AN-02 and reviewer RV-02 issue the screen on 28.01.2027. \\ \hline
+Sample and custody & Three sealed production units P018-01-S1 through S3 taken at the beginning, middle and end of filling on 28.01.2027. Seal log accepted at 19.1 °C. Equal masses from each unit form closed composite CP-P01. Custody entry S-P01 links this screen and the reserved portion for the confirmatory test. \\ \hline
 Measurand and purpose & Total Citral as the sum of neral and geranial, in mg/kg of finished hydroalcoholic perfume. The agreed comparison is with the 10.0 mg/kg declaration trigger. \\ \hline
 Method and limitation & Fictional GC–MS broad-range screen SC-02. The matrix verification covers 40–400 mg/kg after the chosen dilution. This screen uses 1.0000 g to 100.00 mL and an additional dilution factor of 5. The diluted-solution LOD is 0.024 mg/L and LOQ is 0.080 mg/L. \\ \hline
 Sequence and result & Blank below the screening LOD. Independent 0.160 mg/L total-Citral control returns 0.156 mg/L, or 97.5\% recovery. A qualified Citral signal is present below the quantification range. The issued result is \textbf{<40 mg/kg (below the sample LOQ)}. \\ \hline
@@ -854,7 +893,7 @@ The multiplier for the finished product is \textbf{(0.10000 L / 0.0010000 kg) ×
 \hline
 \textbf{Report field} & \textbf{Completed specimen record} \\ \hline
 \endhead
-Laboratory, specimen and custody & LD-EX, report LR-P01-01801, signed in the exercise by AN-03 and authorised by RV-01 on 11.12.2026. The reserved sealed portion of CP-P01 is received without a custody deviation. Report retains LR-P01-S01801, batch P018-01, formula B, fragrance L18-A, GP50-08, seal IDs and candidate P-ES-B. \\ \hline
+Laboratory, specimen and custody & LD-EX, report LR-P01-01801, signed in the exercise by AN-03 and authorised by RV-01 on 29.01.2027. The reserved sealed portion of CP-P01 is received without a custody deviation. Report retains LR-P01-S01801, batch P018-01, formula B, fragrance L18-A, GP50-08, seal IDs and candidate P-ES-B. \\ \hline
 Purpose and measurands & Quantify Linalool, total Limonene, Citral (neral plus geranial) and Benzyl Salicylate on a finished-perfume mass basis. Apply DR-10 independently to each declaration name. The ingredient restriction review is recorded separately in A.17 of the worked PIF. \\ \hline
 Method and scope & Fictional matrix-qualified GC–MS PM-01, revision 1. Separately prepared 1.0000 g aliquots are adjusted to 100.00 mL, stored closed and tested without the extra screening dilution. Identity checks use reference retention and qualifier ion ratios. The working ranges on a product basis are 5–60 mg/kg for Citral at the verified isomer proportions and 10–500 mg/kg for the other three analytes. \\ \hline
 Detection, quantification and validation & LOD and LOQ are 1.5 and 5 mg/kg for total Citral and 3.0 and 10 mg/kg for the other three analytes. Recovery in the verified range is 94–105\%; repeatability RSD at most 5\%. The total-Citral validation includes both isomers and the range of relative proportions expected from the supplier. \\ \hline
@@ -911,7 +950,7 @@ Benzyl Salicylate & 335 / 341 & 2.40, 3.20, 6.00, 2.00 & 338 ± 15 \\ \hline
 \end{longtable}
 \endgroup
 
-The lower decision bounds, calculated before rounding, are approximately \textbf{387.14, 309.09, 24.01 and 323.03 mg/kg}, respectively. All exceed 10.0 mg/kg and their respective analytical intervals overlap the supplier calculation bands in the PIF. The issued report \textbf{supports all four declarations}. QA attaches both reports to AL-P01, retains the names in P-ES-B and verifies the formula, peroxide, pump and notification checks. The simulated QA release follows report authorisation on \textbf{11.12.2026}. First placing follows QA release that day. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance,AnalyticalUncertainty}
+The lower decision bounds, calculated before rounding, are approximately \textbf{387.14, 309.09, 24.01 and 323.03 mg/kg}, respectively. All exceed 10.0 mg/kg and their respective analytical intervals overlap the supplier calculation bands in the PIF. The issued report \textbf{supports all four declarations}. QA attaches both reports to AL-P01, retains the names in P-ES-B and verifies the formula, peroxide, pump and notification checks. The simulated QA release follows report authorisation on \textbf{29.01.2027}. First placing follows QA release that day. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2023Fragrance,AnalyticalUncertainty}
 
 \needspace{5\baselineskip}
 
@@ -923,7 +962,7 @@ The companion Python 3 script \textbf{analytical-atlas-calculations.py} reproduc
 
 \chapter{Ingredients, markets and dates}\label{book:market-matrix}
 
-This matrix links the finished formulas and supplier identities for \textbf{F-01 and P-01} to the ingredient entries, dates and artwork checks for \textbf{Spain, the Netherlands, Northern Ireland and Great Britain}. The rule check is dated \textbf{11.12.2026}. It uses the EU consolidation of \textbf{18.05.2026}, the relevant amending acts and their corrigenda, the GB revised annexes and listed effects, and the cited national and OPSS guidance. Use the authentic amending act to resolve scope and transition wording. The formula, lot and release records are teaching specimens. \cite{EuropeanParliamentCouncil2009,OPSS2026,Spain2018,Netherlands2011,GreatBritain2026,JointCommittee2023,EuropeanCommission2026Annexes909}
+This matrix links the finished formulas and supplier identities for \textbf{F-01 and P-01} to the ingredient entries, dates and artwork checks for \textbf{Spain, the Netherlands, Northern Ireland and Great Britain}. The EU check is dated \textbf{30.12.2026} and uses Regulation (EC) No 1223/2009 as amended by Regulation (EU) 2026/2655, the acts that amend its annexes and their corrigenda. The Great Britain check is dated \textbf{11.12.2026} and uses the GB revised annexes and listed effects. Both use the cited national and OPSS guidance. Use the authentic amending act to resolve scope and transition wording. The formula, lot and release records are teaching specimens. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,CouncilParliament2026OmnibusVI,Spain2018,Netherlands2011,EuropeanCommission2026Annexes909,OPSS2026,JointCommittee2023}
 
 \needspace{5\baselineskip}
 
@@ -931,7 +970,7 @@ This matrix links the finished formulas and supplier identities for \textbf{F-01
 
 \addcontentsline{toc}{section}{B.1. Start with the decision date}
 
-For each market release, write \textbf{five dates} into the file: the legal text's version date, the amending act's entry-into-force date, its application date, the first placement of the relevant batch and any last date for supplying existing stock. A proposed amendment or scientific opinion belongs in a watch list until an adopted instrument supplies a legal effect. The \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/legislation\_en}{Commission legislation page}, \href{https://eur-lex.europa.eu/eli/reg/2009/1223/2026-05-18/eng}{EUR-Lex consolidated text} and \href{https://www.legislation.gov.uk/eur/2009/1223/2026-08-15}{UK revised text} are entry points, not a replacement for the particular annex entry and amendment. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,EuropeanCommission2026Annexes909,CommissionTopicLegislation}
+For each market release, write \textbf{five dates} into the file: the legal text's version date, the amending act's entry-into-force date, its application date, the first placement of the relevant batch and any last date for supplying existing stock. A proposed amendment or scientific opinion belongs in a watch list until an adopted instrument supplies a legal effect. The \href{https://single-market-economy.ec.europa.eu/sectors/cosmetics/legislation\_en}{Commission legislation page}, \href{https://eur-lex.europa.eu/eli/reg/2009/1223/oj/eng}{EUR-Lex text of Regulation (EC) No 1223/2009}, \href{https://eur-lex.europa.eu/eli/reg/2026/2655/oj/eng}{Regulation (EU) 2026/2655} and \href{https://www.legislation.gov.uk/eur/2009/1223/2026-08-15}{UK revised text} are entry points, not a replacement for the particular annex entry and amendment. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,EuropeanCommission2026Annexes909,CommissionTopicLegislation}
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.45\linewidth}@{}}
@@ -946,16 +985,16 @@ Responsible person & Identify the eligible person under Articles 4–5 for the a
 Safety assessment & Article 3 and Article 10 require a pre-placement assessment and an Annex I CPSR by a qualified assessor. & Apply GB Articles 3 and 10 and the GB Annex I; confirm the assessor's qualification route. \\ \hline
 Product Information File & Article 11 requires the five components, updates, authority access and ten-year retention from the last batch's placement. & Apply GB Article 11, including its access address, English language and retention provisions. \\ \hline
 Manufacturing & Article 8 requires good manufacturing practice; verify the relevant harmonised-standard reference and site evidence. & Apply GB Article 8 and the designated-standard route; record site and contractor evidence. \\ \hline
-Ingredient restriction & Apply Articles 14–17 and current Annexes II–VI entry by entry, including footnotes, use category and transitions. & Apply the GB annexes and amending statutory instruments on the intended placement and supply dates. \\ \hline
+Ingredient restriction & Apply Articles 14, 15, 16 and 17 and current Annexes II–VI entry by entry, including footnotes, use category and transitions. & Apply the GB annexes and amending statutory instruments on the intended placement and supply dates. \\ \hline
 Fragrance & Reconcile Annex III allergen names and thresholds with supplier disclosure, all contribution sources and artwork. IFRA records are additional product-stewardship evidence. & Check GB Annex III and its transitions independently; confirm IFRA use category and supplier certificate separately. \\ \hline
-Nanomaterials & Assess Article 13 identity reporting and whether the additional Article 16 six-month procedure applies. & Assess GB Articles 13 and 16 and the GB notification route. \\ \hline
+Nanomaterials & Assess Article 13 identity reporting and whether the Article 16(3) notification is also required. Both come before placement. & Assess GB Articles 13 and 16 and the GB notification route, with the GB six-month period. \\ \hline
 Notification & Submit Article 13 information through CPNP before placement; keep label and pack-image submissions and updates. & Submit through SCPN before GB placement; keep the submitted fields, packaging and updates. \\ \hline
-Label and claims & Apply Articles 19–21, common claims criteria and any related consumer-law rule triggered by the wording. & Apply GB Articles 19–21 and the relevant UK consumer and advertising rules. \\ \hline
+Label and claims & Apply Articles 19–21, common claims criteria and any related consumer-law rule triggered by the wording. For distance sales, prepare the Article 19(7) offer. & Apply GB Articles 19–21 and the relevant UK consumer and advertising rules. \\ \hline
 Adverse effects and enforcement & Record Article 23 serious undesirable effect reports, Articles 22–28 surveillance and corrective action. & Apply the corresponding GB provisions and enforcement rules; keep the market-specific notification trail. \\ \hline
 \end{longtable}
 \endgroup
 
-The legal sources for the rows are the EU and GB cosmetics texts, the Commission guidance on the safety report and claims, and the regulator guidance on the notification systems. A row is a question to close for a specified product; it is not an assertion that the same ingredient entry or transitional date applies to every formula. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,GreatBritain2026,EuropeanCommission2013Claims,EuropeanCommission2026CPNPArticle13,OPSS2020SCPN}
+The legal sources for the rows are the EU and GB cosmetics texts, the Commission guidance on the safety report and claims, and the regulator guidance on the notification systems. A row is a question to close for a specified product; it is not an assertion that the same ingredient entry or transitional date applies to every formula. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,GreatBritain2026,EuropeanCommission2026CPNPArticle13,OPSS2020SCPN,EuropeanCommission2013Claims}
 
 \needspace{5\baselineskip}
 
@@ -972,8 +1011,8 @@ The legal sources for the rows are the EU and GB cosmetics texts, the Commission
 \textbf{Market} & \textbf{Additional question} & \textbf{Evidence to keep with the release record} \\ \hline
 \endhead
 Spain & If the PIF is held in Spain, apply Article 6 of Royal Decree 85/2018 on Spanish availability and the authority's treatment of specialist English or French documents. Check the Spanish label particulars. & Spanish PIF access record, approved artwork and translations; activity declaration where manufacturing or import activity triggers Article 18. \\ \hline
-Netherlands & Article 3 of the \emph{Warenwetbesluit cosmetische producten 2011} permits Dutch or English for the Article 11(2) PIF information. Check the label particulars that must be in Dutch. & PIF language record, Dutch artwork, distributor translation decision and CPNP record. \\ \hline
-Northern Ireland & Apply the EU cosmetics regime under the Windsor Framework as relevant to the product. Verify establishment, notification and any specific application arrangement. & EU-version annex check, Northern Ireland supply route, CPNP evidence and artwork. \\ \hline
+Netherlands & Article 3 of the \emph{Warenwetbesluit cosmetische producten 2011} permits Dutch or English for the PIF referred to in Article 11(1). Check the label particulars that must be in Dutch. & PIF language record, Dutch artwork, distributor translation decision and CPNP record. \\ \hline
+Northern Ireland & Apply the EU cosmetics rules, including Regulation (EU) 2026/2655, under the Windsor Framework. Verify establishment, notification and any specific application arrangement. & EU-version annex check, Northern Ireland supply route, CPNP evidence and artwork. \\ \hline
 Great Britain & Apply the GB revised regulation, statutory instruments and designated standards. Check qualifying Northern Ireland goods only when that route is factually engaged. & GB-version annex check, responsible-person record, English PIF, SCPN evidence and GB artwork. \\ \hline
 \end{longtable}
 \endgroup
@@ -986,7 +1025,7 @@ The Spanish and Dutch overlays come from their national instruments; the UK dist
 
 \addcontentsline{toc}{section}{B.3. Apply the matrix to the two specimen products}
 
-The \hyperref[book:pif-model]{worked PIF} provides the simulated Spanish dispositions. The ingredient and date checks below extend the same formula and lot data to all four markets. F-01 is a non-spray leave-on moisturiser for adult facial skin, outside the body-lotion, eye-product and face make-up categories in the relevant entries. P-01 is a hydroalcoholic fine fragrance applied to the skin with a mechanical pump. Both are leave-on cosmetics. A denotes FR-17, B denotes FR-18 at the assessed dose, and T is the P-01 trial with FR-18 at 15.00\%. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,EuropeanCommission2023Fragrance,IFRA2026}
+The \hyperref[book:pif-model]{worked PIF} provides the simulated Spanish dispositions. The ingredient and date checks below extend the same formula and lot data to all four markets. F-01 is a non-spray leave-on moisturiser for adult facial skin, outside the body-lotion, eye-product and face make-up categories in the relevant entries. P-01 is a hydroalcoholic fine fragrance applied to the skin with a mechanical pump. Both are leave-on cosmetics. A denotes FR-17, B denotes FR-18 at the assessed dose, and T is the P-01 trial with FR-18 at 15.00\%. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,IFRA2026,EuropeanCommission2023Fragrance}
 
 \needspace{5\baselineskip}
 
@@ -1021,7 +1060,7 @@ Triethyl Citrate, CAS 77-93-0, in Parfum & 0.49615 / 0.49595\% & 14.88450 / 13.3
 \end{longtable}
 \endgroup
 
-The screen for these base identities uses Annexes II–VI of the EU consolidation and the relevant GB text. For materials supplied as mixtures, verify the actual grade, additives and supplier lot. Where the intended identity and use have no identified numerical annex ceiling, retain the Article 3 and Annex I safety assessment and screen the actual impurities, traces, CMR classification and any applicable restrictions outside the cosmetic annexes. The annex search supplies neither a purity specification nor an acceptance limit for a prohibited trace. Article 17 requires its own assessment when the facts engage it. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,GreatBritain2026}
+The screen for these base identities uses Annexes II–VI of the EU Regulation and the relevant GB text. For materials supplied as mixtures, verify the actual grade, additives and supplier lot. Where the intended identity and use have no identified numerical annex ceiling, retain the Article 3 and Annex I safety assessment and screen the actual impurities, traces, CMR classification and any applicable restrictions outside the cosmetic annexes. The annex search supplies neither a purity specification nor an acceptance limit for a prohibited trace. Article 17 requires its own assessment when the facts engage it. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,GreatBritain2026}
 
 \needspace{5\baselineskip}
 
@@ -1070,9 +1109,9 @@ Great Britain & Apply GB Annex V/29 and Annex III/70, 75, 84 and 88. The EU-spec
 \end{longtable}
 \endgroup
 
-Use the common ingredient names and the declaration names triggered for the lot under \textbf{Ingredients}, the specified heading in Article 19(1)(g). The worked PIF gives Spanish artwork only. For the other markets verify the particulars, language and precautions, including P-01 spray and flammability precautions, before issuing local artwork. A batch already first placed on the Union market in Spain and then distributed in the Netherlands has a subsequent supply event, with its own artwork and language checks. Record the NI and GB supply routes separately, including any facts needed to establish status for qualifying NI goods. \cite{EuropeanParliamentCouncil2009,OPSS2026,Spain2018,Netherlands2011,GreatBritain2026,JointCommittee2023,EuropeanCommission2026CPNPArticle13,OPSS2020SCPN,EuropeanCommission2025IngredientGlossary} \href{https://www.nvwa.nl/onderwerpen/productveiligheid/cosmetica/checklist-etiketteringsverplichtingen-cosmetica}{NVWA labelling checklist}.
+Use the common ingredient names and the declaration names triggered for the lot under \textbf{Ingredients}, the specified heading in Article 19(1)(g). The worked PIF gives Spanish artwork only. For the other markets verify the particulars, language and precautions, including P-01 spray and flammability precautions, before issuing local artwork. A batch already first placed on the Union market in Spain and then distributed in the Netherlands has a subsequent supply event, with its own artwork and language checks. Record the NI and GB supply routes separately, including any facts needed to establish status for qualifying NI goods. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,CouncilParliament2026OmnibusVI,EuropeanCommission2026CPNPArticle13,OPSS2020SCPN,Spain2018,Netherlands2011,OPSS2026,JointCommittee2023} \href{https://www.nvwa.nl/onderwerpen/productveiligheid/cosmetica/checklist-etiketteringsverplichtingen-cosmetica}{NVWA labelling checklist}.
 
-For Spain, the Netherlands and Northern Ireland, check the common names against the applicable EU glossary, Decision (EU) 2025/1175, which applies from \textbf{30.07.2026}. For ordinary GB supply check the GB Article 19 and Article 33 ingredient-naming route. Names for the regulated allergens in B.5 come from the applicable Annex III entry. \cite{EuropeanParliamentCouncil2009,OPSS2026,GreatBritain2026,EuropeanCommission2025IngredientGlossary}
+For Spain, the Netherlands and Northern Ireland, express the ingredients by the common ingredient name in accordance with the internationally recognised nomenclature under Article 19(6). For ordinary GB supply check the GB Article 19 and Article 33 ingredient-naming route. Names for the regulated allergens in B.5 come from the applicable Annex III entry. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,CouncilParliament2026OmnibusVI,OPSS2026}
 
 \needspace{5\baselineskip}
 
@@ -1080,7 +1119,7 @@ For Spain, the Netherlands and Northern Ireland, check the common names against 
 
 \addcontentsline{toc}{section}{B.7. Transition dates and evidence to retain}
 
-Filing record DATE-SKU separates the date the source text was checked, the entry into force of the amending act, the first placing restriction, the end of continued availability and the product's actual first placing and supply dates. For an exception, log the finished batch, purchase or dispatch evidence showing the first placing date, the earlier requirements the batch met, the artwork in use, and the last permitted supply date. Check durability and other applicable requirements separately. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,EuropeanCommission2023Fragrance,EuropeanCommission2026Annexes909}
+Filing record DATE-SKU separates the date the source text was checked, the entry into force of the amending act, the first placing restriction, the end of continued availability and the product's actual first placing and supply dates. For an exception, log the finished batch, purchase or dispatch evidence showing the first placing date, the requirements the batch met on that date, the artwork in use, and the last permitted supply date. Check durability and other applicable requirements separately. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,EuropeanCommission2023Fragrance,EuropeanCommission2026Annexes909}
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}@{}}
@@ -1090,10 +1129,10 @@ Filing record DATE-SKU separates the date the source text was checked, the entry
 \hline
 \textbf{Instrument and relevant scope} & \textbf{First placing cut-off} & \textbf{Making available cut-off} & \textbf{Decision for the specimens} \\ \hline
 \endhead
-Spain, Netherlands, NI · Regulation (EU) 2023/1545, relevant Annex III transition footnotes & The text permits first placing of eligible products \textbf{until 31.07.2026}. Verify the footnote for the exact identity. & The corresponding availability provision runs \textbf{until 31.07.2028} for eligible stock. & Use the applicable December 2026 declaration rules on all new model batches. Retain the declarations already required for d-limonene, Linalool, Citral and Benzyl Salicylate under the older entries. \\ \hline
-Spain, Netherlands, NI · 2026/909, entry 70 Citral CAS 5392-40-5 and entry 75 Benzyl Salicylate CAS 118-58-1 (footnote **) & Non-compliant products may no longer be first placed \textbf{from 01.01.2027}. & Non-compliant products may no longer be made available \textbf{from 01.07.2028}. & Apply the amended concentration ceilings in the assessment even for the December model. Retain supplied Citral identity and total isomer calculation separately. \\ \hline
+Spain, Netherlands, NI · Regulation (EU) 2023/1545, relevant Annex III transition footnotes & The text permits first placing of eligible products \textbf{until 31.07.2026}. Verify the footnote for the exact identity. & The corresponding availability provision runs \textbf{until 31.07.2028} for eligible stock. & The model batches are first placed in January 2027, after this date. All of them must carry the declarations for d-limonene, Linalool, Citral and Benzyl Salicylate where the thresholds are exceeded. \\ \hline
+Spain, Netherlands, NI · 2026/909, entry 70 Citral CAS 5392-40-5 and entry 75 Benzyl Salicylate CAS 118-58-1 (footnote **) & Non-compliant products may no longer be first placed \textbf{from 01.01.2027}. & Non-compliant products may no longer be made available \textbf{from 01.07.2028}. & The model batches are first placed after this date, so the concentration ceilings apply. Retain supplied Citral identity and total isomer calculation separately. \\ \hline
 Spain, Netherlands, NI · 2026/909, entry 70 geranial CAS 141-27-5 and neral CAS 106-26-3 (footnote ***) & Non-compliant products may no longer be first placed \textbf{from 01.01.2027}. & Non-compliant products may no longer be made available \textbf{from 01.08.2028}. & Use this date only after the supplier identity and the applicable footnote are verified. The simulated supplier records identify Citral CAS 5392-40-5; its analytical sum of the two isomers does not extend its stock date. \\ \hline
-Spain, Netherlands, NI · Annex V/29 and Annex III/84 and the d-limonene conditions of III/88 & No new placing transition identified for phenoxyethanol, Linalool or the stated d-limonene conditions in the checked changes. & Apply their applicable limits and conditions at supply. & Do not use the expanded-limonene identities' transition to waive the pre-existing d-limonene declaration or peroxide condition for these formulas. \\ \hline
+Spain, Netherlands, NI · Annex V/29 and Annex III/84 and the d-limonene conditions of III/88 & No new placing transition identified for phenoxyethanol, Linalool or the stated d-limonene conditions in the checked changes. & Apply their applicable limits and conditions at supply. & The transition for the other limonene identities does not waive the d-limonene declaration or peroxide condition for these formulas. \\ \hline
 Great Britain · Annex III/70, 75, 84, 88; Annex V/29 & No placing transition for the named model identities was identified in the checked GB effects and amending acts. & No separate sell-through window for these identities was identified. & Apply the GB rows in B.5. The 2026 EU dates and the GB transitions for other substances do not move these GB decisions. \\ \hline
 Great Britain · Article 19(1)(a) artwork & Through \textbf{31.12.2027}, the provision can be satisfied by meeting the corresponding EU-law requirements for the name, address and origin particulars, as described by OPSS. & Review the artwork route for any supply after that transition. & The transition concerns the printed particulars. Keep the actual GB responsible person and SCPN record, and use the applicable GB ingredient checks throughout. \\ \hline
 \end{longtable}
@@ -1109,7 +1148,7 @@ For GB, S.I. 2026/109 brings its Hexyl Salicylate restriction into effect on \te
 
 \addcontentsline{toc}{section}{B.8. Apply the dates, limits and label triggers to the lots}
 
-At the check date, the \textbf{F-01 upper bounds} of 1.20 mg/kg Citral and 13.10 mg/kg Benzyl Salicylate are below the amended EU maxima of \textbf{1,500} and \textbf{5,000 mg/kg} respectively. For P-01 the highest bounds across assessed formulas A/B are 33.72 and 393.10 mg/kg, below its maxima of \textbf{6,000} and \textbf{40,000 mg/kg} respectively. Each formulation can satisfy these substance ceilings while requiring a declaration for one or both constituents. In GB use the declaration trigger and documented assessor evidence for these two rows. All four markets retain the linked CPSR and evidence for the 1.00\% phenoxyethanol ceiling and the limonene peroxide condition where applicable. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,EuropeanCommission2023Fragrance,EuropeanCommission2026Annexes909}
+At the check date, the \textbf{F-01 upper bounds} of 1.20 mg/kg Citral and 13.10 mg/kg Benzyl Salicylate are below the EU maxima of \textbf{1,500} and \textbf{5,000 mg/kg} respectively. For P-01 the highest bounds across assessed formulas A/B are 33.72 and 393.10 mg/kg, below its maxima of \textbf{6,000} and \textbf{40,000 mg/kg} respectively. Each formulation can satisfy these substance ceilings while requiring a declaration for one or both constituents. In GB use the declaration trigger and documented assessor evidence for these two rows. All four markets retain the linked CPSR and evidence for the 1.00\% phenoxyethanol ceiling and the limonene peroxide condition where applicable. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,EuropeanCommission2023Fragrance,EuropeanCommission2026Annexes909}
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.45\linewidth}@{}}
@@ -1119,23 +1158,49 @@ At the check date, the \textbf{F-01 upper bounds} of 1.20 mg/kg Citral and 13.10
 \hline
 \textbf{Model lot and QA date} & \textbf{Ingredient conclusion for the market review} & \textbf{Disposition and recorded Spanish first placing} \\ \hline
 \endhead
-F-01 A017-01, 09.12.2026 & Declare Linalool and Benzyl Salicylate. The supplier and laboratory bounds support omission of Limonene. Citral stays below its trigger. LR-F01-01 also supports phenoxyethanol conformity. & \textbf{RELEASE · ES-A.} First placing \textbf{10.12.2026}. \\ \hline
-F-01 A017-02, 09.12.2026 & LR-F01-02 and the supplier band cross 10 mg/kg for the d-limonene identity. & \textbf{HOLD.} Segregate the lot and ES-A cartons. No first placing. \\ \hline
-F-01 B018-01, 11.12.2026 & Declare Limonene, Linalool and Benzyl Salicylate. Citral stays below its trigger. & \textbf{RELEASE AFTER REWORK · ES-B.} First placing \textbf{11.12.2026}, after QA release. \\ \hline
-F-01 B018-02, 11.12.2026 & L18-B d-limonene peroxide has a lower bound of 21 mmol/L. & \textbf{REJECT.} No first placing. Trace L18-B across dossiers. \\ \hline
-P-01 P017-01, 08.12.2026 & At 15.00\% FR-17 declare Linalool, Limonene, Citral and Benzyl Salicylate. & \textbf{RELEASE · P-ES-A.} First placing \textbf{09.12.2026}. \\ \hline
-P-01 P018-T, 08.12.2026 & The 15.00\% FR-18 trial exceeds its 14.00\% Category 4 certificate ceiling. & \textbf{HOLD · TRIAL ONLY.} No first placing. \\ \hline
-P-01 P018-01, 11.12.2026 & At 13.50\% FR-18 declare the same four names. LR-P01-01801 closes the Citral check left open by the 10.12.2026 screen. & \textbf{RELEASE · P-ES-B.} First placing \textbf{11.12.2026}, after QA release. \\ \hline
-P-01 P018-02, 11.12.2026 & Ingredient checks pass at 13.50\% FR-18. The GP50-09 pump falls outside the assessed range. & \textbf{HOLD · PUMP.} No first placing. \\ \hline
-P-01 P018-03, 11.12.2026 & L18-B d-limonene peroxide has the same 21 mmol/L lower bound as for F-01 B018-02. & \textbf{REJECT.} No first placing. Block further use of L18-B. \\ \hline
+F-01 A017-01, 27.01.2027 & Declare Linalool and Benzyl Salicylate. The supplier and laboratory bounds support omission of Limonene. Citral stays below its trigger. LR-F01-01 also supports phenoxyethanol conformity. & \textbf{RELEASE · ES-A.} First placing \textbf{28.01.2027}. \\ \hline
+F-01 A017-02, 27.01.2027 & LR-F01-02 and the supplier band cross 10 mg/kg for the d-limonene identity. & \textbf{HOLD.} Segregate the lot and ES-A cartons. No first placing. \\ \hline
+F-01 B018-01, 29.01.2027 & Declare Limonene, Linalool and Benzyl Salicylate. Citral stays below its trigger. & \textbf{RELEASE AFTER REWORK · ES-B.} First placing \textbf{29.01.2027}, after QA release. \\ \hline
+F-01 B018-02, 29.01.2027 & L18-B d-limonene peroxide has a lower bound of 21 mmol/L. & \textbf{REJECT.} No first placing. Trace L18-B across dossiers. \\ \hline
+P-01 P017-01, 26.01.2027 & At 15.00\% FR-17 declare Linalool, Limonene, Citral and Benzyl Salicylate. & \textbf{RELEASE · P-ES-A.} First placing \textbf{27.01.2027}. \\ \hline
+P-01 P018-T, 26.01.2027 & The 15.00\% FR-18 trial exceeds its 14.00\% Category 4 certificate ceiling. & \textbf{HOLD · TRIAL ONLY.} No first placing. \\ \hline
+P-01 P018-01, 29.01.2027 & At 13.50\% FR-18 declare the same four names. LR-P01-01801 closes the Citral check left open by the 28.01.2027 screen. & \textbf{RELEASE · P-ES-B.} First placing \textbf{29.01.2027}, after QA release. \\ \hline
+P-01 P018-02, 29.01.2027 & Ingredient checks pass at 13.50\% FR-18. The GP50-09 pump falls outside the assessed range. & \textbf{HOLD · PUMP.} No first placing. \\ \hline
+P-01 P018-03, 29.01.2027 & L18-B d-limonene peroxide has the same 21 mmol/L lower bound as for F-01 B018-02. & \textbf{REJECT.} No first placing. Block further use of L18-B. \\ \hline
 \end{longtable}
 \endgroup
 
-These are simulated Spanish notifications, QA decisions and first supplies. For the Netherlands, Northern Ireland and Great Britain, use the ingredient conclusion together with the separate paperwork and artwork checks in B.6. For products already placed on the Union market, record the later supply event and its own destination requirements. \cite{EuropeanParliamentCouncil2009,OPSS2026,GreatBritain2026}
+These are simulated Spanish notifications, QA decisions and first supplies. For the Netherlands, Northern Ireland and Great Britain, use the ingredient conclusion together with the separate paperwork and artwork checks in B.6. For products already placed on the Union market, record the later supply event and its own destination requirements. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,OPSS2026}
 
 F-01's 0.50\% fragrance dose is within the specimen's Category 5B ceilings of \textbf{0.80\%} for FR-17 and \textbf{0.65\%} for FR-18. P-01's approved upper dosing bounds are \textbf{15.10\%} for FR-17 and \textbf{13.60\%} for FR-18, against the specimen Category 4 ceilings of \textbf{16.00\%} and \textbf{14.00\%}. The supplier certificate stays linked to the exact fragrance, use category and amendment. The legal ceilings, labelling triggers and the finished-product CPSR remain separate decisions. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,IFRA2026,IFRA2023Guidance}
 
-As a date exercise, suppose a different non-spray face cream contains \textbf{0.55\% Benzyl Salicylate} and meets the previously applicable requirements. Under the 2026/909 footnote, a qualifying first placement on \textbf{31.12.2026} may use the continued supply interval, subject to all conditions. A first placement on \textbf{01.01.2027} is barred in Spain, the Netherlands and Northern Ireland, and the continued supply interval for eligible stock ends before \textbf{01.07.2028}. Great Britain applies its own entry 75 declaration and product safety decision. The actual simulated F-01 and P-01 formulas are well below the amended Citral and Benzyl Salicylate maxima. Their durability and release records govern stock handling. \cite{EuropeanParliamentCouncil2009,OPSS2026,GreatBritain2026,EuropeanCommission2026Annexes909}
+As a date exercise, suppose a different non-spray face cream contains \textbf{0.55\% Benzyl Salicylate}. The ceiling is \textbf{0.50\%}, so a first placement is barred in Spain, the Netherlands and Northern Ireland from \textbf{01.01.2027}. Under the 2026/909 footnote, stock first placed by \textbf{31.12.2026} may be made available until \textbf{30.06.2028}, subject to all conditions. Great Britain applies its own entry 75 declaration and product safety decision. The actual simulated F-01 and P-01 formulas are well below the Citral and Benzyl Salicylate maxima. Their durability and release records govern stock handling. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,EuropeanCommission2026Annexes909,OPSS2026}
+
+\needspace{5\baselineskip}
+
+\phantomsection\section*{B.9. Checks under Articles 15, 16 and 19}
+
+\addcontentsline{toc}{section}{B.9. Checks under Articles 15, 16 and 19}
+
+These checks complete the EU review of F-01 and P-01. They apply to Spain, the Netherlands and Northern Ireland. Great Britain follows the separate GB text. \cite{EuropeanParliamentCouncil2009,GreatBritain2026,CouncilParliament2026OmnibusVI,OPSS2026,JointCommittee2023}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}@{}}
+\hline
+\textbf{Provision} & \textbf{F-01 face cream} & \textbf{P-01 pump perfume} & \textbf{Record that closes the check} \\ \hline
+\endfirsthead
+\hline
+\textbf{Provision} & \textbf{F-01 face cream} & \textbf{P-01 pump perfume} & \textbf{Record that closes the check} \\ \hline
+\endhead
+Article 15(1), (2) and (5), CMR substances & Ask the suppliers of FR-17, FR-18 and Butyrospermum Parkii Butter for constituents classified as CMR substances. & Ask the same question for FR-17, FR-18 and the denatured alcohol grade AD-P. & Supplier statement with constituent, source, maximum content and CLP entry, followed by the assessor's note. \\ \hline
+Article 15(6), stock periods & Not engaged unless a classified substance is found. & Not engaged unless a classified substance is found. & Annex II date, both cut-off dates and, for the 24- and 36-month periods, the updated CPSR. \\ \hline
+Article 16(3), nanomaterials & The formula lists none. Obtain supplier confirmation for each raw material. & The formula lists none. Obtain supplier confirmation for each raw material. & Supplier confirmation, or the notification made before placement. \\ \hline
+Article 19(6), ingredient names & Compare each name on ES-A and ES-B with the nomenclature, including Aqua, Butyrospermum Parkii Butter and Parfum. & Compare each name on P-ES-A and P-ES-B, including Alcohol Denat., Parfum and Aqua. & Nomenclature source, date consulted and signature of the artwork approver. \\ \hline
+Article 19(7), distance sales & Indicate the responsible person and address, 50 mL, the precautions, the function and the ingredient list for the version in stock. & Indicate the same information, with the spray, ventilation and flammability precautions. & Dated capture of each offer, linked to the lot range and artwork version. \\ \hline
+\end{longtable}
+\endgroup
+
+A supplier answer or a name that differs from the file opens a change record before the next EU supply. \cite{EuropeanParliamentCouncil2009,EuropeanCommission2013SafetyReport,CouncilParliament2026OmnibusVI}
 
 \chapter{Supplier safety data sheets}\label{book:supplier-sds}
 
@@ -1266,7 +1331,7 @@ The public commercial documents are scoped to their named formulas. Formula FR-1
 
 Page 1 of ROS-IFRA gives 0.28\% maximum in Category 5B and 14.76\% in Category 4. Applied to the F-01 and P-01 nominal dose targets as a comparison, 0.50\% exceeds the face-cream figure and the 15.00\% perfume target exceeds the fine-fragrance figure. The perfume target of 13.50\% is below 14.76\%. An independent check of actual weighed concentration and the final exposure scenario is still required. The table uses 0.25\% for a separate, hypothetical leave-on cream calculation within the published IFRA figure and 13.50\% for a hypothetical fine fragrance. It assumes zero additional contribution solely to isolate each calculation. The dose change in this exercise does not amend either worked PIF.
 
-Let D be the numerical mass percentage of the concentrate in the cosmetic and C the numerical mass percentage of the allergen in the concentrate. The finished-product percentage is D × C ÷ 100 and its concentration is 100 × D × C mg/kg. For EU leave-on products compare the finished cosmetic to 10 mg/kg for the selected Annex III entries. Resolve any substance-specific concentration ceilings and conditions, such as peroxide controls, separately. \cite{EuropeanCommission2023Fragrance,EuropeanCommission2026Annexes909}
+Let D be the numerical mass percentage of the concentrate in the cosmetic and S the numerical mass percentage of the allergen in the concentrate. The finished-product percentage is D × S ÷ 100 and its concentration is 100 × D × S mg/kg. For EU leave-on products compare the finished cosmetic to 10 mg/kg for the selected Annex III entries. Resolve any substance-specific concentration ceilings and conditions, such as peroxide controls, separately. \cite{EuropeanCommission2023Fragrance,EuropeanCommission2026Annexes909}
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
@@ -1304,13 +1369,13 @@ For Ambre the official supplier files carry the same FRAG1330 code. AMB-AL repor
 
 \addcontentsline{toc}{section}{E.4. Transfer verified inputs to the finished-product record}
 
-File the source PDF, supplier and formula code beside the calculation. For each Annex III entry record CAS and EC identities, grouping, data provenance, concentration and units, valid concentration bounds and other sources. Sum the finished-product contributions once. Apply the country, product class and date matrix and retain the independent check linking the calculation to the exact artwork. Confirm the document still covers the goods-receipt lot when the formulation, fragrance supplier or carrier changes. Where coverage or bounds remain unresolved, keep the affected label and batch on hold.
+File the source PDF, supplier and formula code beside the calculation. For each Annex III entry record CAS and EC identities, grouping, data provenance, concentration and units, valid concentration bounds and other sources. Sum the finished-product contributions once. Apply the country, product class and date matrix and retain the independent check linking the calculation to the exact artwork. Record every constituent that the supplier identifies as a CMR substance, with its source and maximum content, for the Article 15 check in Section B.9. Confirm the document still covers the goods-receipt lot when the formulation, fragrance supplier or carrier changes. Where coverage or bounds remain unresolved, keep the affected label and batch on hold.
 
-The companion script \textbf{book/supplier-allergen-calculations.py} reproduces the tabulated commercial examples and the nominal IFRA comparisons using decimal arithmetic. The original source documents are indexed by file name and SHA-256 in \textbf{document-register.tsv}. The official legal lists are available in the consolidated \href{https://eur-lex.europa.eu/eli/reg/2009/1223/2026-05-18/eng}{Cosmetics Regulation}, the \href{https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng}{fragrance allergen amendment} and the \href{https://eur-lex.europa.eu/eli/reg/2026/909/oj/eng}{later substance-specific amendment}.
+The companion script \textbf{book/supplier-allergen-calculations.py} reproduces the tabulated commercial examples and the nominal IFRA comparisons using decimal arithmetic. The original source documents are indexed by file name and SHA-256 in \textbf{document-register.tsv}. The official legal lists are available in the \href{https://eur-lex.europa.eu/eli/reg/2009/1223/oj/eng}{Cosmetics Regulation}, the \href{https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng}{fragrance allergen amendment} the \href{https://eur-lex.europa.eu/eli/reg/2026/909/oj/eng}{later substance-specific amendment} and \href{https://eur-lex.europa.eu/eli/reg/2026/2655/oj/eng}{Regulation (EU) 2026/2655}, which leaves the annex entries unchanged.
 
 \backmatter
 
-\begin{thebibliography}{33}
+\begin{thebibliography}{35}
 
 \addcontentsline{toc}{chapter}{Bibliography}
 
@@ -1322,9 +1387,11 @@ The companion script \textbf{book/supplier-allergen-calculations.py} reproduces 
 
 \bibitem{GreatBritain2026} United Kingdom. Regulation (EC) No 1223/2009 on cosmetic products, as amended for Great Britain. The National Archives, legislation.gov.uk. \href{https://www.legislation.gov.uk/eur/2009/1223/article/11}{Article 11} · \href{https://www.legislation.gov.uk/eur/2009/1223/2026-08-15}{Revised text of 15.08.2026}
 
-\bibitem{IFRA2023Guidance} International Fragrance Association (IFRA) and Research Institute for Fragrance Materials (RIFM). \emph{Guidance for the Use of IFRA Standards}. 51st Amendment, 2023. Sections 1.4, 2, 6.5.17 and product categorisation tables. \href{https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-51st-amendment-guidance-for-the-use-of-ifra-standards.pdf}{Publisher PDF, accessed 29.11.2026}
+\bibitem{CouncilParliament2026OmnibusVI} European Parliament and Council. Regulation (EU) 2026/2655 of 25.11.2026 amending Regulations (EC) No 1272/2008, (EC) No 1223/2009, (EU) 2019/1009 and (EU) 2024/2865 as regards simplification of certain requirements and procedures for chemical products (Chemical Omnibus VI). \emph{Off J Eur Union}. L, 2026/2655, 29.12.2026. Recitals 23–35, Arts 2, 5 and 6 and Annex II. \href{https://eur-lex.europa.eu/eli/reg/2026/2655/oj/eng}{Official Journal text, accessed 29.12.2026} · \href{https://data.consilium.europa.eu/doc/document/PE-48-2026-INIT/en/pdf}{Adopted text PE-CONS 48/26} · \href{https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025\%2F0531\%28COD\%29}{European Parliament procedure file 2025/0531(COD)} · \href{https://data.consilium.europa.eu/doc/document/ST-16125-2026-INIT/en/pdf}{Council voting record of 19.11.2026}
 
 \bibitem{IFRA2026} International Fragrance Association (IFRA). \emph{Using the Standards}. [Internet]. [accessed 28.11.2026]. \href{https://ifrafragrance.org/using-the-standards}{IFRA guidance}
+
+\bibitem{IFRA2023Guidance} International Fragrance Association (IFRA) and Research Institute for Fragrance Materials (RIFM). \emph{Guidance for the Use of IFRA Standards}. 51st Amendment, 2023. Sections 1.4, 2, 6.5.17 and product categorisation tables. \href{https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-51st-amendment-guidance-for-the-use-of-ifra-standards.pdf}{Publisher PDF, accessed 29.11.2026}
 
 \bibitem{IFRA2026ConsultationLetter} International Fragrance Association (IFRA). \emph{End of Consultation on the 52nd Amendment to the IFRA Standards}. 31.08.2026. \href{https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf}{Letter, accessed 29.11.2026} · \href{https://ifrafragrance.org/latest-updates/ifra-news/ifra-publishes-end-of-consultation-letter-for-the-52nd-amendment-to-the-ifra-standards}{Announcement, updated 04.11.2026, accessed 29.11.2026}
 
@@ -1354,6 +1421,8 @@ The companion script \textbf{book/supplier-allergen-calculations.py} reproduces 
 
 \bibitem{ISO2019AntimicrobialProtection} International Organization for Standardization. \emph{ISO 11930:2019. Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a cosmetic product}. 2nd ed. Published 15.01.2019, with Amendment 1 published 30.08.2022. \href{https://www.iso.org/standard/75058.html}{ISO catalogue, accessed 28.11.2026} · \href{https://www.iso.org/standard/83708.html}{Amendment 1, accessed 28.11.2026}
 
+\bibitem{SCCS2016Phenoxyethanol} Scientific Committee on Consumer Safety. \emph{Opinion on Phenoxyethanol}. SCCS/1575/16, final version of 06.10.2016. \href{https://health.ec.europa.eu/system/files/2021-08/sccs\_o\_195\_0.pdf}{European Commission publication, accessed 29.12.2026} · Published commentary: \emph{Regul Toxicol Pharmacol}. 2016;82:156. \href{https://doi.org/10.1016/j.yrtph.2016.11.007}{doi:10.1016/j.yrtph.2016.11.007}
+
 \bibitem{EuropeanCommission2026Annexes909} European Commission. Commission Regulation (EU) 2026/909 of 27.04.2026 amending Regulation (EC) No 1223/2009 as regards the use of certain substances in cosmetic products. \emph{Off J Eur Union}. L, 2026/909, 28.04.2026. \href{https://eur-lex.europa.eu/eli/reg/2026/909/oj/eng}{Official Journal text} · \href{https://eur-lex.europa.eu/eli/reg/2026/909/corrigendum/2026-05-05/oj/eng}{Corrigendum of 05.05.2026} · \href{https://eur-lex.europa.eu/eli/reg/2026/909/corrigendum/2026-05-08/oj/eng}{Corrigendum of 08.05.2026}
 
 \bibitem{AnalyticalValidation} Eurachem Method Validation Working Group. \emph{The fitness for purpose of analytical methods: a laboratory guide to method validation and related topics}. 3rd ed. Eurachem; 2025. \href{https://www.eurachem.org/index.php/publications/guides/mv}{Publisher page and guide, accessed 29.11.2026}.
@@ -1364,9 +1433,9 @@ The companion script \textbf{book/supplier-allergen-calculations.py} reproduces 
 
 \bibitem{IFRACodeAndCertificate} International Fragrance Association (IFRA). \emph{IFRA Code of Practice} and \emph{Certification of Conformity with IFRA Standards}. \href{https://ifrafragrance.org/initiatives-positions/safe-use-fragrance-science/ifra-standards/ifra-code-of-practice}{Code, accessed 29.11.2026} · \href{https://ifrafragrance.org/initiatives-positions/safe-use-fragrance-science/ifra-standards/certification-of-ifra-standards}{Certification guidance, accessed 29.11.2026}
 
-\bibitem{EuropeanCommission2025IngredientGlossary} European Commission. Commission Implementing Decision (EU) 2025/1175 of 16.06.2025 laying down the glossary of common ingredient names for labelling of cosmetic products and repealing Decision (EU) 2022/677. \emph{Off J Eur Union}. L, 2025/1175, 10.07.2025. Applies from 30.07.2026. \href{https://eur-lex.europa.eu/eli/dec\_impl/2025/1175/oj/eng}{Official Journal text}
-
 \bibitem{EuropeanParliamentCouncil2008} European Parliament and Council. Regulation (EC) No 1272/2008 of 16 December 2008 on classification, labelling and packaging of substances and mixtures. \emph{Off J Eur Union}. L 353, 31 December 2008. \href{https://eur-lex.europa.eu/eli/reg/2008/1272/2026-07-01/eng}{Consolidated text of 01.07.2026} · \href{https://eur-lex.europa.eu/eli/reg/2026/2382/oj/eng}{Subsequent defence-readiness amendment (EU) 2026/2382}
+
+\bibitem{SCCS2023BenzylSalicylate} Scientific Committee on Consumer Safety. \emph{Opinion on Benzyl Salicylate (CAS No. 118-58-1, EC No. 204-262-9)}. SCCS/1656/23, preliminary version of 6–7 June 2023, final version of 26.10.2023. \href{https://health.ec.europa.eu/system/files/2023-11/sccs\_o\_277.pdf}{European Commission publication, accessed 29.12.2026} · \href{https://doi.org/10.2875/160899}{doi:10.2875/160899}
 
 \bibitem{OPSS2026} Office for Product Safety and Standards. \emph{Cosmetic Products Enforcement Regulations 2013}. [Internet]. GOV.UK. [updated 29.06.2026, accessed 28.11.2026]. \href{https://www.gov.uk/government/publications/cosmetic-products-enforcement-regulations-2013}{Publication page} · \href{https://www.gov.uk/government/publications/cosmetic-products-enforcement-regulations-2013/regulation-20091223-and-the-cosmetic-products-enforcement-regulations-2013-great-britain}{Great Britain guide} · \href{https://www.gov.uk/government/publications/cosmetic-products-enforcement-regulations-2013/regulation-20091223-and-the-cosmetic-products-enforcement-regulations-2013-northern-ireland}{Northern Ireland guide}
 

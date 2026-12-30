@@ -69,7 +69,7 @@ Additional sources used by the chapter or included in the archive collection.
 
 ## XIV. Sunscreen products
 
-[Book chapter](../book/CHAPTER-XIV.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/sunscreen-products_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/sunscreen-products/EC-sunscreen-products.html) · Bibliography [117](../book/BIBLIOGRAPHY.md#ref-117)
+[Book chapter](../book/CHAPTER-XIV.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/sunscreen-products_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/sunscreen-products/EC-sunscreen-products.html) · Bibliography [116](../book/BIBLIOGRAPHY.md#ref-116)
 
 | Document or collection | Publisher link | Repository record |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ Additional sources used by the chapter or included in the archive collection.
 
 ## XV. Nanomaterials
 
-[Book chapter](../book/CHAPTER-XV.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/nanomaterials_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/nanomaterials/EC-nanomaterials.html) · Bibliography [120](../book/BIBLIOGRAPHY.md#ref-120)
+[Book chapter](../book/CHAPTER-XV.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/nanomaterials_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/nanomaterials/EC-nanomaterials.html) · Bibliography [119](../book/BIBLIOGRAPHY.md#ref-119)
 
 | Document or collection | Publisher link | Repository record |
 | --- | --- | --- |
@@ -116,7 +116,7 @@ Additional sources used by the chapter or included in the archive collection.
 
 ## XVI. CMR substances
 
-[Book chapter](../book/CHAPTER-XVI.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/cmr-substances_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/cmr-substances/EC-cmr-substances.html) · Bibliography [123](../book/BIBLIOGRAPHY.md#ref-123)
+[Book chapter](../book/CHAPTER-XVI.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/cmr-substances_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/cmr-substances/EC-cmr-substances.html) · Bibliography [122](../book/BIBLIOGRAPHY.md#ref-122)
 
 | Document or collection | Publisher link | Repository record |
 | --- | --- | --- |
@@ -133,7 +133,7 @@ Additional sources used by the chapter or included in the archive collection.
 
 ## XVII. Fragrance allergens labelling
 
-[Book chapter](../book/CHAPTER-XVII.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/fragrance-allergens-labelling_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/fragrance-allergens-labelling/EC-fragrance-allergens-labelling.html) · Bibliography [127](../book/BIBLIOGRAPHY.md#ref-127)
+[Book chapter](../book/CHAPTER-XVII.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/fragrance-allergens-labelling_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/fragrance-allergens-labelling/EC-fragrance-allergens-labelling.html) · Bibliography [126](../book/BIBLIOGRAPHY.md#ref-126)
 
 | Document or collection | Publisher link | Repository record |
 | --- | --- | --- |
@@ -148,7 +148,7 @@ Additional sources used by the chapter or included in the archive collection.
 
 ## XVIII. Borderline products
 
-[Book chapter](../book/CHAPTER-XVIII.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/borderline-products_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/borderline-products/EC-borderline-products.html) · Bibliography [128](../book/BIBLIOGRAPHY.md#ref-128)
+[Book chapter](../book/CHAPTER-XVIII.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/borderline-products_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/borderline-products/EC-borderline-products.html) · Bibliography [127](../book/BIBLIOGRAPHY.md#ref-127)
 
 | Document or collection | Publisher link | Repository record |
 | --- | --- | --- |
@@ -159,7 +159,7 @@ Additional sources used by the chapter or included in the archive collection.
 
 ## XIX. Preservatives
 
-[Book chapter](../book/CHAPTER-XIX.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/preservatives_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/preservatives/EC-preservatives.html) · Bibliography [130](../book/BIBLIOGRAPHY.md#ref-130)
+[Book chapter](../book/CHAPTER-XIX.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/preservatives_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/preservatives/EC-preservatives.html) · Bibliography [129](../book/BIBLIOGRAPHY.md#ref-129)
 
 | Document or collection | Publisher link | Repository record |
 | --- | --- | --- |
@@ -174,7 +174,7 @@ Additional sources used by the chapter or included in the archive collection.
 
 ## XX. Legislation
 
-[Book chapter](../book/CHAPTER-XX.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/legislation_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/legislation/EC-legislation.html) · Bibliography [133](../book/BIBLIOGRAPHY.md#ref-133)
+[Book chapter](../book/CHAPTER-XX.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/legislation_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/legislation/EC-legislation.html) · Bibliography [132](../book/BIBLIOGRAPHY.md#ref-132)
 
 | Document or collection | Publisher link | Repository record |
 | --- | --- | --- |
@@ -259,7 +259,7 @@ The Publications Office published two companion volumes in 2000. [Volume 1, Cosm
 
 ## XXI. Scientific and technical assessment
 
-[Book chapter](../book/CHAPTER-XXI.md) · [Analytical methods chapter](../book/CHAPTER-XXII.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/scientific-and-technical-assessment_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/EC-scientific-and-technical-assessment.html) · Bibliography [134](../book/BIBLIOGRAPHY.md#ref-134)
+[Book chapter](../book/CHAPTER-XXI.md) · [Analytical methods chapter](../book/CHAPTER-XXII.md) · [Commission page](https://single-market-economy.ec.europa.eu/sectors/cosmetics/scientific-and-technical-assessment_en) · Archived snapshot [EN](eu/en/cosmetics/commission-topics/scientific-and-technical-assessment/EC-scientific-and-technical-assessment.html) · Bibliography [133](../book/BIBLIOGRAPHY.md#ref-133)
 
 | Document or collection | Publisher link | Repository record |
 | --- | --- | --- |

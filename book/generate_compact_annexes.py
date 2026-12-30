@@ -206,11 +206,18 @@ def main():
                     out.append(r'\textbf{' + tex(number) + '} ' + tex(identity) +
                                ('; ' + tex(conditions) if conditions else '') + r'\par')
         else:
-            for table in node.iter(NS + 'table'):
-                for tr in table.iter(NS + 'tr'):
-                    cells = [plain(td) for td in tr.findall(NS + 'td')]
+            # Captions, parts and tables keep the order of the consolidated text.
+            in_table = {id(item) for table in node.iter(NS + 'table') for item in table.iter()}
+            for item in node.iter():
+                if item.tag == NS + 'tr':
+                    cells = [plain(td) for td in item.findall(NS + 'td')]
                     if cells:
                         out.append(tex(' | '.join(cells)) + r'\par')
+                elif item.tag == NS + 'p' and id(item) not in in_table:
+                    value = plain(item)
+                    if value and not value.startswith(('ANNEX ', 'LIST OF SUBSTANCES')):
+                        out.append(tex(value) + r'\par')
+            continue
         # Preserve text outside the tables, including all numbered legal notes.
         parents = {child: parent for parent in node.iter() for child in parent}
         for p in node.iter(NS + 'p'):
