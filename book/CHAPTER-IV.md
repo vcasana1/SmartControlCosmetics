@@ -290,6 +290,8 @@ For example, suppose an accredited laboratory reports a prohibited-metal trace i
 
 A cosmetic formula also needs screening under applicable chemical legislation. For example, REACH Annex XVII entry 78 restricts synthetic polymer microparticles. Regulation (EU) 2023/2055 gives use-specific dates and exemptions. For products within scope, the ordinary rinse-off transition ends on **17.10.2027**. Fragrance encapsulation and ordinary leave-on uses have a **17.10.2029** date, subject to the entry’s categories and exceptions. Lip, nail and make-up products have a **17.10.2035** date under the conditions in paragraph 6(c), and relevant products have a separate consumer statement requirement beginning **17.10.2031**. Abrasive microbeads are excluded from the relevant extended cosmetic transitions. Check the scope and applicable exceptions before relying on any of these dates [[1]](BIBLIOGRAPHY.md#ref-1) [[12]](BIBLIOGRAPHY.md#ref-12) [[63]](BIBLIOGRAPHY.md#ref-63).
 
+For a leave-on cream or perfume, check each raw material for the cyclic siloxanes D4, D5 and D6. Under [Regulation (EU) 2024/1328](https://eur-lex.europa.eu/eli/reg/2024/1328/oj/eng), REACH Annex XVII, entry 70, points 1 and 3(b), the restriction on placing these products on the market applies after **06.06.2027** at **0.1% by weight or more of each substance**. Sum the contributions from all ingredients for each siloxane separately. Check the derogations and apply the cosmetics prohibitions independently, including Annex II entry 1388 for D4. Neither F-01 nor P-01 lists a cyclic siloxane. Confirm the grades and any residual content with the suppliers [[1]](BIBLIOGRAPHY.md#ref-1) [[12]](BIBLIOGRAPHY.md#ref-12).
+
 For fragrances, identify the specific restricted constituents and calculate their combined contribution from the formula. Review the EU fragrance-allergen amendment and its separate placement and availability deadlines. An IFRA conformity statement is evidence about the fragrance mixture and the intended IFRA product category. The RP also needs the information required to assess applicable cosmetics annexes, labelling, REACH restrictions and safety of the finished product. Section IV.8 sets out the evidence to collect for fine fragrances [[1]](BIBLIOGRAPHY.md#ref-1) [[8]](BIBLIOGRAPHY.md#ref-8) [[14]](BIBLIOGRAPHY.md#ref-14).
 
 ### Spain, the Netherlands and Northern Ireland
@@ -320,6 +322,8 @@ The European Parliament and the Council adopted the act on **25.11.2026**. The *
 | Article 22, fourth subparagraph | Periodic review of surveillance activities | **18.01.2027** | VII.1 |
 | Article 33 | Deleted | **18.01.2027** | X |
 | Annexes II–VI | Preamble, point 2, and the name column in Annexes III–VI | **18.01.2027** | X.7 |
+
+Article 6(4) of Regulation (EU) 2026/2655 refers to “point (4a)”. Article 2 places the ingredient naming rule at point (4)(a). The table uses the date of entry into force for Article 19(6). Article 6(5) expressly sets the later date for point (4)(b), which concerns distance sales [[7]](BIBLIOGRAPHY.md#ref-7).
 
 The substance entries, concentration limits and warnings are those printed in the appendix on Annexes II–X. The PIF has the five components in Article 11(2), the CPSR follows Annex I and the CPNP notification carries the information in Article 13(1) [[1]](BIBLIOGRAPHY.md#ref-1) [[7]](BIBLIOGRAPHY.md#ref-7).
 

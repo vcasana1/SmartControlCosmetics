@@ -15,7 +15,7 @@ Start with the product as sold and actually used. Record its purpose, presentati
 - **Nanomaterials.** Establish the grade and material properties, check the legal entry and document which notification and labelling provisions apply. Chapter XV covers the Article 16(3) notification, which precedes placement on the market.
 - **Fragrance allergens.** Trace the finished concentration of each reportable substance or group and apply the relevant labelling thresholds. See Chapter XVII.
 - **Preservation and product classification.** Establish the role of the preservative in the formulation, verify the microbiological protection and examine the finished product's purpose and presentation. Chapters XVIII and XIX cover these questions.
-- **Distance sales.** Prepare the information that Article 19(7) requires in the offer. See Section VI.1.
+- **Distance sales.** Prepare the offer for Article 19(7), applicable from **19.01.2028**. See Section VI.1.
 
 Consumer-facing terms can create separate evidence needs. For example, a natural or organic claim belongs in the Article 20 claims assessment and may also engage general consumer law. A private certification may provide evidence for a defined claim. Check what the scheme covers and which version of the formulation was certified. For tooth whitening, professional use and the period after opening, work from Articles 3 and 19 and the relevant annex entry. Chapter XX explains how to record the current legal basis and its transition dates. The [appendix of European Commission source documents](APPENDIX-COMMISSION-DOCUMENTS.md) reproduces three documents to read with the Regulation. [[1]](BIBLIOGRAPHY.md#ref-1) [[9]](BIBLIOGRAPHY.md#ref-9) [[56]](BIBLIOGRAPHY.md#ref-56) [[108]](BIBLIOGRAPHY.md#ref-108)
 

@@ -451,9 +451,9 @@ PREAMBLE = r'''
 \vspace{3mm}
 {\large European Union, Spain, the Netherlands and the United Kingdom\par}
 \vfill
-{\small EU law as applicable from 18.01.2027, including Regulation (EU) 2026/2655\par}
+{\small Regulation (EC) No 1223/2009 as amended by Regulation (EU) 2026/2655\par}
 \vspace{1mm}
-{\small Edition of 30.12.2026\par}
+{\small Edition of 02.01.2027\par}
 \clearpage
 \tableofcontents
 \clearpage
@@ -699,6 +699,7 @@ def main():
             raise ValueError('Introduction physical page missing from LaTeX output')
         PDF.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(build / PDF.name, PDF)
+        shutil.copyfile(TEX, TEX.with_suffix('.txt'))
         refresh_bibliography(references, backlinks, prefix_pages=int(physical[1]) - intro_page)
         print(f'Built {PDF.name} with cited-page links for {len(references)} references')
 

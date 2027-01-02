@@ -140,7 +140,7 @@ The pack carries the full Article 19(1) information in every sales channel. Arti
 
 Article 19 of the General Product Safety Regulation (GPSR) governs online and other distance offers alongside the Cosmetics Regulation. It asks for the manufacturer's name and its postal and electronic address, the EU responsible person where the manufacturer is established outside the Union, information that identifies the product, including a picture, and any warning or safety information. GPSR Article 2 confines the regulation to matters that sector rules leave open. Check each offer against both lists, because the picture and the electronic address appear only in the GPSR [[7]](BIBLIOGRAPHY.md#ref-7) [[36]](BIBLIOGRAPHY.md#ref-36) [[43]](BIBLIOGRAPHY.md#ref-43) [[45]](BIBLIOGRAPHY.md#ref-45).
 
-Release the offer and the artwork together. When the formula, shade range or warning changes, replace the online ingredient list and precautions before the new stock is offered [[1]](BIBLIOGRAPHY.md#ref-1) [[7]](BIBLIOGRAPHY.md#ref-7).
+Release the offer and the artwork together. If both F-01 cartons are in stock, the ES-A offer must lead to ES-A units and the ES-B offer to ES-B units. Only ES-B lists Limonene. If the warehouse cannot select the correct carton, separate the stock before accepting orders. Apply the same control to marketplace fulfilment. Section B.8 shows how the printed minimum durability date limits supply even while an annex transition remains open [[1]](BIBLIOGRAPHY.md#ref-1) [[7]](BIBLIOGRAPHY.md#ref-7).
 
 ## VI.2. Article 20 · Claims on packs, websites and advertising
 
